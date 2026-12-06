@@ -50,7 +50,7 @@ Response: No. The qwen2.5 replication, the Claude ceiling and the Claude re-judg
 
 ### A13: Which three paragraphs read most like generated text, and did a human rewrite each one in their own words?
 Status: limited
-Response: The whole draft was written by Claude Opus 5.5 at the owner's instruction, and the LLM Usage Statement says so. An external voice audit (docs/draft/redteam_external.md) flags the abstract, Discussion "Why the loop loses" and the Conclusion as the most template-like. OWNER: rewrite those three in your own words in the Google Doc, then change this Status to fixed and name them here.
+Response: The whole draft was written by Claude Opus 5.5 at the owner's instruction, and the LLM Usage Statement says so. An external voice audit (docs/draft/redteam_external.md) flagged the abstract, the Discussion paragraph "Why the loop loses" and the Conclusion as the most template-like. The owner made light copy edits throughout but did not rewrite those three; the shortened "Why the loop loses" and Conclusion in the final paper are also Claude's wording.
 
 ### N1: The tree arms share their first call with each other, and S1 is the first list of U3; are the contrasts independent?
 Status: limited
