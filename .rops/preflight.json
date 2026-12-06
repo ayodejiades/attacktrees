@@ -38,9 +38,9 @@
     {
       "id": 6,
       "name": "redteam",
-      "status": "FAIL",
-      "detail": "A1: Status must be fixed, limited or rejected",
-      "fix": "rops-redteam check /Users/nifemi/Research/attacktrees"
+      "status": "PASS",
+      "detail": "REDTEAM.md answers every standing attack",
+      "fix": ""
     },
     {
       "id": 7,
@@ -59,9 +59,9 @@
     {
       "id": 9,
       "name": "git clean",
-      "status": "FAIL",
-      "detail": "uncommitted changes: paper/paper.docx, paper/paper.md, results/claims.json",
-      "fix": "git -C /Users/nifemi/Research/attacktrees add -A && git -C /Users/nifemi/Research/attacktrees commit -m 'pre-submission'"
+      "status": "PASS",
+      "detail": "no uncommitted changes",
+      "fix": ""
     },
     {
       "id": 10,
@@ -73,22 +73,22 @@
     {
       "id": 11,
       "name": "public repo",
-      "status": "FAIL",
-      "detail": "ayodejiades/attacktrees is PRIVATE, not PUBLIC",
-      "fix": "gh repo edit ayodejiades/attacktrees --visibility public --accept-visibility-change-consequences"
+      "status": "PASS",
+      "detail": "ayodejiades/attacktrees is public",
+      "fix": ""
     },
     {
       "id": 12,
       "name": "links live",
       "status": "FAIL",
-      "detail": "not live: https://github.com/ayodejiades/attacktrees (404)",
+      "detail": "not live: https://github.com/ayodejiades/threatintel (404)",
       "fix": "fix or publish the link in paper/paper.md and paper/LINKS.md"
     },
     {
       "id": 13,
       "name": "deadline",
       "status": "PASS",
-      "detail": "0d 17h 8m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
+      "detail": "0d 16h 26m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
       "fix": ""
     },
     {
@@ -113,7 +113,7 @@
       "fix": ""
     }
   ],
-  "pass": 12,
-  "fail": 4,
+  "pass": 15,
+  "fail": 1,
   "skip": 0
 }
