@@ -66,11 +66,7 @@ A single pass beats the bakery decoy by 0.09 [0.03, 0.14] and the merged passes 
 
 ### 4.5 Where the arms miss (H5)
 
-Single passes cover human intelligence and physical access less than unauthorised code and credentials, as preregistered: 0.19 [0.12, 0.26] of the first group's vectors against 0.44 [0.31, 0.56] of the second's. Human intelligence is the weakest category for the lists: no single pass reached any of its five vectors, and the merged passes reached 0.03 [0.00, 0.10] of them, less than the bakery decoy's 0.10 [0.03, 0.17]. It is the one category where the trees lead: the plain critic tree reached 0.13 [0.03, 0.23] of its vectors and the critic with lenses, one of which is "people", reached 0.23 [0.07, 0.40]. The critic trees are also the only llama3.1 arms that reached three vectors at all (prompt-triggered code execution, extortion and organisational leverage), while the lists reached five vectors that no tree reached. No llama3.1 arm reached digital access to air-gapped networks, armed break-in, candidate placement or organisationally approved access. Figure 2 shows recall by category, and Figure 3 how often each vector was reached.
-
-![Figure 2. Recall within each of RAND's nine attack categories for every llama3.1 arm, pooled over seeds (number of vectors per category in brackets).](figures/fig2_category_heatmap.png)
-
-![Figure 3. How often each of the 38 vectors is covered across all llama3.1 generator runs, coloured by RAND category; vectors at the bottom are the blind spots.](figures/fig3_vector_coverage.png)
+Single passes cover human intelligence and physical access less than unauthorised code and credentials, as preregistered: 0.19 [0.12, 0.26] of the first group's vectors against 0.44 [0.31, 0.56] of the second's. Human intelligence is the weakest category for the lists: no single pass reached any of its five vectors, and the merged passes reached 0.03 [0.00, 0.10] of them, less than the bakery decoy's 0.10 [0.03, 0.17]. It is the one category where the trees lead: the plain critic tree reached 0.13 [0.03, 0.23] of its vectors and the critic with lenses, one of which is "people", reached 0.23 [0.07, 0.40]. The critic trees are also the only llama3.1 arms that reached three vectors at all (prompt-triggered code execution, extortion and organisational leverage), while the lists reached five vectors that no tree reached. No llama3.1 arm reached digital access to air-gapped networks, armed break-in, candidate placement or organisationally approved access. Appendix B shows recall by category (Figure 2) and how often each vector was reached (Figure 3).
 
 ### 4.6 qwen2.5 repeats the main result, but its gap is mostly length
 
@@ -110,10 +106,6 @@ Code, data, prompts, transcripts of every call and the call ledger: https://gith
 
 Preregistration: https://github.com/ayodejiades/attacktrees/tree/prereg-v1
 
-## Author Contributions
-
-Ayodeji Adesegun chose the research question, approved the design, the preregistration and each deviation, and edited the report. Claude Opus 5.5 wrote the code, ran the experiments under the author's direction and drafted the text; the LLM Usage Statement gives the details.
-
 ## References
 
 Adams, M. (2024). STRIDE GPT [Computer software]. https://github.com/mrwadams/stride-gpt
@@ -150,6 +142,16 @@ Collusion. The only interaction between models is the logged exchange between ge
 
 Dual-use. The attack vectors scored here are those RAND published, at the level of detail of its public report. The system is fictional and the generated lists describe generic attack classes, not operational steps; we release them so that the scoring can be checked. The work is aimed at defenders choosing how to spend model calls on threat modelling, and it gives an attacker nothing that the RAND report does not already give.
 
+## Appendix B: Additional Figures
+
+![Figure 2. Recall within each of RAND's nine attack categories for every llama3.1 arm, pooled over seeds (number of vectors per category in brackets).](figures/fig2_category_heatmap.png)
+
+![Figure 3. How often each of the 38 vectors is covered across all llama3.1 generator runs, coloured by RAND category; vectors at the bottom are the blind spots.](figures/fig3_vector_coverage.png)
+
 ## LLM Usage Statement
 
 Claude Opus 5.5 (Anthropic), working as a coding agent in Claude Code, drafted the text of every section of this report at the author's instruction. It also wrote the experiment harness, the analysis scripts and the figures, and ran the experiments under the author's direction. The author's part was to choose the question, to sign off on the design, the preregistration and every deviation, and to edit the draft. Every number in the report is produced by a script in the repository and was checked automatically against the claims table (results/claims.json); none was typed by hand. Claude Opus 5.5 also appears in the study itself, in three disclosed roles: as the ceiling generator arms S1-K and T-K, as the reference labeller of deviation D1, and as the exploratory judge of deviation D2. The generators and judges of the main experiment are llama3.1:8b and qwen2.5:7b, run locally. Every model call, including every Claude call, is logged in the repository's call ledger.
+
+## Author Contributions
+
+Ayodeji Adesegun chose the research question, approved the design, the preregistration and each deviation, and edited the report. Claude Opus 5.5 wrote the code, ran the experiments under the author's direction and drafted the text; the LLM Usage Statement gives the details.
