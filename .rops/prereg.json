@@ -1,0 +1,9 @@
+{
+  "schema": "rops.prereg/1",
+  "tag": "prereg-v1",
+  "commit": "6eabcfdd3bc1b0722c62afdab0f3d37228f90ffe",
+  "sha256": "7be4dfc248c840de599088fa276bf6ed19e23a22ab3a5564f3532a20ca31c4b5",
+  "frozen_at": "2026-12-06T13:17:49.209537+00:00",
+  "url": null,
+  "deviations_at_freeze": 0
+}
