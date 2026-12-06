@@ -24,3 +24,5 @@ preflight:
 
 guard:
 	rops-guard check .
+
+.PHONY: reproduce run figures analyze claims lint preflight guard

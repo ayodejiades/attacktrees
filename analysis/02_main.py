@@ -24,7 +24,8 @@ def main():
         m, lo, hi = mci(rec.values())
         claims.append(claim(f"recall.{cid}", m, ci=(lo, hi), n=len(rec),
                             abstract=c in ("T-L", "U3-L")))
-        claims.append(claim(f"recall.{cid}.vectors", r4(m * 38), n=len(rec),
+        vm, vlo, vhi = mci([round(x * 38) for x in rec.values()])
+        claims.append(claim(f"recall.{cid}.vectors", vm, ci=(vlo, vhi), n=len(rec),
                             text="mean number of the 38 vectors covered"))
         ni = [r["n_items"] for r in rr.values()]
         m, lo, hi = mci(ni)
@@ -56,7 +57,7 @@ def main():
             v, lo, hi, p, na, nb = res
             claims.append(claim(cid, v, ci=(lo, hi), n=min(na, nb), text=verdict(lo, hi),
                                 abstract=(h == "h1" and sfx == "L")))
-            claims.append(claim(f"{cid}.vectors", r4(v * 38), ci=(r4(lo * 38), r4(hi * 38)), n=min(na, nb)))
+            claims.append(claim(f"{cid}.vectors", round(v * 38, 1), ci=(round(lo * 38, 1), round(hi * 38, 1)), n=min(na, nb)))
             claims.append(claim(f"{cid}.p", p, n=min(na, nb)))
             claims.append(claim(f"{cid}.p_holm", r4(padj), n=min(na, nb)))
         dec = recalls(f"D-{sfx}").values()
