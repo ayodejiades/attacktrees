@@ -35,3 +35,23 @@ snapshot extracted in paper 1 (`data/snapshot_17.1.json` there), from which `dat
 
 Pilot settings: `ROPS_HTTP_TIMEOUT=900` is needed (a 38-line output takes about 100 s on the M1;
 the default 60 s timed out once). Judge calls take about 0.42 s each thanks to Ollama prefix caching.
+
+## Proposed deviation D1 (for the owner to record in DEVIATIONS.md; agent may not edit it)
+
+Added after the freeze, exploratory, does not change any preregistered analysis: reference
+labels on a stratified random sample of judged items (up to 10 per generator arm and decoy per
+local model, seed 0; `harness/label_sample.py`). Claude Opus 5.5 (claude-cli) labels every
+sampled item with the same 38-vector list; the owner may hand-label the same blind sheet
+(`labels/sample.csv` -> save as `labels/owner_labels.csv`). `analysis/06_labels.py` reports each
+local judge's accuracy and kappa against each reference. Reason: red-team attack A8 asks for
+agreement with hand labels; the preregistered judge checks (P item accuracy, two-judge kappa)
+cannot show whether both local judges share a bias.
+
+## Owner sign-offs
+
+- Sun 6 Dec 2026 ~14:10 Lagos: GitHub repo private for now (owner's answer: "Private for now");
+  the owner flips it public before submitting (preflight row 11 and rops-final F6 need it).
+- Sun 6 Dec 2026 ~14:10 Lagos: share the Doc as Anyone with the link: Viewer (owner: "Yes, link viewer").
+- Sun 6 Dec 2026 ~14:25 Lagos: paper text route = "Claude drafts, I edit" (owner's answer to the
+  question on paper prose). Claude Opus 5.5 drafts the text in docs/draft/ at the owner's
+  instruction; the owner edits it in the Google Doc; the LLM Usage Statement discloses this.

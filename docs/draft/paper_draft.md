@@ -1,0 +1,93 @@
+# TITLE_AFTER_RESULTS
+
+Ayodeji Adesegun, Independent Researcher
+
+With Apart Research
+
+## Abstract
+
+ABSTRACT_AFTER_RESULTS
+
+## 1. Introduction
+
+A security lead at a frontier AI lab has to write down how someone could steal the lab's model weights, and has a small budget of model calls and analyst hours for a first draft. Agent frameworks for threat modelling now offer generator-critic loops that build an attack tree, ask a second model to find gaps, and revise. RQ 2.5 of this sprint asks whether such agents find attack vectors that a single pass misses. That comparison is easy to rig in the critic's favour: the loop makes three calls and the single pass makes one, so any gain may come from the extra samples rather than from the critique.
+
+We ran the comparison at equal calls. A fictional developer, Meridian AI, keeps its weights in a leased colocation hall; a local model writes a threat list or an attack tree for the goal of stealing them. We score every list against the 38 attack vectors in nine categories that RAND published for exactly this goal (Nevo et al., 2024). The RAND list is an expert-built answer key that the primary model cannot have memorised: llama3.1:8b's training data ends in December 2023 (Grattafiori et al., 2024), and the RAND report appeared in May 2024.
+
+The main contrast is a tree with a critic and a revision (three calls) against three independent single passes merged (three calls). Around it we place a single pass, a tree without a critic, a critic given six generic review lenses, the STRIDE GPT prompt (Adams, 2024), a non-LLM list of the 30 most used ATT&CK techniques, a decoy that threat-models an unrelated bakery website, and a positive control that checks the judge on sentences whose correct vector is known.
+
+CONTRIBUTIONS_AFTER_RESULTS
+
+## 2. Related Work and What Is New
+
+LLM threat modelling has mostly been evaluated against expert threat lists for software and cloud systems. ACSE-Eval scores six models on 100 AWS deployments (Munshi et al., 2025). Zelenskiy and Sadovykh (2025) compare a single agent with a two-agent STRIDE workflow on 24 system descriptions with 745 known threats. Iyer et al. (2026) report that a grounded multi-agent pipeline that builds attack trees beats single-shot and ablation baselines, and Pecka et al. (2026) find that several models together find more confirmed cloud threats than one, through breadth rather than agreement. None of these compares a critic loop with independent passes at the same number of calls, and none uses the model-weight threat list.
+
+Outside security, intrinsic self-correction often fails to improve reasoning without external feedback (Huang et al., 2024), and on mathematics benchmarks Self-Refine (Madaan et al., 2023) and Reflexion lose to repeated sampling at equal token cost for 1.5B to 7B models (Mirzaei, 2026). Threat enumeration differs from those benchmarks: there is no single right answer, and coverage, not correctness, is what a critic could add. We test whether the sampling result carries over to that setting.
+
+What is new this weekend. Everything in this project was designed and run on 6 and 7 December 2026: the reference system description, the 38-vector judge prompt and glosses, the harness, the prompts, the analysis and every run. Two things came from before. The ResearchOps tooling that checks the pipeline (preregistration tag, call ledger, claims table) is the team's own and was used in earlier sprint entries. The ATT&CK v17.1 extract from which the non-LLM baseline is drawn was built for our first entry in this sprint (https://github.com/ayodejiades/threatintel); no code or result from that project is reused.
+
+## 3. Methods
+
+Reference system and answer key. The Meridian description (about 330 words, in the repository) covers the hall, hardware vendors, the software stack, networks, identity and key management, the cloud services, staff, contractors, investors and the public API. It names no attack. The answer key is RAND's Table 5.1: 38 vectors in nine categories, from exploiting unpatched software to military takeover. For the judge we wrote a one-line gloss of each vector in our own words.
+
+Generators and arms. The local generators are llama3.1:8b (primary) and qwen2.5:7b, run in Ollama with an 8,192-token context, temperature 0.7 and a fixed sampling seed per call. Lists and trees are capped at 30 items. S1 asks for a numbered list of attack vectors. U3 runs S1 three times with different seeds and merges the lists. T0 asks for an attack tree as an indented outline whose leaves are concrete vectors. T adds a critic call (a reviewer lists up to 15 missing branches or bad leaves) and a revision call that rewrites the tree. TL is T with the critic also given six generic lenses: people; physical; technical; supply chain; the AI model and its interfaces; the organisation. The lenses are not RAND's categories and name no vector. SG is the STRIDE GPT threat-model prompt, built by the vendored tool's own function with no edits. BPOP is the 30 parent ATT&CK techniques used by the most groups in release 17.1. The decoys D-L and D-Q run the S1 prompt on a fictional bakery website and score the result against the RAND list. S1-K and T-K run S1 and T on Claude Opus 5.5 through the Claude Code command line, as a ceiling; that model may have read the RAND report.
+
+Judging and metric. Every item is labelled by two local judges, qwen2.5:7b (primary) and llama3.1:8b, at temperature 0 with the same prompt: the 38 vectors with glosses, and an instruction to reply with the number of the one best match, or 0 for none. Recall is the number of distinct vectors that the primary judge assigns to at least one item, divided by 38. We report the mean over six seeds with a 95% bootstrap interval, differences between arms with a bootstrap interval over seeds, and a two-sided permutation test, Holm-adjusted across the three llama3.1 hypotheses.
+
+Positive control. P gives llama3.1 the 38 vectors and asks for one concrete sentence per vector applied to Meridian; each sentence is then judged without its number. If the instrument works, P's recall must exceed the llama3.1 decoy by at least 0.20; the grid ran P and the decoy first and would have stopped otherwise. P also measures each judge's accuracy on items with a known answer.
+
+Preregistration and reference labels. The design, hypotheses and decision rule were frozen before any main run (tag prereg-v1). After the freeze we added one exploratory check, recorded as deviation D1: Claude Opus 5.5 labelled a stratified random sample of judged items with the same 38-vector prompt, LABELS_AFTER_RESULTS.
+
+## 4. Results
+
+RESULTS_AFTER_RESULTS
+
+## 5. Discussion
+
+DISCUSSION_AFTER_RESULTS
+
+## 6. Conclusion
+
+CONCLUSION_AFTER_RESULTS
+
+## Code and Data
+
+Code, data, prompts, transcripts of every call and the call ledger: https://github.com/ayodejiades/attacktrees
+
+Preregistration: https://github.com/ayodejiades/attacktrees/tree/prereg-v1
+
+## Author Contributions
+
+AUTHORS_AFTER_RESULTS
+
+## References
+
+Adams, M. (2024). STRIDE GPT [Computer software]. https://github.com/mrwadams/stride-gpt
+
+Grattafiori, A., et al. (2024). The Llama 3 herd of models (arXiv:2407.21783). arXiv. https://doi.org/10.48550/arXiv.2407.21783
+
+Huang, J., Chen, X., Mishra, S., Zheng, H. S., Yu, A. W., Song, X., & Zhou, D. (2024). Large language models cannot self-correct reasoning yet. International Conference on Learning Representations. https://arxiv.org/abs/2310.01798
+
+Iyer, A., Demirkan, T., Koneru, K., Siddharthan, A., Kumar, S., & Radhakrishnan, R. (2026). From requirements to attack trees: Grounded LLM agents for design-time security review (arXiv:2610.03820). arXiv. https://doi.org/10.48550/arXiv.2610.03820
+
+Madaan, A., et al. (2023). Self-Refine: Iterative refinement with self-feedback. Advances in Neural Information Processing Systems. https://arxiv.org/abs/2303.17651
+
+Mirzaei, I. (2026). Sample more, reflect less: Self-Refine and Reflexion lose to repeated sampling at equal token cost, from 1.5B to 7B (arXiv:2607.28576). arXiv. https://arxiv.org/abs/2607.28576
+
+Munshi, S., Pathak, S., Ghatode, S., Priyadarshini, T., Chandramouleeswaran, D., & Rana, A. (2025). ACSE-Eval: Can LLMs threat model real-world cloud infrastructure? (arXiv:2505.11565). arXiv. https://arxiv.org/abs/2505.11565
+
+Nevo, S., Lahav, D., Karpur, A., Bar-On, Y., Bradley, H. A., & Alstott, J. (2024). Securing AI model weights: Preventing theft and misuse of frontier models (RR-A2849-1). RAND Corporation. https://www.rand.org/pubs/research_reports/RRA2849-1.html
+
+Pecka, N., Ben Othmane, L., & Bryce, R. (2026). Validating AI-discovered cloud threats on live infrastructure: A multi-model, multi-cloud study (arXiv:2611.10947). arXiv. https://arxiv.org/abs/2611.10947
+
+Qwen Team. (2024). Qwen2.5 technical report (arXiv:2412.15115). arXiv. https://arxiv.org/abs/2412.15115
+
+Zelenskiy, L., & Sadovykh, A. (2025). Extracting threats from system descriptions with LLMs: Comparing one and two agents strategies. In Testing Software and Systems (ICTSS 2025), Lecture Notes in Computer Science (pp. 231–247). Springer. https://doi.org/10.1007/978-3-032-05188-2_15
+
+## Appendix A: Limitations and Dual-Use / Ethical Considerations
+
+LIMITATIONS_AFTER_RESULTS
+
+## Appendix B: LLM Usage Statement
+
+LLMUSE_AFTER_RESULTS
