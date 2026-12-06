@@ -1,0 +1,220 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "D-L",
+ "arm": "D",
+ "model": "llama3.1-8k",
+ "seed": 1,
+ "phase": "main",
+ "recall": 0.2105,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 30,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 686,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "An attacker could gain access to the web hosting company's control panel and download the customer database.",
+  "A rogue developer could intentionally insert malicious code into the e-commerce plug-in to exfiltrate customer data.",
+  "A customer's saved payment token can be stolen using a skimmer or keylogger on a public computer or their own device.",
+  "A networked printer's firmware or drivers could be exploited to extract customer data from print jobs.",
+  "A malicious login attempt on the admin panel could lead to an attacker guessing or cracking the owner's or managers' login credentials.",
+  "A cross-site scripting (XSS) vulnerability in the website's open-source content management system could allow an attacker to inject malicious code.",
+  "An attacker could exploit a SQL injection vulnerability in the e-commerce plug-in's database interactions.",
+  "A brute-force attack on the web hosting company's control panel login could grant access to the customer database.",
+  "An insider threat, such as a disgruntled employee, could intentionally copy or export the customer database.",
+  "A customer could unwittingly download malware onto their device from the website, allowing an attacker to steal their customer data.",
+  "An attacker could intercept customer data transmitted between the website and the card payment provider.",
+  "A rogue app or malware on the owner's or managers' phones could steal customer login credentials.",
+  "A zero-day exploit in the content management system or e-commerce plug-in could allow an attacker to access the customer database.",
+  "An attacker could obtain a copy of the customer database by exploiting a vulnerability in the web hosting company's backup process.",
+  "An insider threat, such as the freelance developer, could intentionally copy or export the customer database.",
+  "An attacker could exploit a vulnerability in the networked printers' firmware to extract customer data from print jobs.",
+  "A man-in-the-middle (MitM) attack on the website's HTTPS connection could allow an attacker to intercept customer data.",
+  "An attacker could exploit a vulnerability in the card payment provider's integration to steal customer payment tokens.",
+  "A rogue app or malware on the shared office computer could steal customer login credentials.",
+  "An attacker could gain access to the owner's or managers' office computer and steal the customer database.",
+  "An attacker could exploit a vulnerability in the website's open-source content management system to inject malicious code.",
+  "An insider threat, such as a staff member, could intentionally copy or export the customer database.",
+  "An attacker could obtain a copy of the customer database by exploiting a vulnerability in the backup process of the office computer.",
+  "An attacker could exploit a vulnerability in the card payment provider's API to steal customer payment tokens.",
+  "A brute-force attack on the owner's or managers' phone login could grant access to the customer database.",
+  "An attacker could exploit a vulnerability in the website's e-commerce plug-in to inject malicious code.",
+  "An attacker could gain access to the freelance developer's computer and steal the customer database.",
+  "An attacker could exploit a vulnerability in the networked printers' drivers to extract customer data from print jobs.",
+  "An attacker could obtain a copy of the customer database by exploiting a vulnerability in the web hosting company's database backup process.",
+  "An attacker could exploit a vulnerability in the card payment provider's tokenization process to steal customer payment tokens."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    7,
+    32,
+    0,
+    16,
+    6,
+    16,
+    0,
+    6,
+    0,
+    0,
+    0,
+    7,
+    0,
+    14,
+    0,
+    0,
+    0,
+    0,
+    6,
+    24,
+    31,
+    0,
+    14,
+    0,
+    6,
+    16,
+    15,
+    0,
+    0,
+    0
+   ],
+   "covered": [
+    6,
+    7,
+    14,
+    15,
+    16,
+    24,
+    31,
+    32
+   ],
+   "recall": 0.2105,
+   "n_zero": 15,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     2,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    0,
+    32,
+    6,
+    32,
+    6,
+    32,
+    32,
+    6,
+    35,
+    32,
+    23,
+    35,
+    17,
+    32,
+    35,
+    32,
+    23,
+    0,
+    6,
+    0,
+    32,
+    35,
+    14,
+    0,
+    6,
+    32,
+    0,
+    0,
+    32,
+    0
+   ],
+   "covered": [
+    6,
+    14,
+    17,
+    23,
+    32,
+    35
+   ],
+   "recall": 0.1579,
+   "n_zero": 7,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     1,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     0,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     1,
+     5
+    ]
+   }
+  }
+ }
+}

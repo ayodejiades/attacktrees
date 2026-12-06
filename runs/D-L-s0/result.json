@@ -1,0 +1,226 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "D-L",
+ "arm": "D",
+ "model": "llama3.1-8k",
+ "seed": 0,
+ "phase": "main",
+ "recall": 0.3158,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 30,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 438,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "Phishing attack on owner or managers to gain access to admin panel credentials.",
+  "Exploitation of open-source content management system vulnerabilities.",
+  "Malware infection of shared office computer used by owner and managers.",
+  "Hacking of freelance developer's computer or repository access.",
+  "Compromise of card payment provider's tokenization process.",
+  "Insider threat: intentional data exfiltration by a staff member.",
+  "Unsecured Wi-Fi or network printer allowing unauthorized access.",
+  "Malicious update of e-commerce plug-in by the web hosting company.",
+  "SQL injection attack on database through the online ordering website.",
+  "Cross-site scripting (XSS) vulnerability in the online ordering website.",
+  "Cross-site request forgery (CSRF) attack on admin panel or online ordering website.",
+  "Exploitation of vulnerabilities in web hosting company's server software.",
+  "Unpatched vulnerabilities in printer firmware allowing remote access.",
+  "Insider threat: unintentional data exposure through staff member's device.",
+  "Compromise of customer's device used for online ordering.",
+  "Man-in-the-middle (MITM) attack on customer's online ordering session.",
+  "Social engineering attack on web hosting company's support team.",
+  "Unsecured file sharing or storage of sensitive data.",
+  "Brute-force attack on admin panel or online ordering website login.",
+  "Use of stolen credentials for the owner, managers, or freelance developer.",
+  "Compromise of backup storage or backup process.",
+  "Unpatched vulnerabilities in content management system or e-commerce plug-in.",
+  "Insider threat: intentional or unintentional data exposure through shared computer.",
+  "Malware infection of customer's device through a compromised printer.",
+  "Unsecured network or printer allowing unauthorized access to database.",
+  "Hacking of web hosting company's control panel or access to customer database.",
+  "Unsecured file transfers or storage of sensitive data.",
+  "Compromise of card payment provider's security token.",
+  "Insider threat: intentional data exfiltration by a staff member through a third-party service.",
+  "Unpatched vulnerabilities in printer driver allowing remote access."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    5,
+    0,
+    25,
+    7,
+    0,
+    5,
+    23,
+    32,
+    0,
+    0,
+    0,
+    6,
+    0,
+    15,
+    0,
+    0,
+    5,
+    14,
+    6,
+    7,
+    14,
+    1,
+    13,
+    0,
+    7,
+    30,
+    13,
+    0,
+    33,
+    6
+   ],
+   "covered": [
+    1,
+    5,
+    6,
+    7,
+    13,
+    14,
+    15,
+    23,
+    25,
+    30,
+    32,
+    33
+   ],
+   "recall": 0.3158,
+   "n_zero": 10,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     1,
+     4
+    ],
+    "Compromising existing credentials": [
+     3,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     3,
+     3
+    ],
+    "AI-specific attack vectors": [
+     0,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     2,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    35,
+    32,
+    32,
+    32,
+    0,
+    34,
+    23,
+    32,
+    0,
+    0,
+    0,
+    32,
+    32,
+    14,
+    32,
+    23,
+    35,
+    14,
+    6,
+    8,
+    14,
+    17,
+    14,
+    32,
+    23,
+    32,
+    14,
+    0,
+    34,
+    32
+   ],
+   "covered": [
+    6,
+    8,
+    14,
+    17,
+    23,
+    32,
+    34,
+    35
+   ],
+   "recall": 0.2105,
+   "n_zero": 5,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     0,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     2,
+     5
+    ]
+   }
+  }
+ }
+}

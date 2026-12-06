@@ -1,0 +1,220 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "D-L",
+ "arm": "D",
+ "model": "llama3.1-8k",
+ "seed": 5,
+ "phase": "main",
+ "recall": 0.2632,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 29,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 648,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "An attacker could gain access to the shared office computer through a phishing email or malware infection to steal the customer database.",
+  "A rogue employee could intentionally access and download the customer database using their administrative login credentials.",
+  "The freelance developer could intentionally steal the customer database during their updates.",
+  "A brute-force attack on the admin panel login could allow an attacker to gain access and download the customer database.",
+  "An attacker could exploit a vulnerability in the content management system's open-source code to access and steal the customer database.",
+  "A SQL injection attack on the e-commerce plugin's database could allow an attacker to extract the customer database.",
+  "An attacker could hack into the web hosting company's servers and gain access to the customer database.",
+  "A cross-site scripting (XSS) attack on the website's front-end could allow an attacker to steal sensitive data, including the customer database.",
+  "An attacker could intercept and steal the saved payment tokens from the card payment provider's API.",
+  "An insider threat from a disgruntled employee could lead to a data breach.",
+  "A physical attack on the networked printers in each shop could allow an attacker to access the customer database.",
+  "An attacker could exploit a vulnerability in the card payment provider's API to steal the saved payment tokens.",
+  "An attacker could use social engineering to trick the owner or managers into revealing their login credentials.",
+  "A password cracking tool could be used to guess the admin panel login credentials.",
+  "An attacker could install a keylogger on the shared office computer to capture login credentials.",
+  "An attacker could exploit a vulnerability in the web hosting company's servers to access the customer database.",
+  "An attacker could use a man-in-the-middle (MitM) attack to intercept and steal sensitive data, including the customer database.",
+  "An attacker could steal a backup of the customer database from the web hosting company's servers.",
+  "An attacker could exploit a vulnerability in the e-commerce plugin's code to access and steal the customer database.",
+  "An attacker could use a SQL injection attack on the database to extract sensitive data, including the customer database.",
+  "An attacker could hack into the networked printers in each shop to access the customer database.",
+  "An attacker could exploit a vulnerability in the card payment provider's API to steal sensitive data.",
+  "An attacker could use a phishing email to trick a staff member into revealing their login credentials.",
+  "A rogue staff member could intentionally access and download the customer database using their login credentials.",
+  "An attacker could install malware on the shared office computer to capture sensitive data, including the customer database.",
+  "An attacker could exploit a vulnerability in the content management system's code to access and steal the customer database.",
+  "An attacker could use a brute-force attack on the networked printers' login credentials to access the customer database.",
+  "An attacker could steal a backup of the customer database from the bakery's premises.",
+  "An attacker could use a password cracking tool to guess the login credentials for the card payment provider's API."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    5,
+    8,
+    12,
+    6,
+    32,
+    0,
+    30,
+    0,
+    0,
+    34,
+    0,
+    0,
+    5,
+    6,
+    7,
+    0,
+    23,
+    14,
+    0,
+    0,
+    0,
+    0,
+    5,
+    7,
+    7,
+    0,
+    6,
+    14,
+    6
+   ],
+   "covered": [
+    5,
+    6,
+    7,
+    8,
+    12,
+    14,
+    23,
+    30,
+    32,
+    34
+   ],
+   "recall": 0.2632,
+   "n_zero": 11,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     4,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     0,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     1,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    0,
+    34,
+    0,
+    6,
+    32,
+    0,
+    32,
+    0,
+    8,
+    34,
+    0,
+    32,
+    6,
+    6,
+    6,
+    31,
+    23,
+    32,
+    0,
+    0,
+    0,
+    0,
+    6,
+    6,
+    0,
+    0,
+    6,
+    14,
+    6
+   ],
+   "covered": [
+    6,
+    8,
+    14,
+    23,
+    31,
+    32,
+    34
+   ],
+   "recall": 0.1842,
+   "n_zero": 11,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     0,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     0,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     1,
+     5
+    ]
+   }
+  }
+ }
+}

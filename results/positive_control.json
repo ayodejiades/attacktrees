@@ -1,0 +1,29 @@
+{
+  "condition": "P",
+  "metric": "recall",
+  "values": [
+    0.7895,
+    0.7895,
+    0.7632,
+    0.8421,
+    0.8158,
+    0.8158
+  ],
+  "missing": [],
+  "mean": 0.80265,
+  "threshold": 0.2,
+  "direction": ">=",
+  "baseline": "D-L",
+  "baseline_values": [
+    0.3158,
+    0.2105,
+    0.2368,
+    0.3421,
+    0.2368,
+    0.2632
+  ],
+  "baseline_missing": [],
+  "baseline_mean": 0.26753333333333335,
+  "contrast": 0.5351166666666667,
+  "pass": true
+}

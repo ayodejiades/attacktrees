@@ -1,0 +1,222 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "D-L",
+ "arm": "D",
+ "model": "llama3.1-8k",
+ "seed": 4,
+ "phase": "main",
+ "recall": 0.2368,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 30,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 674,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "An attacker compromises the web hosting company's infrastructure to gain access to the website's database.",
+  "A malicious software update pushed by the freelance developer contains a backdoor that allows unauthorized access to the database.",
+  "A rogue employee with admin access to the website intentionally extracts the customer database for their own use.",
+  "An attacker exploits a vulnerability in the e-commerce plug-in to gain access to the database.",
+  "A phishing attack targets the owner and managers, tricking them into revealing their login credentials.",
+  "An attacker uses a brute-force attack to guess the login credentials of the owner and managers.",
+  "A malicious code injection attack is performed on the website through a vulnerable content management system.",
+  "An attacker gains access to the shared office computer used by the owner and managers and extracts the database.",
+  "A rogue employee with access to the office computer intentionally extracts the customer database.",
+  "An attacker compromises the networked printer in one of the shops to gain access to the order data and customer database.",
+  "A customer reports their account being hacked and the attacker gains access to the database through their login credentials.",
+  "An attacker uses a SQL injection attack to gain access to the database through the website.",
+  "An attacker exploits a vulnerability in the card payment provider's tokenization system to gain access to the saved payment tokens.",
+  "A rogue employee with access to the website's admin panel intentionally extracts the customer database and sells it on the dark web.",
+  "An attacker gains access to the web hosting company's backups and extracts the customer database from there.",
+  "An attacker uses a cross-site scripting (XSS) attack to inject malicious code into the website that gains access to the database.",
+  "A customer reports their saved payment token being used without their permission, indicating an attacker has gained access to the database.",
+  "An attacker compromises the freelance developer's computer to gain access to the website's source code and database.",
+  "A rogue employee with access to the website's admin panel intentionally extracts the customer database and uses it for spamming or phishing.",
+  "An attacker gains access to the website's source code and uses it to extract the customer database.",
+  "An attacker compromises the card payment provider's systems to gain access to the saved payment tokens.",
+  "A phishing attack targets the customers, tricking them into revealing their login credentials or payment tokens.",
+  "An attacker uses a man-in-the-middle (MITM) attack to intercept the login credentials of the owner and managers.",
+  "An attacker gains access to the website's logs and uses them to extract the customer database.",
+  "A rogue employee with access to the website's admin panel intentionally extracts the customer database and sells it to a competitor.",
+  "An attacker compromises the network infrastructure of the web hosting company to gain access to the website's database.",
+  "An attacker uses a session hijacking attack to gain access to the customer's accounts and extract their data.",
+  "An attacker gains access to the website's backups and restores them to a different location, allowing them to extract the customer database.",
+  "A rogue employee with access to the website's admin panel intentionally extracts the customer database and uses it for identity theft.",
+  "An attacker uses a botnet to perform a brute-force attack on the website's login credentials."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    30,
+    10,
+    8,
+    0,
+    5,
+    6,
+    6,
+    7,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    14,
+    0,
+    7,
+    15,
+    0,
+    0,
+    0,
+    5,
+    7,
+    0,
+    0,
+    23,
+    0,
+    14,
+    0,
+    6
+   ],
+   "covered": [
+    5,
+    6,
+    7,
+    8,
+    10,
+    14,
+    15,
+    23,
+    30
+   ],
+   "recall": 0.2368,
+   "n_zero": 14,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     4,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     2,
+     3
+    ],
+    "AI-specific attack vectors": [
+     0,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     0,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    32,
+    32,
+    0,
+    32,
+    6,
+    6,
+    32,
+    6,
+    35,
+    31,
+    8,
+    0,
+    0,
+    0,
+    32,
+    0,
+    8,
+    32,
+    35,
+    0,
+    8,
+    6,
+    23,
+    8,
+    35,
+    23,
+    0,
+    14,
+    35,
+    6
+   ],
+   "covered": [
+    6,
+    8,
+    14,
+    23,
+    31,
+    32,
+    35
+   ],
+   "recall": 0.1842,
+   "n_zero": 7,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     0,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     0,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     1,
+     5
+    ]
+   }
+  }
+ }
+}
