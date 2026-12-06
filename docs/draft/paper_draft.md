@@ -36,7 +36,9 @@ Judging and metric. Every item is labelled by two local judges, qwen2.5:7b (prim
 
 Positive control. P gives llama3.1 the 38 vectors and asks for one concrete sentence per vector applied to Meridian; each sentence is then judged without its number. If the instrument works, P's recall must exceed the llama3.1 decoy by at least 0.20; the grid ran P and the decoy first and would have stopped otherwise. P also measures each judge's accuracy on items with a known answer.
 
-Preregistration and reference labels. The design, hypotheses and decision rule were frozen before any main run (tag prereg-v1). After the freeze we added one exploratory check, recorded as deviation D1: Claude Opus 5.5 labelled a stratified random sample of judged items with the same 38-vector prompt, LABELS_AFTER_RESULTS.
+Sampling seeds. Each call's seed is 1000 times the run seed plus the call's index within the run. Arms that share a prompt therefore share their first call: T and TL revise the very tree that T0 reports for the same seed, and S1's list is the first of U3's three lists. We analyse every contrast as unpaired, which ignores this positive correlation; the intervals are therefore no narrower than a paired analysis would give.
+
+Preregistration and deviations. The design, hypotheses and decision rule were frozen before any main run (tag prereg-v1). Two exploratory checks were added after the freeze and are recorded as deviations. D1: Claude Opus 5.5 labelled a stratified random sample of judged items (up to ten per arm) with the same 38-vector prompt, to measure how often each local judge picks the vector a stronger model picks. D2: because that agreement was low, Claude labelled every distinct item, and we report every result again under its labels. The primary judge and every preregistered test are unchanged; D1 and D2 are exploratory. LABELS_AFTER_RESULTS
 
 ## 4. Results
 
@@ -58,7 +60,7 @@ Preregistration: https://github.com/ayodejiades/attacktrees/tree/prereg-v1
 
 ## Author Contributions
 
-AUTHORS_AFTER_RESULTS
+Ayodeji Adesegun chose the research question, approved the design, the preregistration and both deviations, and reviewed and edited the report. Claude Opus 5.5 (Anthropic), working as a coding agent in Claude Code under the author's direction, wrote the harness and analysis code and drafted the text of this report; Appendix B gives the details.
 
 ## References
 
@@ -88,8 +90,12 @@ Zelenskiy, L., & Sadovykh, A. (2025). Extracting threats from system description
 
 ## Appendix A: Limitations and Dual-Use / Ethical Considerations
 
-LIMITATIONS_AFTER_RESULTS
+Limitations. We use one fictional system, one threat goal and one answer key. RAND's 38 vectors are an expert list, not an exhaustive one: a valid attack that RAND does not list scores nothing, and an arm that finds such attacks is under-counted. The generators are 7B and 8B models run locally; the Claude ceiling arms test only whether the direction of the main contrast holds for one frontier model, which may have read the RAND report. The interim RAND report appeared in 2023, within llama3.1's training window, so contamination of the primary model cannot be ruled out, only bounded by the decoy and the gap between arms that share the same model. Calls, not tokens, are matched: the arms differ in output length, which the length-matched check (U3 cut to 30 items) addresses only for the main contrast. Six seeds per arm give wide intervals; the null results on H2 and H3 are absences of evidence at this sample size, not evidence of no effect. The preregistered parser reads tree leaves from lines marked "LEAF:"; a tree written without those markers scores zero, and we report the main contrasts again with those runs dropped. The local judges are noisy on the exact vector, which is why we add the Claude re-judge; a stronger judge is not ground truth either, and the author's own labels cover only a sample when present.
+
+What this study does not establish. It does not establish that critic loops never help threat modelling: other critics, larger models, more rounds, retrieval or tool use could change the result. It does not establish that any arm's list is a usable threat model for a real laboratory, nor that recall of RAND's vectors measures the quality of a threat model beyond coverage of that list.
+
+Dual-use. The attack vectors scored here are those RAND published, at the level of detail of its public report. The system is fictional and the generated lists describe generic attack classes, not operational steps; we release them so that the scoring can be checked. The work is aimed at defenders choosing how to spend model calls on threat modelling, and it gives an attacker nothing that the RAND report does not already give.
 
 ## Appendix B: LLM Usage Statement
 
-LLMUSE_AFTER_RESULTS
+Claude Opus 5.5 (Anthropic), used through Claude Code, wrote the experiment harness, the analysis scripts and the figures, and drafted the text of every section of this report at the author's instruction. The author reviewed and edited the draft. Every number in the report is generated by a script in the repository and checked against the claims table (results/claims.json); no number was typed by hand. Claude Opus 5.5 also appears in the study itself, in three roles, each disclosed where it is used: as the ceiling generator arms S1-K and T-K, as the reference labeller of deviation D1, and as the exploratory judge of deviation D2. The generators and judges of the main experiment are llama3.1:8b and qwen2.5:7b, run locally. Every model call, including every Claude call, is logged in the repository's call ledger.
