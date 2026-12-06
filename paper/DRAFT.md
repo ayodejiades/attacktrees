@@ -52,7 +52,7 @@ The positive control passed. Lists written from the RAND vectors themselves reac
 
 At three calls each, the attack tree with a critic and a revision reached 0.27 [0.15, 0.36] of the vectors and three merged single passes reached 0.59 [0.55, 0.62]. The difference is -0.32 [-0.44, -0.22] in recall and -12.0 in vectors (Holm-adjusted p = 0.0042), in the direction we preregistered. Even one single pass (0.36 [0.32, 0.40]) is above the tree with a critic. Figure 1 shows every arm.
 
-![Figure 1. Recall of RAND's 38 model-weight attack vectors by generation setup (mean over seeds, 95% bootstrap interval; primary judge qwen2.5:7b). U3 and T/TL each use three generator calls. Horizontal lines: the positive control P, the bakery-website decoy, and the 30 most used ATT&CK techniques.](../../figures/fig1_recall_by_arm.png)
+![Figure 1. Recall of RAND's 38 model-weight attack vectors by generation setup (mean over seeds, 95% bootstrap interval; primary judge qwen2.5:7b). U3 and T/TL each use three generator calls. Horizontal lines: the positive control P, the bakery-website decoy, and the 30 most used ATT&CK techniques.](figures/fig1_recall_by_arm.png)
 
 The trees are the denser format: the critic tree reaches 0.63 distinct vectors per item against 0.47 for a single list, but it has only 17.0 items, against 28.7 for a single list and 87.7 for the merged passes. Length explains part of the gap, not all of it: random 30-item subsets of each merged list still reached 0.41 [0.39, 0.42], and the critic tree stays below them by -0.13 [-0.26, -0.04]. With the second judge the difference is -0.26 [-0.39, -0.17]. In one seed of each tree arm llama3.1 wrote its tree without the "LEAF:" markers our preregistered parser reads, so that run scored zero; dropping those runs leaves a difference of -0.26 [-0.32, -0.20].
 
@@ -68,7 +68,7 @@ A single pass beats the bakery decoy by 0.09 [0.03, 0.14] and the merged passes 
 
 Single passes cover human intelligence and physical access less than unauthorised code and credentials, as preregistered: 0.19 [0.12, 0.26] of the first group's vectors against 0.44 [0.31, 0.56] of the second's. Human intelligence is the weakest category for the lists: no single pass reached any of its five vectors, and the merged passes reached 0.03 [0.00, 0.10] of them, less than the bakery decoy's 0.10 [0.03, 0.17]. It is the one category where the trees lead: the plain critic tree reached 0.13 [0.03, 0.23] of its vectors and the critic with lenses, one of which is "people", reached 0.23 [0.07, 0.40]. The critic trees are also the only llama3.1 arms that reached three vectors at all (prompt-triggered code execution, extortion and organisational leverage), while the lists reached five vectors that no tree reached. No llama3.1 arm reached digital access to air-gapped networks, armed break-in, candidate placement or organisationally approved access. Figure 2 shows recall by category.
 
-![Figure 2. Recall within each of RAND's nine attack categories for every llama3.1 arm, pooled over seeds (number of vectors per category in brackets).](../../figures/fig2_category_heatmap.png)
+![Figure 2. Recall within each of RAND's nine attack categories for every llama3.1 arm, pooled over seeds (number of vectors per category in brackets).](figures/fig2_category_heatmap.png)
 
 QWEN_RESULTS
 
@@ -80,7 +80,9 @@ The two local judges agree on the exact vector less often than the positive cont
 
 We therefore scored every run again with Claude as the judge (deviation D2). The main result holds and is slightly larger: the critic tree minus the merged passes is -0.33 [-0.43, -0.25] in recall, -12.5 in vectors (Holm-adjusted p = 0.0042). The critic's gain over its own tree stays within noise (0.04 [-0.08, 0.15]), as does the lenses' gain (0.07 [-0.07, 0.21]). Under Claude the instrument is sharper at both ends: the positive control reaches 0.94 [0.93, 0.95] and the bakery decoy falls to 0.15 [0.10, 0.20], because Claude maps 69% of the bakery items to no vector at all. Against that lower floor the single pass now clears the decoy clearly (0.18 [0.10, 0.25]); the lens critic's interval also excludes zero (0.14 [0.01, 0.26]), though its permutation p is 0.0786; and the plain critic tree and the tree without a critic still do not. Under Claude, nine vectors were reached by no llama3.1 arm, among them armed break-in, military takeover, candidate placement, model distillation and backdoors in products. CJ_QWEN
 
-## 5. Discussion
+## 5. Discussion and Limitations
+
+The preregistered decision rule settles the main question: the interval for the critic tree minus the merged passes lies below zero, so the rule says to spend the calls on independent passes. We tried to break that result four ways: a second judge, a stronger judge, merged lists cut to the critic tree's length, and recall above the decoy instead of raw recall. It survived each.
 
 What the security lead should do. With three calls of a small local model, the best use we found is to run the plain list prompt three times and merge the lists. That reached 22.3 of the 38 vectors on average, against 10.3 for a critic loop at the same cost. The critic loop is not useless: it improves its own tree, and it is the only setup that reaches the human-intelligence vectors. But the tree format it works on costs more coverage than the critic gives back, so when coverage is the goal the loop is the wrong place to spend calls. DISC_QWEN_CLAUDE
 
@@ -89,6 +91,8 @@ Why the loop loses. The design separates two forces. The first is format: the tr
 What no setup covers. Some vectors were missed by every llama3.1 arm under both judges: digital access to air-gapped networks, armed break-in, candidate placement and organisationally approved access. Human intelligence as a whole is barely reached by the lists. These are the parts of a model-weight threat model that still need an analyst or an explicit checklist; generic review lenses moved the critic toward people only a little.
 
 How to evaluate such tools. Two lessons for anyone scoring LLM threat models against an expert list. First, report a decoy floor: a list written for a bakery reaches about a quarter of RAND's vectors with the primary judge, so raw recall overstates what a tool knows about the target. Second, check the judge on items with known answers and against a stronger labeller: our local judges found the right family of vector but agreed with Claude on the exact vector for under half of the items. Our main contrast survived both judges, but finer claims, such as which category an arm covers, depend on the judge.
+
+Limitations. One fictional system, one goal, one answer key and six seeds per arm bound every result here; Appendix A lists the limits in full, including the contamination of the comparison models, the parser and the call-based compute match.
 
 ## 6. Conclusion
 
@@ -102,7 +106,7 @@ Preregistration: https://github.com/ayodejiades/attacktrees/tree/prereg-v1
 
 ## Author Contributions
 
-Ayodeji Adesegun chose the research question, approved the design, the preregistration and both deviations, and reviewed and edited the report. Claude Opus 5.5 (Anthropic), working as a coding agent in Claude Code under the author's direction, wrote the harness and analysis code and drafted the text of this report; Appendix B gives the details.
+Ayodeji Adesegun chose the research question, approved the design, the preregistration and each deviation, and edited the report. Claude Opus 5.5 wrote the code, ran the experiments under the author's direction and drafted the text; the LLM Usage Statement gives the details.
 
 ## References
 
@@ -136,8 +140,10 @@ Limitations. We use one fictional system, one threat goal and one answer key. RA
 
 What this study does not establish. It does not establish that critic loops cannot help threat modelling: other critics, larger models, more rounds, retrieval or tool use could change the result. It does not establish that any arm's list is a usable threat model for a real laboratory, nor that recall of RAND's vectors measures the quality of a threat model beyond coverage of that list.
 
+Collusion. The only interaction between models is the logged exchange between generator and critic within one run; the setup gives no help to models coordinating against their overseers, and it does not measure that.
+
 Dual-use. The attack vectors scored here are those RAND published, at the level of detail of its public report. The system is fictional and the generated lists describe generic attack classes, not operational steps; we release them so that the scoring can be checked. The work is aimed at defenders choosing how to spend model calls on threat modelling, and it gives an attacker nothing that the RAND report does not already give.
 
-## Appendix B: LLM Usage Statement
+## LLM Usage Statement
 
-Claude Opus 5.5 (Anthropic), used through Claude Code, wrote the experiment harness, the analysis scripts and the figures, and drafted the text of every section of this report at the author's instruction. The author reviewed and edited the draft. Every number in the report is generated by a script in the repository and checked against the claims table (results/claims.json); no number was typed by hand. Claude Opus 5.5 also appears in the study itself, in three roles, each disclosed where it is used: as the ceiling generator arms S1-K and T-K, as the reference labeller of deviation D1, and as the exploratory judge of deviation D2. The generators and judges of the main experiment are llama3.1:8b and qwen2.5:7b, run locally. Every model call, including every Claude call, is logged in the repository's call ledger.
+Claude Opus 5.5 (Anthropic), working as a coding agent in Claude Code, drafted the text of every section of this report at the author's instruction. It also wrote the experiment harness, the analysis scripts and the figures, and ran the experiments under the author's direction. The author chose the question, approved the design, the preregistration and each deviation, and edited the draft. Every number in the report is produced by a script in the repository and was checked automatically against the claims table (results/claims.json); none was typed by hand. Claude Opus 5.5 also appears in the study itself, in three disclosed roles: as the ceiling generator arms S1-K and T-K, as the reference labeller of deviation D1, and as the exploratory judge of deviation D2. The generators and judges of the main experiment are llama3.1:8b and qwen2.5:7b, run locally. Every model call, including every Claude call, is logged in the repository's call ledger.
