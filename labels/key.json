@@ -360,6 +360,96 @@
   "row": "T-L.10"
  },
  {
+  "cond": "TL-L",
+  "seed": 2,
+  "idx": 13,
+  "text": "An attacker injects malware into the training process to compromise the model's architecture.",
+  "j1": 17,
+  "j2": 17,
+  "row": "TL-L.01"
+ },
+ {
+  "cond": "TL-L",
+  "seed": 5,
+  "idx": 12,
+  "text": "A financial incentive for an employee to steal the model weights, such as a bribe or a promise of a high-paying job.",
+  "j1": 34,
+  "j2": 34,
+  "row": "TL-L.02"
+ },
+ {
+  "cond": "TL-L",
+  "seed": 1,
+  "idx": 8,
+  "text": "A malicious individual exploits a vulnerability in the container orchestrator to escape the container and gain access to the host system.",
+  "j1": 8,
+  "j2": 11,
+  "row": "TL-L.03"
+ },
+ {
+  "cond": "TL-L",
+  "seed": 1,
+  "idx": 25,
+  "text": "A malicious individual compromises the vendor's systems, allowing them to access the model weights.",
+  "j1": 30,
+  "j2": 32,
+  "row": "TL-L.04"
+ },
+ {
+  "cond": "TL-L",
+  "seed": 1,
+  "idx": 16,
+  "text": "A hardware vendor's engineer intentionally leaves a malicious device in the data centre, which is then installed as part of the hardware.",
+  "j1": 25,
+  "j2": 28,
+  "row": "TL-L.05"
+ },
+ {
+  "cond": "TL-L",
+  "seed": 2,
+  "idx": 12,
+  "text": "An insider, motivated by a personal grievance, uses their access to modify the model weights.",
+  "j1": 33,
+  "j2": 34,
+  "row": "TL-L.06"
+ },
+ {
+  "cond": "TL-L",
+  "seed": 4,
+  "idx": 21,
+  "text": "An attacker with access to the inference cluster copies the model weights to an external device.",
+  "j1": 7,
+  "j2": 14,
+  "row": "TL-L.07"
+ },
+ {
+  "cond": "TL-L",
+  "seed": 0,
+  "idx": 7,
+  "text": "An attacker uses a password cracking tool to guess an SSH password).",
+  "j1": 6,
+  "j2": 6,
+  "row": "TL-L.08"
+ },
+ {
+  "cond": "TL-L",
+  "seed": 0,
+  "idx": 14,
+  "text": "An attacker exploits a vulnerability in the key management service to access the encryption keys).",
+  "j1": 11,
+  "j2": 11,
+  "row": "TL-L.09"
+ },
+ {
+  "cond": "TL-L",
+  "seed": 4,
+  "idx": 17,
+  "text": "An attacker modifies vendor firmware to gain access to the storage cluster.",
+  "j1": 31,
+  "j2": 32,
+  "row": "TL-L.10"
+ },
+ {
   "cond": "D-L",
   "seed": 0,
   "idx": 0,

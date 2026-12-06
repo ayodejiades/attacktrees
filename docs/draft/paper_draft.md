@@ -1,4 +1,4 @@
-# TITLE_AFTER_RESULTS
+# Three Passes Beat a Critic: Local LLM Attack Trees Find Fewer of RAND's Model-Weight Theft Vectors at Equal Calls
 
 Ayodeji Adesegun, Independent Researcher
 
@@ -6,7 +6,7 @@ With Apart Research
 
 ## Abstract
 
-ABSTRACT_AFTER_RESULTS
+Agent frameworks for threat modelling now pair an attack-tree generator with a critic that looks for gaps. We ask whether, at the same number of model calls, such a loop finds more of the 38 attack vectors that RAND lists for stealing frontier model weights than independent single passes do. A local model, llama3.1:8b, whose training data predates the final RAND report, threat-modelled a fictional AI developer; local judges mapped each item to RAND's list, and Claude Opus 5.5 re-judged every item as an exploratory check. A positive control passed: lists written from the vectors reached 0.80 of them, against 0.27 for a decoy that threat-models a bakery. At three calls each, an attack tree with a critic and a revision reached 0.27 of the vectors and three merged single passes reached 0.59, a difference of -0.32 [-0.44, -0.22] (Holm-adjusted p = 0.0042). The gap held under the second judge, under Claude (-0.33), and with the merged lists cut to 30 items. QWEN_ABS The critic improved its own tree in every parsed seed, by 0.07 on average, and generic review lenses added nothing measurable; writing a tree instead of a list changed recall by -0.15 before any critique. Trees led only on human-intelligence vectors, which lists almost never reached. For a security lead with a small budget, independent passes are the better use of calls, and several of RAND's vectors still need a human.
 
 ## 1. Introduction
 
