@@ -16,7 +16,7 @@ We ran the comparison at equal calls. A fictional developer, Meridian AI, keeps 
 
 The main contrast is a tree with a critic and a revision (three calls) against three independent single passes merged (three calls). Around it we place a single pass, a tree without a critic, a critic given six generic review lenses, the STRIDE GPT prompt (Adams, 2024), a non-LLM list of the 30 most used ATT&CK techniques, a decoy that threat-models an unrelated bakery website, and a positive control that checks the judge on sentences whose correct vector is known.
 
-CONTRIBUTIONS_AFTER_RESULTS
+Our contributions are four. First, a test of a generator-critic loop for threat modelling at equal calls, with an ablation (no critic) and an intervention (critic lenses), scored against an expert answer key that the primary model predates. Second, the finding that independent passes beat the critic loop at equal calls, which survives a second judge, a stronger judge and length matching. Third, a set of instrument checks that we recommend for any evaluation of LLM threat models against an expert list: a positive control, a decoy floor and a re-judge with a stronger model. Fourth, the list of RAND vectors that no setup reached, which is where an analyst's time should go.
 
 ## 2. Related Work and What Is New
 
@@ -38,7 +38,7 @@ Positive control. P gives llama3.1 the 38 vectors and asks for one concrete sent
 
 Sampling seeds. Each call's seed is 1000 times the run seed plus the call's index within the run. Arms that share a prompt therefore share their first call: T and TL revise the very tree that T0 reports for the same seed, and S1's list is the first of U3's three lists. We analyse every contrast as unpaired, which ignores this positive correlation; the intervals are therefore no narrower than a paired analysis would give.
 
-Preregistration and deviations. The design, hypotheses and decision rule were frozen before any main run (tag prereg-v1). Two exploratory checks were added after the freeze and are recorded as deviations. D1: Claude Opus 5.5 labelled a stratified random sample of judged items (up to ten per arm) with the same 38-vector prompt, to measure how often each local judge picks the vector a stronger model picks. D2: because that agreement was low, Claude labelled every distinct item, and we report every result again under its labels. The primary judge and every preregistered test are unchanged; D1 and D2 are exploratory. LABELS_AFTER_RESULTS
+Preregistration and deviations. The design, hypotheses and decision rule were frozen before any main run (tag prereg-v1). Two exploratory checks were added after the freeze and are recorded as deviations. D1: Claude Opus 5.5 labelled a stratified random sample of judged items (up to ten per arm) with the same 38-vector prompt, to measure how often each local judge picks the vector a stronger model picks. D2: because that agreement was low, Claude labelled every distinct item, and we report every result again under its labels. The primary judge and every preregistered test are unchanged; D1 and D2 are exploratory.
 
 ## 4. Results
 
