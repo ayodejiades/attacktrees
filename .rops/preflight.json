@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "id": 1,
+      "name": "lint",
+      "status": "FAIL",
+      "detail": "17 FAIL: FAIL L01 line 3: abstract is 1 words; the minimum is 150 (allowed 150–250)",
+      "fix": "rops-lint /Users/nifemi/Research/attacktrees/paper/paper.md --sprint /Users/nifemi/Research/attacktrees/.rops/sprint.json"
+    },
+    {
+      "id": 2,
+      "name": "claims",
+      "status": "FAIL",
+      "detail": "rops-claims: duplicate claim id: cfg.temperature",
+      "fix": "rops-claims build /Users/nifemi/Research/attacktrees"
+    },
+    {
+      "id": 3,
+      "name": "prereg",
+      "status": "PASS",
+      "detail": "the preregistration matches its freeze",
+      "fix": ""
+    },
+    {
+      "id": 4,
+      "name": "positive control",
+      "status": "PASS",
+      "detail": "results/positive_control.json is present",
+      "fix": ""
+    },
+    {
+      "id": 5,
+      "name": "truncation",
+      "status": "PASS",
+      "detail": "no condition exceeds the truncation limit",
+      "fix": ""
+    },
+    {
+      "id": 6,
+      "name": "redteam",
+      "status": "FAIL",
+      "detail": "A1: Status must be fixed, limited or rejected",
+      "fix": "rops-redteam check /Users/nifemi/Research/attacktrees"
+    },
+    {
+      "id": 7,
+      "name": "reproduce",
+      "status": "PASS",
+      "detail": "README.md has ## Reproduce and its targets exist",
+      "fix": ""
+    },
+    {
+      "id": 8,
+      "name": "pdf",
+      "status": "SKIP",
+      "detail": "run rops-doc pull, or pass --pdf, before submitting",
+      "fix": "rops-doc pull /Users/nifemi/Research/attacktrees"
+    },
+    {
+      "id": 9,
+      "name": "git clean",
+      "status": "FAIL",
+      "detail": "uncommitted changes: runs/calls.jsonl, .rops/template.docx, figures/captions.json",
+      "fix": "git -C /Users/nifemi/Research/attacktrees add -A && git -C /Users/nifemi/Research/attacktrees commit -m 'pre-submission'"
+    },
+    {
+      "id": 10,
+      "name": "pushed",
+      "status": "FAIL",
+      "detail": "11 commit(s) not pushed to origin/main",
+      "fix": "git -C /Users/nifemi/Research/attacktrees push"
+    },
+    {
+      "id": 11,
+      "name": "public repo",
+      "status": "FAIL",
+      "detail": "ayodejiades/attacktrees is PRIVATE, not PUBLIC",
+      "fix": "gh repo edit ayodejiades/attacktrees --visibility public --accept-visibility-change-consequences"
+    },
+    {
+      "id": 12,
+      "name": "links live",
+      "status": "FAIL",
+      "detail": "not live: https://github.com/ayodejiades/attacktrees (404)",
+      "fix": "fix or publish the link in paper/paper.md and paper/LINKS.md"
+    },
+    {
+      "id": 13,
+      "name": "deadline",
+      "status": "PASS",
+      "detail": "0d 20h 27m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
+      "fix": ""
+    },
+    {
+      "id": 14,
+      "name": "document",
+      "status": "SKIP",
+      "detail": "the Google Doc is the paper: rops-doc pull before submitting",
+      "fix": "rops-doc pull /Users/nifemi/Research/attacktrees"
+    },
+    {
+      "id": 15,
+      "name": "coverage",
+      "status": "SKIP",
+      "detail": "no paper/OUTLINE.md",
+      "fix": "rops-outline build /Users/nifemi/Research/attacktrees"
+    },
+    {
+      "id": 16,
+      "name": "disclosure",
+      "status": "SKIP",
+      "detail": "no agent drafting (.rops/agent-draft.json is absent)",
+      "fix": ""
+    }
+  ],
+  "pass": 5,
+  "fail": 7,
+  "skip": 4
+}

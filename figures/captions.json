@@ -1,0 +1,5 @@
+{
+ "fig1_recall_by_arm.png": "Recall of RAND's 38 model-weight attack vectors by generation setup (mean over seeds, 95% bootstrap interval; primary judge qwen2.5:7b). U3 and T/TL each use three generator calls. Horizontal lines: the positive control P, the bakery-website decoy, and the 30 most used ATT&CK techniques.",
+ "fig2_category_heatmap.png": "Recall within each of RAND's nine attack categories for every llama3.1 arm, pooled over seeds (number of vectors per category in brackets).",
+ "fig3_vector_coverage.png": "How often each of the 38 vectors is covered across all llama3.1 generator runs, coloured by RAND category; vectors at the bottom are the blind spots."
+}

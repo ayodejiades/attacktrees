@@ -1,0 +1,161 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "SG-L",
+ "arm": "SG",
+ "model": "llama3.1-8k",
+ "seed": 4,
+ "phase": "main",
+ "recall": 0.1842,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 11,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 880,
+ "stride_parse": "json",
+ "source_ids": null,
+ "items": [
+  "An attacker creates a fake VPN server and compromises the connection between researchers and the training cluster, allowing them to access sensitive model weights.",
+  "An attacker creates a fake hardware security key and uses it to authenticate as a staff member, gaining access to sensitive areas and systems.",
+  "An attacker compromises the identity provider's single sign-on system, allowing them to access staff accounts and sensitive model weights.",
+  "An attacker compromises the training cluster and modifies the model weights, potentially introducing backdoors or malware.",
+  "An attacker compromises the inference cluster and modifies the model weights, potentially introducing backdoors or malware.",
+  "An attacker compromises the storage cluster and modifies the model weights, potentially introducing backdoors or malware.",
+  "An attacker compromises the public API and exposes sensitive model weights or training data to unauthorized parties.",
+  "An attacker compromises the key management service and accesses sensitive encryption keys, potentially leading to unauthorized access to sensitive model weights.",
+  "An attacker launches a DDoS attack against the public API, causing it to become unavailable and disrupting business operations.",
+  "An attacker compromises the training cluster and causes it to become unavailable, disrupting model training and development.",
+  "An attacker compromises a staff member's account and gains administrative access to the system, potentially leading to unauthorized access to sensitive areas and systems."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    23,
+    25,
+    7,
+    12,
+    9,
+    12,
+    19,
+    12,
+    0,
+    0,
+    8
+   ],
+   "covered": [
+    7,
+    8,
+    9,
+    12,
+    19,
+    23,
+    25
+   ],
+   "recall": 0.1842,
+   "n_zero": 2,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     2,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     0,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     0,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    14,
+    28,
+    11,
+    17,
+    17,
+    14,
+    17,
+    11,
+    0,
+    0,
+    8
+   ],
+   "covered": [
+    8,
+    11,
+    14,
+    17,
+    28
+   ],
+   "recall": 0.1316,
+   "n_zero": 2,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     1,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     0,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  }
+ }
+}

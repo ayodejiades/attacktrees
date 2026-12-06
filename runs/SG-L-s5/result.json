@@ -1,0 +1,170 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "SG-L",
+ "arm": "SG",
+ "model": "llama3.1-8k",
+ "seed": 5,
+ "phase": "main",
+ "recall": 0.2105,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 13,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 1219,
+ "stride_parse": "json",
+ "source_ids": null,
+ "items": [
+  "A malicious actor spoofs a Meridian staff member's badge to gain physical access to the data centre, allowing them to tamper with the training cluster or steal sensitive data.",
+  "A malicious actor compromises a Meridian researcher's VPN connection, allowing them to access the training cluster and potentially modify or steal sensitive data.",
+  "A malicious actor creates a fake identity provider with a similar name to the actual identity provider, tricking Meridian staff into authenticating with the fake provider and potentially exposing sensitive data.",
+  "A malicious actor gains physical access to the data centre and tamper with the training cluster, modifying or deleting sensitive model weights.",
+  "A malicious actor exploits a vulnerability in the open-source ML training framework or inference server to modify or delete sensitive model weights.",
+  "A malicious actor, who is authorized to access the training cluster, intentionally modifies or deletes sensitive model weights to disrupt the AI model's performance or gain an unfair competitive advantage.",
+  "A malicious actor, who is authorized to access the training cluster, intentionally modifies or deletes sensitive model weights to make it appear as though a legitimate user was responsible, allowing the malicious actor to deny their actions.",
+  "A malicious actor, who has access to the inference cluster, exposes sensitive model weights or other confidential information to unauthorized parties.",
+  "A malicious actor exploits a vulnerability in the cloud provider's disaster-recovery site to access sensitive data, including model weights, that are stored on the site.",
+  "A malicious actor, who has access to the training cluster, intentionally causes a denial of service (DoS) attack, crashing the training cluster and preventing legitimate users from accessing the AI model.",
+  "A malicious actor exploits a vulnerability in the open-source container orchestrator or ML training framework to cause a DoS attack, crashing the training cluster and preventing legitimate users from accessing the AI model.",
+  "A malicious actor, who is authorized to access the training cluster, gains elevated privileges to access sensitive data, including model weights, that are stored on the training cluster.",
+  "A malicious actor exploits a vulnerability in the cloud provider's disaster-recovery site to gain elevated privileges, allowing them to access sensitive data, including model weights, that are stored on the site."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    27,
+    23,
+    5,
+    24,
+    16,
+    13,
+    8,
+    8,
+    14,
+    0,
+    16,
+    8,
+    8
+   ],
+   "covered": [
+    5,
+    8,
+    13,
+    14,
+    16,
+    23,
+    24,
+    27
+   ],
+   "recall": 0.2105,
+   "n_zero": 1,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     2,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     2,
+     7
+    ],
+    "Supply chain attacks": [
+     0,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    27,
+    22,
+    35,
+    29,
+    17,
+    14,
+    14,
+    14,
+    32,
+    0,
+    17,
+    14,
+    32
+   ],
+   "covered": [
+    14,
+    17,
+    22,
+    27,
+    29,
+    32,
+    35
+   ],
+   "recall": 0.1842,
+   "n_zero": 1,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     0,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     2,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     1,
+     5
+    ]
+   }
+  }
+ }
+}
