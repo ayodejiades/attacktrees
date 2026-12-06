@@ -4191,5 +4191,129 @@
       "script": "analysis/07_claude_judge.py"
     },
     "n": 140
+  },
+  {
+    "id": "cj.selfpref.llama.accuracy",
+    "value": 0.3484,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1042,
+    "text": "primary judge vs Claude on llama generator items"
+  },
+  {
+    "id": "cj.selfpref.llama.j1_hits_minus_claude",
+    "value": 0.0278,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1042,
+    "text": "share of items the primary judge matches to a vector minus Claude's share"
+  },
+  {
+    "id": "cj.selfpref.llama.s1.qwen_minus_claude",
+    "value": 0.0263,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      -0.0395,
+      0.0877
+    ],
+    "n": 6,
+    "text": "recall under the primary judge minus recall under Claude"
+  },
+  {
+    "id": "cj.selfpref.llama.u3.qwen_minus_claude",
+    "value": 0.0351,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      -0.022,
+      0.0921
+    ],
+    "n": 6,
+    "text": "recall under the primary judge minus recall under Claude"
+  },
+  {
+    "id": "cj.selfpref.llama.t.qwen_minus_claude",
+    "value": 0.0483,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0176,
+      0.079
+    ],
+    "n": 6,
+    "text": "recall under the primary judge minus recall under Claude"
+  },
+  {
+    "id": "cj.selfpref.qwen.accuracy",
+    "value": 0.5358,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1256,
+    "text": "primary judge vs Claude on qwen generator items"
+  },
+  {
+    "id": "cj.selfpref.qwen.j1_hits_minus_claude",
+    "value": -0.0088,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1256,
+    "text": "share of items the primary judge matches to a vector minus Claude's share"
+  },
+  {
+    "id": "cj.selfpref.qwen.s1.qwen_minus_claude",
+    "value": 0.0614,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      -0.0175,
+      0.1316
+    ],
+    "n": 6,
+    "text": "recall under the primary judge minus recall under Claude"
+  },
+  {
+    "id": "cj.selfpref.qwen.u3.qwen_minus_claude",
+    "value": 0.0746,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0351,
+      0.1184
+    ],
+    "n": 6,
+    "text": "recall under the primary judge minus recall under Claude"
+  },
+  {
+    "id": "cj.selfpref.qwen.t.qwen_minus_claude",
+    "value": 0.0395,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0131,
+      0.0658
+    ],
+    "n": 6,
+    "text": "recall under the primary judge minus recall under Claude"
   }
 ]

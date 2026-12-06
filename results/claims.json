@@ -1,6 +1,6 @@
 {
   "schema": "rops.claims/1",
-  "inputs_sha256": "b832a93e7ded6371f6c0211d8ba6b77561d61f53a19a5bdf9951dd197c7600cd",
+  "inputs_sha256": "e9d3a533ca2a3d63a6bc14bd9131742f4c18d904f150faeda81c73b4f1fd8da1",
   "claims": [
     {
       "id": "cat",
@@ -6122,6 +6122,138 @@
           },
           "n": 140
         }
+      },
+      "selfpref": {
+        "llama": {
+          "accuracy": {
+            "value": 0.3484,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "n": 1042,
+            "text": "primary judge vs Claude on llama generator items"
+          },
+          "j1_hits_minus_claude": {
+            "value": 0.0278,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "n": 1042,
+            "text": "share of items the primary judge matches to a vector minus Claude's share"
+          },
+          "s1": {
+            "qwen_minus_claude": {
+              "value": 0.0263,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "ci": [
+                -0.0395,
+                0.0877
+              ],
+              "n": 6,
+              "text": "recall under the primary judge minus recall under Claude"
+            }
+          },
+          "u3": {
+            "qwen_minus_claude": {
+              "value": 0.0351,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "ci": [
+                -0.022,
+                0.0921
+              ],
+              "n": 6,
+              "text": "recall under the primary judge minus recall under Claude"
+            }
+          },
+          "t": {
+            "qwen_minus_claude": {
+              "value": 0.0483,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "ci": [
+                0.0176,
+                0.079
+              ],
+              "n": 6,
+              "text": "recall under the primary judge minus recall under Claude"
+            }
+          }
+        },
+        "qwen": {
+          "accuracy": {
+            "value": 0.5358,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "n": 1256,
+            "text": "primary judge vs Claude on qwen generator items"
+          },
+          "j1_hits_minus_claude": {
+            "value": -0.0088,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "n": 1256,
+            "text": "share of items the primary judge matches to a vector minus Claude's share"
+          },
+          "s1": {
+            "qwen_minus_claude": {
+              "value": 0.0614,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "ci": [
+                -0.0175,
+                0.1316
+              ],
+              "n": 6,
+              "text": "recall under the primary judge minus recall under Claude"
+            }
+          },
+          "u3": {
+            "qwen_minus_claude": {
+              "value": 0.0746,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "ci": [
+                0.0351,
+                0.1184
+              ],
+              "n": 6,
+              "text": "recall under the primary judge minus recall under Claude"
+            }
+          },
+          "t": {
+            "qwen_minus_claude": {
+              "value": 0.0395,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "ci": [
+                0.0131,
+                0.0658
+              ],
+              "n": 6,
+              "text": "recall under the primary judge minus recall under Claude"
+            }
+          }
+        }
       }
     },
     {
@@ -6221,6 +6353,77 @@
             "script": "analysis/01_control.py"
           },
           "n": 6
+        }
+      }
+    },
+    {
+      "id": "decoy3",
+      "llama": {
+        "value": 0.45,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.4368,
+          0.4632
+        ],
+        "n": 20,
+        "text": "recall of the union of three decoy runs, all 3-seed subsets",
+        "u3_minus_decoy3": {
+          "value": 0.1377,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "ci": [
+            0.0991,
+            0.1785
+          ],
+          "n": 6,
+          "text": "interval above 0",
+          "p": {
+            "value": 0.0002,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "n": 6
+          }
+        }
+      },
+      "qwen": {
+        "value": 0.4211,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.4092,
+          0.4329
+        ],
+        "n": 20,
+        "text": "recall of the union of three decoy runs, all 3-seed subsets",
+        "u3_minus_decoy3": {
+          "value": 0.1974,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "ci": [
+            0.1452,
+            0.2469
+          ],
+          "n": 6,
+          "text": "interval above 0",
+          "p": {
+            "value": 0.0002,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "n": 6
+          }
         }
       }
     },
@@ -9738,22 +9941,22 @@
       },
       "SG-L": {
         "runs": {
-          "value": 4
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 76
+          "value": 126
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 80182
+          "value": 133348
         },
         "completion_tokens": {
-          "value": 4908
+          "value": 7116
         },
         "cost_usd": {
           "value": 0.0
@@ -9764,25 +9967,25 @@
       },
       "D-Q": {
         "runs": {
-          "value": 0
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 0
+          "value": 366
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 0
+          "value": 379558
         },
         "completion_tokens": {
-          "value": 0
+          "value": 3271
         },
         "cost_usd": {
-          "value": 0
+          "value": 0.0
         },
         "truncation_rate": {
           "value": 0.0
@@ -9790,25 +9993,25 @@
       },
       "S1-Q": {
         "runs": {
-          "value": 0
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 0
+          "value": 366
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 0
+          "value": 380802
         },
         "completion_tokens": {
-          "value": 0
+          "value": 3263
         },
         "cost_usd": {
-          "value": 0
+          "value": 0.0
         },
         "truncation_rate": {
           "value": 0.0
@@ -9816,25 +10019,25 @@
       },
       "U3-Q": {
         "runs": {
-          "value": 0
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 0
+          "value": 1044
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 0
+          "value": 1085821
         },
         "completion_tokens": {
-          "value": 0
+          "value": 9625
         },
         "cost_usd": {
-          "value": 0
+          "value": 0.0
         },
         "truncation_rate": {
           "value": 0.0
@@ -9842,25 +10045,25 @@
       },
       "T0-Q": {
         "runs": {
-          "value": 0
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 0
+          "value": 356
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 0
+          "value": 370183
         },
         "completion_tokens": {
-          "value": 0
+          "value": 4715
         },
         "cost_usd": {
-          "value": 0
+          "value": 0.0
         },
         "truncation_rate": {
           "value": 0.0
@@ -9868,25 +10071,25 @@
       },
       "T-Q": {
         "runs": {
-          "value": 0
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 0
+          "value": 358
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 0
+          "value": 376403
         },
         "completion_tokens": {
-          "value": 0
+          "value": 13214
         },
         "cost_usd": {
-          "value": 0
+          "value": 0.0
         },
         "truncation_rate": {
           "value": 0.0
@@ -9894,25 +10097,25 @@
       },
       "TL-Q": {
         "runs": {
-          "value": 0
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 0
+          "value": 352
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 0
+          "value": 369499
         },
         "completion_tokens": {
-          "value": 0
+          "value": 13066
         },
         "cost_usd": {
-          "value": 0
+          "value": 0.0
         },
         "truncation_rate": {
           "value": 0.0
@@ -9920,25 +10123,25 @@
       },
       "SG-Q": {
         "runs": {
-          "value": 0
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 0
+          "value": 108
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 0
+          "value": 114213
         },
         "completion_tokens": {
-          "value": 0
+          "value": 4838
         },
         "cost_usd": {
-          "value": 0
+          "value": 0.0
         },
         "truncation_rate": {
           "value": 0.0
@@ -9946,25 +10149,25 @@
       },
       "BPOP": {
         "runs": {
-          "value": 0
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 0
+          "value": 360
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 0
+          "value": 375960
         },
         "completion_tokens": {
-          "value": 0
+          "value": 738
         },
         "cost_usd": {
-          "value": 0
+          "value": 0.0
         },
         "truncation_rate": {
           "value": 0.0
@@ -9972,25 +10175,25 @@
       },
       "S1-K": {
         "runs": {
-          "value": 0
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 0
+          "value": 366
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 0
+          "value": 590706
         },
         "completion_tokens": {
-          "value": 0
+          "value": 10462
         },
         "cost_usd": {
-          "value": 0
+          "value": 0.0
         },
         "truncation_rate": {
           "value": 0.0
@@ -9998,25 +10201,25 @@
       },
       "T-K": {
         "runs": {
-          "value": 0
+          "value": 6
         },
         "errors": {
           "value": 0
         },
         "calls": {
-          "value": 0
+          "value": 378
         },
         "unpriced_calls": {
           "value": 0
         },
         "prompt_tokens": {
-          "value": 0
+          "value": 1042170
         },
         "completion_tokens": {
-          "value": 0
+          "value": 93620
         },
         "cost_usd": {
-          "value": 0
+          "value": 0.0
         },
         "truncation_rate": {
           "value": 0.0
@@ -10024,7 +10227,7 @@
       },
       "total": {
         "calls": {
-          "value": 2963
+          "value": 7113
         },
         "cost_usd": {
           "value": 0.0
@@ -10301,6 +10504,79 @@
               "script": "analysis/04_robustness.py"
             },
             "n": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "u3atT",
+      "llama": {
+        "value": 0.3307,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.289,
+          0.3817
+        ],
+        "n": 5,
+        "text": "U3 cut to the critic tree's item count of the same seed (parsed seeds)",
+        "t_minus_u3atT": {
+          "value": -0.0044,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "ci": [
+            -0.0348,
+            0.0279
+          ],
+          "n": 5,
+          "text": "interval contains 0 (null); paired by seed",
+          "p": {
+            "value": 0.5625,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "n": 5,
+            "text": "exact sign-flip test"
+          }
+        }
+      },
+      "qwen": {
+        "value": 0.3637,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.3495,
+          0.3788
+        ],
+        "n": 6,
+        "text": "U3 cut to the critic tree's item count of the same seed (parsed seeds)",
+        "t_minus_u3atT": {
+          "value": -0.0128,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "ci": [
+            -0.0358,
+            0.0064
+          ],
+          "n": 6,
+          "text": "interval contains 0 (null); paired by seed",
+          "p": {
+            "value": 0.375,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "n": 6,
+            "text": "exact sign-flip test"
           }
         }
       }

@@ -5,8 +5,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import itertools  # noqa: E402
-from at_common import (JUDGES, N_VEC, claim, conditions, diff, mci, r4, recalls, runs, slug,  # noqa: E402
-                       verdict, write)
+from at_common import (JUDGES, N_VEC, claim, conditions, covered, diff, mci, r4, recalls, runs,  # noqa: E402
+                       slug, verdict, write)
 from rops.stats import cohen_kappa  # noqa: E402
 
 HYP = [("h1", "T", "U3"), ("h2", "T", "T0"), ("h3", "TL", "T")]
@@ -104,6 +104,49 @@ def main():
             cid = f"robust_paired.{h}.{model}.{slug(x)}_minus_{slug(y)}"
             claims.append(claim(cid, m, ci=(lo, hi), n=len(d), text=verdict(lo, hi)))
             claims.append(claim(f"{cid}.p", r4(p), n=len(d), text="exact sign-flip test"))
+    # red-team N1: decoy merged like U3 -- union of three decoy runs, over all 3-seed subsets
+    for sfx, model in (("L", "llama"), ("Q", "qwen")):
+        cov = covered(f"D-{sfx}")
+        if len(cov) >= 3:
+            trip = [len(set().union(*(cov[k] for k in c))) / N_VEC
+                    for c in itertools.combinations(sorted(cov), 3)]
+            m, lo, hi = mci(trip)
+            claims.append(claim(f"decoy3.{model}", m, ci=(lo, hi), n=len(trip),
+                                text="recall of the union of three decoy runs, all 3-seed subsets"))
+            res = diff(recalls(f"U3-{sfx}").values(), trip)
+            if res:
+                v, lo, hi, p, na, nb = res
+                claims.append(claim(f"decoy3.{model}.u3_minus_decoy3", v, ci=(lo, hi), n=min(na, nb),
+                                    text=verdict(lo, hi)))
+                claims.append(claim(f"decoy3.{model}.u3_minus_decoy3.p", p, n=min(na, nb)))
+    # red-team N2: U3 cut to the critic tree's own item count, seed by seed (primary judge)
+    for sfx, model in (("L", "llama"), ("Q", "qwen")):
+        rng = random.Random(1)
+        t_runs, u_runs = runs(f"T-{sfx}"), runs(f"U3-{sfx}")
+        per_seed, diffs = [], []
+        for k in sorted(set(t_runs) & set(u_runs)):
+            n_t = t_runs[k]["n_items"]
+            labels = u_runs[k]["judges"][j1]["labels"]
+            if n_t == 0:
+                continue
+            vals = [len({z for z in rng.sample(labels, min(n_t, len(labels))) if z}) / N_VEC
+                    for _ in range(200)]
+            u = sum(vals) / len(vals)
+            per_seed.append(u)
+            diffs.append(t_runs[k]["judges"][j1]["recall"] - u)
+        if per_seed:
+            m, lo, hi = mci(per_seed)
+            claims.append(claim(f"u3atT.{model}", m, ci=(lo, hi), n=len(per_seed),
+                                text="U3 cut to the critic tree's item count of the same seed (parsed seeds)"))
+            m, lo, hi = mci(diffs)
+            claims.append(claim(f"u3atT.{model}.t_minus_u3atT", m, ci=(lo, hi), n=len(diffs),
+                                text=verdict(lo, hi) + "; paired by seed"))
+            obs = abs(sum(diffs))
+            flips = [abs(sum(sg * v for sg, v in zip(signs, diffs)))
+                     for signs in itertools.product((1, -1), repeat=len(diffs))]
+            claims.append(claim(f"u3atT.{model}.t_minus_u3atT.p",
+                                r4(sum(1 for f in flips if f >= obs - 1e-12) / len(flips)), n=len(diffs),
+                                text="exact sign-flip test"))
     write("04_robustness", claims)
 
 

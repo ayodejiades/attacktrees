@@ -11,7 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from at_common import (CATS, CAT_OF, JUDGES, N_VEC, ROOT, VECTORS, claim, conditions, diff,  # noqa: E402
-                       mci, r4, runs, slug, verdict, write)
+                       mci, r4, recalls, runs, slug, verdict, write)
 from rops.stats import cohen_kappa, holm  # noqa: E402
 
 HYP = [("h1", "T", "U3"), ("h2", "T", "T0"), ("h3", "TL", "T")]
@@ -143,6 +143,32 @@ def main():
                                 text="same item, two Claude batches"))
             claims.append(claim("cj.retest.kappa", r4(cohen_kappa([x for x, _ in pairs], [y for _, y in pairs])),
                                 n=len(pairs)))
+    # red-team N4: does the primary judge (qwen2.5) agree with Claude more on its own model's items?
+    j1 = JUDGES[0]
+    for sfx, model in (("L", "llama"), ("Q", "qwen")):
+        a, b = [], []
+        for c in conditions():
+            if not c.endswith(f"-{sfx}") or c.startswith("D-"):
+                continue
+            for r in runs(c).values():
+                for t, x in zip(r["items"], r["judges"][j1]["labels"]):
+                    if key(t) in lab and x is not None:
+                        a.append(lab[key(t)])
+                        b.append(x)
+        if a:
+            claims.append(claim(f"cj.selfpref.{model}.accuracy", r4(sum(x == y for x, y in zip(a, b)) / len(a)),
+                                n=len(a), text=f"primary judge vs Claude on {model} generator items"))
+            claims.append(claim(f"cj.selfpref.{model}.j1_hits_minus_claude",
+                                r4((sum(1 for y in b if y) - sum(1 for x in a if x)) / len(a)), n=len(a),
+                                text="share of items the primary judge matches to a vector minus Claude's share"))
+        for arm in ("S1", "U3", "T"):
+            lr = rec(f"{arm}-{sfx}", lab)
+            if lr:
+                q = recalls(f"{arm}-{sfx}")
+                d = [q[k] - lr[k] for k in lr if k in q]
+                m, lo, hi = mci(d)
+                claims.append(claim(f"cj.selfpref.{model}.{slug(arm)}.qwen_minus_claude", m, ci=(lo, hi), n=len(d),
+                                    text="recall under the primary judge minus recall under Claude"))
     write("07_claude_judge", claims)
 
 
