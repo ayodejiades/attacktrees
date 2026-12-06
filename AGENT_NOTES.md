@@ -55,3 +55,4 @@ cannot show whether both local judges share a bias.
 - Sun 6 Dec 2026 ~14:25 Lagos: paper text route = "Claude drafts, I edit" (owner's answer to the
   question on paper prose). Claude Opus 5.5 drafts the text in docs/draft/ at the owner's
   instruction; the owner edits it in the Google Doc; the LLM Usage Statement discloses this.
+- Sun 6 Dec 2026 ~14:30 Lagos: owner gave team details in chat ("ayodeji adesegun, independent researcher"); .rops/team.json filled with them at the owner's instruction.
