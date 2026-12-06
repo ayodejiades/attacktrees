@@ -59,9 +59,9 @@
     {
       "id": 9,
       "name": "git clean",
-      "status": "PASS",
-      "detail": "no uncommitted changes",
-      "fix": ""
+      "status": "FAIL",
+      "detail": "uncommitted changes: paper/paper.docx, paper/paper.md, paper/paper.pdf",
+      "fix": "git -C /Users/nifemi/Research/attacktrees add -A && git -C /Users/nifemi/Research/attacktrees commit -m 'pre-submission'"
     },
     {
       "id": 10,
@@ -88,7 +88,7 @@
       "id": 13,
       "name": "deadline",
       "status": "PASS",
-      "detail": "0d 16h 24m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
+      "detail": "0d 15h 41m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
       "fix": ""
     },
     {
@@ -113,7 +113,7 @@
       "fix": ""
     }
   ],
-  "pass": 16,
-  "fail": 0,
+  "pass": 15,
+  "fail": 1,
   "skip": 0
 }
