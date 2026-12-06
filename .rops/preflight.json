@@ -80,15 +80,15 @@
     {
       "id": 12,
       "name": "links live",
-      "status": "FAIL",
-      "detail": "not live: https://github.com/ayodejiades/threatintel (404)",
-      "fix": "fix or publish the link in paper/paper.md and paper/LINKS.md"
+      "status": "PASS",
+      "detail": "6 link(s) load",
+      "fix": ""
     },
     {
       "id": 13,
       "name": "deadline",
       "status": "PASS",
-      "detail": "0d 16h 26m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
+      "detail": "0d 16h 24m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
       "fix": ""
     },
     {
@@ -113,7 +113,7 @@
       "fix": ""
     }
   ],
-  "pass": 15,
-  "fail": 1,
+  "pass": 16,
+  "fail": 0,
   "skip": 0
 }
