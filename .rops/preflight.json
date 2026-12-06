@@ -3,16 +3,16 @@
     {
       "id": 1,
       "name": "lint",
-      "status": "FAIL",
-      "detail": "17 FAIL: FAIL L01 line 3: abstract is 1 words; the minimum is 150 (allowed 150–250)",
-      "fix": "rops-lint /Users/nifemi/Research/attacktrees/paper/paper.md --sprint /Users/nifemi/Research/attacktrees/.rops/sprint.json"
+      "status": "PASS",
+      "detail": "no FAIL",
+      "fix": ""
     },
     {
       "id": 2,
       "name": "claims",
-      "status": "FAIL",
-      "detail": "rops-claims: duplicate claim id: cfg.temperature",
-      "fix": "rops-claims build /Users/nifemi/Research/attacktrees"
+      "status": "PASS",
+      "detail": "every paper number matches the claims table",
+      "fix": ""
     },
     {
       "id": 3,
@@ -52,23 +52,23 @@
     {
       "id": 8,
       "name": "pdf",
-      "status": "SKIP",
-      "detail": "run rops-doc pull, or pass --pdf, before submitting",
-      "fix": "rops-doc pull /Users/nifemi/Research/attacktrees"
+      "status": "PASS",
+      "detail": "8 pages; title and links present in the PDF",
+      "fix": ""
     },
     {
       "id": 9,
       "name": "git clean",
       "status": "FAIL",
-      "detail": "uncommitted changes: runs/calls.jsonl, .rops/template.docx, figures/captions.json",
+      "detail": "uncommitted changes: paper/LINKS.md, paper/paper.md, results/run_report.json",
       "fix": "git -C /Users/nifemi/Research/attacktrees add -A && git -C /Users/nifemi/Research/attacktrees commit -m 'pre-submission'"
     },
     {
       "id": 10,
       "name": "pushed",
-      "status": "FAIL",
-      "detail": "11 commit(s) not pushed to origin/main",
-      "fix": "git -C /Users/nifemi/Research/attacktrees push"
+      "status": "PASS",
+      "detail": "HEAD is in origin/main",
+      "fix": ""
     },
     {
       "id": 11,
@@ -88,32 +88,32 @@
       "id": 13,
       "name": "deadline",
       "status": "PASS",
-      "detail": "0d 20h 27m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
+      "detail": "0d 17h 29m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
       "fix": ""
     },
     {
       "id": 14,
       "name": "document",
-      "status": "SKIP",
-      "detail": "the Google Doc is the paper: rops-doc pull before submitting",
-      "fix": "rops-doc pull /Users/nifemi/Research/attacktrees"
+      "status": "PASS",
+      "detail": "paper/paper.md mirrors paper/paper.docx",
+      "fix": ""
     },
     {
       "id": 15,
       "name": "coverage",
-      "status": "SKIP",
-      "detail": "no paper/OUTLINE.md",
-      "fix": "rops-outline build /Users/nifemi/Research/attacktrees"
+      "status": "FAIL",
+      "detail": "FAIL Abstract: missing [claim:cj.recall.u3_l] = 0.5526",
+      "fix": "rops-outline check /Users/nifemi/Research/attacktrees"
     },
     {
       "id": 16,
       "name": "disclosure",
-      "status": "SKIP",
-      "detail": "no agent drafting (.rops/agent-draft.json is absent)",
+      "status": "PASS",
+      "detail": "the LLM Usage Statement says a model drafted the text",
       "fix": ""
     }
   ],
-  "pass": 5,
-  "fail": 7,
-  "skip": 4
+  "pass": 11,
+  "fail": 5,
+  "skip": 0
 }
