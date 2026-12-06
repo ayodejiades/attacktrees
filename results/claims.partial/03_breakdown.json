@@ -1031,6 +1031,143 @@
     "text": "distinct vectors covered by any seed"
   },
   {
+    "id": "cat.sg_l.running_unauthorized_code",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 2
+  },
+  {
+    "id": "cat.sg_l.compromising_existing_credentials",
+    "value": 0.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.5,
+      0.5
+    ],
+    "n": 2
+  },
+  {
+    "id": "cat.sg_l.undermining_the_access_control_system_itself",
+    "value": 0.25,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.25,
+      0.25
+    ],
+    "n": 2
+  },
+  {
+    "id": "cat.sg_l.bypassing_primary_security_system_altogether",
+    "value": 0.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3333,
+      0.3333
+    ],
+    "n": 2
+  },
+  {
+    "id": "cat.sg_l.ai_specific_attack_vectors",
+    "value": 0.3,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2,
+      0.4
+    ],
+    "n": 2
+  },
+  {
+    "id": "cat.sg_l.nontrivial_access_to_data_or_networks",
+    "value": 0.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3333,
+      0.3333
+    ],
+    "n": 2
+  },
+  {
+    "id": "cat.sg_l.unauthorized_physical_access_to_systems",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 2
+  },
+  {
+    "id": "cat.sg_l.supply_chain_attacks",
+    "value": 0.1667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.3333
+    ],
+    "n": 2
+  },
+  {
+    "id": "cat.sg_l.human_intelligence",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 2
+  },
+  {
+    "id": "jaccard.sg_l",
+    "value": 0.4,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 2,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.sg_l",
+    "value": 10,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 2,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
     "id": "h5.llama.s1.humint_physical",
     "value": 0.1944,
     "abstract": false,
@@ -1082,32 +1219,5 @@
       "script": "analysis/03_breakdown.py"
     },
     "text": "never covered by any generator arm of this model: 21 Digital access to air-gapped networks; 29 Armed break-in; 36 Candidate placement; 38 Organizationally approved access"
-  },
-  {
-    "id": "missed.qwen.critic_not_single",
-    "value": 0,
-    "abstract": false,
-    "source": {
-      "script": "analysis/03_breakdown.py"
-    },
-    "text": "vectors: "
-  },
-  {
-    "id": "missed.qwen.single_not_critic",
-    "value": 0,
-    "abstract": false,
-    "source": {
-      "script": "analysis/03_breakdown.py"
-    },
-    "text": "vectors: "
-  },
-  {
-    "id": "never.qwen.n",
-    "value": 38,
-    "abstract": false,
-    "source": {
-      "script": "analysis/03_breakdown.py"
-    },
-    "text": "never covered by any generator arm of this model: 1 Exploiting vulnerabilities for which a patch exists; 2 Exploiting reported but not (fully) patched vulnerabilities; 3 Finding and exploiting individual zero-days; 4 Direct access to zero-days at scale; 5 Social engineering; 6 Password brute-forcing and cracking; 7 Exploitation of exposed credentials; 8 Expanding illegitimate access (e.g., escalating privileges); 9 Encryption/authentication vulnerabilities in the access control system; 10 Intentional backdoors in algorithms, protocols, or products; 11 Code vulnerabilities in the access control system; 12 Access to secret material undermining a protocol; 13 Incorrect configuration or security policy implementation; 14 Additional (less secure) copies of sensitive data; 15 Alternative (less secure) authentication or access schemes; 16 Discovering existing vulnerabilities in the ML stack; 17 Intentional ML supply chain compromise; 18 Prompt-triggered code execution; 19 Model extraction; 20 Model distillation; 21 Digital access to air-gapped networks; 22 Side-channel attacks (including leaked emanations, TEMPEST); 23 Eavesdropping and wiretaps; 24 Direct physical access to sensitive systems; 25 Malicious placement of portable devices; 26 Physical access to devices in other locations; 27 Evasion of physical access control systems; 28 Penetration of physical hardware security; 29 Armed break-in; 30 Military takeover; 31 Services and equipment the organization uses; 32 Code and infrastructure incorporated into the codebase; 33 Vendors with access to information; 34 Bribes and cooperation; 35 Extortion; 36 Candidate placement; 37 Organizational leverage attacks; 38 Organizationally approved access"
   }
 ]

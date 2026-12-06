@@ -1,7 +1,7 @@
 [
   {
     "id": "cj.items_labelled",
-    "value": 40,
+    "value": 839,
     "abstract": false,
     "source": {
       "script": "analysis/07_claude_judge.py"
@@ -717,77 +717,77 @@
   },
   {
     "id": "cj.agree.j1.accuracy",
-    "value": 0.3404,
+    "value": 0.4262,
     "abstract": false,
     "source": {
       "script": "analysis/07_claude_judge.py"
     },
-    "n": 47
+    "n": 1023
   },
   {
     "id": "cj.agree.j1.kappa",
-    "value": 0.3108,
+    "value": 0.4054,
     "abstract": false,
     "source": {
       "script": "analysis/07_claude_judge.py"
     },
-    "n": 47
+    "n": 1023
   },
   {
     "id": "cj.agree.j1.binary",
-    "value": 0.8511,
+    "value": 0.9316,
     "abstract": false,
     "source": {
       "script": "analysis/07_claude_judge.py"
     },
-    "n": 47,
+    "n": 1023,
     "text": "agreement on any-vector versus none"
   },
   {
     "id": "cj.agree.j2.accuracy",
-    "value": 0.3617,
+    "value": 0.3715,
     "abstract": false,
     "source": {
       "script": "analysis/07_claude_judge.py"
     },
-    "n": 47
+    "n": 1023
   },
   {
     "id": "cj.agree.j2.kappa",
-    "value": 0.325,
+    "value": 0.3517,
     "abstract": false,
     "source": {
       "script": "analysis/07_claude_judge.py"
     },
-    "n": 47
+    "n": 1023
   },
   {
     "id": "cj.agree.j2.binary",
-    "value": 0.9149,
+    "value": 0.9198,
     "abstract": false,
     "source": {
       "script": "analysis/07_claude_judge.py"
     },
-    "n": 47,
+    "n": 1023,
     "text": "agreement on any-vector versus none"
   },
   {
     "id": "cj.retest.agreement",
-    "value": 1.0,
+    "value": 0.8,
     "abstract": false,
     "source": {
       "script": "analysis/07_claude_judge.py"
     },
-    "n": 3,
+    "n": 45,
     "text": "same item, two Claude batches"
   },
   {
     "id": "cj.retest.kappa",
-    "value": 1.0,
+    "value": 0.783,
     "abstract": false,
     "source": {
       "script": "analysis/07_claude_judge.py"
     },
-    "n": 3
+    "n": 45
   }
 ]

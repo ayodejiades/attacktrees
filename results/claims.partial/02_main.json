@@ -596,12 +596,97 @@
   },
   {
     "id": "runs.sg_l.n",
+    "value": 2,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 2
+  },
+  {
+    "id": "recall.sg_l",
+    "value": 0.1842,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.1842,
+      0.1842
+    ],
+    "n": 2
+  },
+  {
+    "id": "recall.sg_l.vectors",
+    "value": 7.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      7.0,
+      7.0
+    ],
+    "n": 2,
+    "text": "mean number of the 38 vectors covered"
+  },
+  {
+    "id": "items.sg_l",
+    "value": 13.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      13.0,
+      14.0
+    ],
+    "n": 2
+  },
+  {
+    "id": "zero_share.sg_l",
+    "value": 0.1841,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.1538,
+      0.2143
+    ],
+    "n": 2,
+    "text": "share of items the primary judge mapped to no RAND vector"
+  },
+  {
+    "id": "vectors_per_item.sg_l",
+    "value": 0.5192,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.5,
+      0.5384
+    ],
+    "n": 2
+  },
+  {
+    "id": "gen_truncated.sg_l",
     "value": 0,
     "abstract": false,
     "source": {
       "script": "analysis/02_main.py"
     },
-    "n": 0
+    "n": 2
+  },
+  {
+    "id": "stride_json_parsed.sg_l",
+    "value": 2,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 2
   },
   {
     "id": "runs.d_q.n",
@@ -942,6 +1027,29 @@
       "script": "analysis/02_main.py"
     },
     "n": 6
+  },
+  {
+    "id": "h4.llama.sg_minus_decoy",
+    "value": -0.0833,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -0.1185,
+      -0.0482
+    ],
+    "n": 2,
+    "text": "interval below 0"
+  },
+  {
+    "id": "h4.llama.sg_minus_decoy.p",
+    "value": 0.0744,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 2
   },
   {
     "id": "extra.llama.t0_minus_s1",
