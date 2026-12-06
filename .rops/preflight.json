@@ -81,7 +81,7 @@
       "id": 12,
       "name": "links live",
       "status": "FAIL",
-      "detail": "not live: https://github.com/mrwadams/stride-gpt (200)",
+      "detail": "not live: https://github.com/ayodejiades/attacktrees/tree/prereg-v1 (000)",
       "fix": "fix or publish the link in paper/paper.md and paper/LINKS.md"
     },
     {
