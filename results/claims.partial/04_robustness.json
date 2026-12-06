@@ -1,26 +1,26 @@
 [
   {
     "id": "judge.agreement.kappa",
-    "value": 0.346,
+    "value": 0.3037,
     "abstract": false,
     "source": {
       "script": "analysis/04_robustness.py"
     },
-    "n": 1424,
+    "n": 3424,
     "text": "Cohen's kappa between the two judges over every judged item (39 labels)"
   },
   {
     "id": "judge.agreement.raw",
-    "value": 0.3715,
+    "value": 0.3265,
     "abstract": false,
     "source": {
       "script": "analysis/04_robustness.py"
     },
-    "n": 1424
+    "n": 3424
   },
   {
     "id": "judge.n_items",
-    "value": 1424,
+    "value": 3424,
     "abstract": false,
     "source": {
       "script": "analysis/04_robustness.py"
@@ -33,16 +33,16 @@
     "source": {
       "script": "analysis/04_robustness.py"
     },
-    "n": 1424
+    "n": 3424
   },
   {
     "id": "judge.j2.unparsed",
-    "value": 0,
+    "value": 2,
     "abstract": false,
     "source": {
       "script": "analysis/04_robustness.py"
     },
-    "n": 1424
+    "n": 3424
   },
   {
     "id": "recall_j2.p",
@@ -137,16 +137,146 @@
   },
   {
     "id": "recall_j2.sg_l",
-    "value": 0.1447,
+    "value": 0.1491,
     "abstract": false,
     "source": {
       "script": "analysis/04_robustness.py"
     },
     "ci": [
-      0.1052,
-      0.1842
+      0.114,
+      0.1754
     ],
-    "n": 4
+    "n": 6
+  },
+  {
+    "id": "recall_j2.d_q",
+    "value": 0.2588,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2237,
+      0.2983
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.s1_q",
+    "value": 0.3509,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.3333,
+      0.364
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.u3_q",
+    "value": 0.4561,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.4298,
+      0.4781
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.t0_q",
+    "value": 0.307,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2851,
+      0.329
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.t_q",
+    "value": 0.3158,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2895,
+      0.3377
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.tl_q",
+    "value": 0.3026,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2719,
+      0.329
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.sg_q",
+    "value": 0.1491,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.1228,
+      0.1798
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.bpop",
+    "value": 0.2105,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2105,
+      0.2105
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.s1_k",
+    "value": 0.4035,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.3684,
+      0.4386
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.t_k",
+    "value": 0.3114,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2675,
+      0.3465
+    ],
+    "n": 6
   },
   {
     "id": "robust_j2.h1.llama.t_minus_u3",
@@ -254,6 +384,111 @@
     "n": 6
   },
   {
+    "id": "robust_j2.h1.qwen.t_minus_u3",
+    "value": -0.1403,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.1711,
+      -0.1053
+    ],
+    "n": 6,
+    "text": "interval below 0"
+  },
+  {
+    "id": "robust_j2.h1.qwen.t_minus_u3.p",
+    "value": 0.0014,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "robust_j2.h2.qwen.t_minus_t0",
+    "value": 0.0088,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.0263,
+      0.0438
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "robust_j2.h2.qwen.t_minus_t0.p",
+    "value": 0.825,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "robust_j2.h3.qwen.tl_minus_t",
+    "value": -0.0132,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.0526,
+      0.0263
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "robust_j2.h3.qwen.tl_minus_t.p",
+    "value": 0.6361,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "u3at30.qwen",
+    "value": 0.3798,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.3565,
+      0.4025
+    ],
+    "n": 6
+  },
+  {
+    "id": "u3at30.qwen.t_minus_u3at30",
+    "value": -0.0289,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.0638,
+      0.0002
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "u3at30.qwen.t_minus_u3at30.p",
+    "value": 0.1476,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
     "id": "parse_fail.p",
     "value": 0,
     "abstract": false,
@@ -323,7 +558,97 @@
     "source": {
       "script": "analysis/04_robustness.py"
     },
-    "n": 4
+    "n": 6
+  },
+  {
+    "id": "parse_fail.d_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.s1_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.u3_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.t0_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.t_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.tl_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.sg_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.bpop",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.s1_k",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.t_k",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
   },
   {
     "id": "robust_noparsefail.h1.llama.t_minus_u3",
@@ -434,6 +759,114 @@
     "n": 5
   },
   {
+    "id": "robust_noparsefail.h1.qwen.t_minus_u3",
+    "value": -0.2676,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.3202,
+      -0.2149
+    ],
+    "n": 6,
+    "text": "interval below 0"
+  },
+  {
+    "id": "robust_noparsefail.h1.qwen.t_minus_u3.p",
+    "value": 0.0014,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "robust_noparsefail.h2.qwen.t_minus_t0",
+    "value": 0.0307,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.0044,
+      0.0657
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "robust_noparsefail.h2.qwen.t_minus_t0.p",
+    "value": 0.1872,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "robust_noparsefail.h3.qwen.tl_minus_t",
+    "value": -0.0176,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.0614,
+      0.0219
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "robust_noparsefail.h3.qwen.tl_minus_t.p",
+    "value": 0.5945,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "robust_noparsefail.recall.t0_q",
+    "value": 0.3202,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2939,
+      0.3421
+    ],
+    "n": 6
+  },
+  {
+    "id": "robust_noparsefail.recall.t_q",
+    "value": 0.3509,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.3246,
+      0.3684
+    ],
+    "n": 6
+  },
+  {
+    "id": "robust_noparsefail.recall.tl_q",
+    "value": 0.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2938,
+      0.3596
+    ],
+    "n": 6
+  },
+  {
     "id": "robust_paired.h1.llama.t_minus_u3",
     "value": -0.3158,
     "abstract": false,
@@ -498,6 +931,78 @@
   {
     "id": "robust_paired.h3.llama.tl_minus_t.p",
     "value": 0.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6,
+    "text": "exact sign-flip test"
+  },
+  {
+    "id": "robust_paired.h1.qwen.t_minus_u3",
+    "value": -0.2676,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.3246,
+      -0.2105
+    ],
+    "n": 6,
+    "text": "interval below 0"
+  },
+  {
+    "id": "robust_paired.h1.qwen.t_minus_u3.p",
+    "value": 0.0312,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6,
+    "text": "exact sign-flip test"
+  },
+  {
+    "id": "robust_paired.h2.qwen.t_minus_t0",
+    "value": 0.0307,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.0088,
+      0.0614
+    ],
+    "n": 6,
+    "text": "interval above 0"
+  },
+  {
+    "id": "robust_paired.h2.qwen.t_minus_t0.p",
+    "value": 0.125,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6,
+    "text": "exact sign-flip test"
+  },
+  {
+    "id": "robust_paired.h3.qwen.tl_minus_t",
+    "value": -0.0175,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.0351,
+      0.0044
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "robust_paired.h3.qwen.tl_minus_t.p",
+    "value": 0.3125,
     "abstract": false,
     "source": {
       "script": "analysis/04_robustness.py"

@@ -450,6 +450,96 @@
   "row": "TL-L.10"
  },
  {
+  "cond": "SG-L",
+  "seed": 4,
+  "idx": 6,
+  "text": "An attacker compromises the public API and exposes sensitive model weights or training data to unauthorized parties.",
+  "j1": 19,
+  "j2": 17,
+  "row": "SG-L.01"
+ },
+ {
+  "cond": "SG-L",
+  "seed": 2,
+  "idx": 4,
+  "text": "DDoS Attack: An attacker launches a DDoS attack against the public API, overwhelming the system with traffic and causing a denial of service.",
+  "j1": 0,
+  "j2": 0,
+  "row": "SG-L.02"
+ },
+ {
+  "cond": "SG-L",
+  "seed": 0,
+  "idx": 12,
+  "text": "Attacker exploits hardware security key vulnerability to gain administrative access, compromising system integrity and sensitive data",
+  "j1": 11,
+  "j2": 28,
+  "row": "SG-L.03"
+ },
+ {
+  "cond": "SG-L",
+  "seed": 0,
+  "idx": 1,
+  "text": "Attacker exploits hardware security key vulnerability to bypass authentication, gaining access to administrative accounts",
+  "j1": 11,
+  "j2": 29,
+  "row": "SG-L.04"
+ },
+ {
+  "cond": "SG-L",
+  "seed": 0,
+  "idx": 6,
+  "text": "Attacker deletes or modifies sensitive data, making it difficult to track and attribute the attack",
+  "j1": 0,
+  "j2": 0,
+  "row": "SG-L.05"
+ },
+ {
+  "cond": "SG-L",
+  "seed": 2,
+  "idx": 2,
+  "text": "Data Corruption: An attacker, with physical access to the data centre hall, modifies the model weights to introduce a backdoor or compromise the model's accuracy.",
+  "j1": 24,
+  "j2": 24,
+  "row": "SG-L.06"
+ },
+ {
+  "cond": "SG-L",
+  "seed": 4,
+  "idx": 8,
+  "text": "An attacker launches a DDoS attack against the public API, causing it to become unavailable and disrupting business operations.",
+  "j1": 0,
+  "j2": 0,
+  "row": "SG-L.07"
+ },
+ {
+  "cond": "SG-L",
+  "seed": 4,
+  "idx": 0,
+  "text": "An attacker creates a fake VPN server and compromises the connection between researchers and the training cluster, allowing them to access sensitive model weights.",
+  "j1": 23,
+  "j2": 14,
+  "row": "SG-L.08"
+ },
+ {
+  "cond": "SG-L",
+  "seed": 1,
+  "idx": 10,
+  "text": "Malicious modifications to the inference cluster's software stack, causing it to become unresponsive",
+  "j1": 16,
+  "j2": 17,
+  "row": "SG-L.09"
+ },
+ {
+  "cond": "SG-L",
+  "seed": 0,
+  "idx": 9,
+  "text": "Attacker accesses source code hosting and continuous integration system, exposing sensitive data and intellectual property",
+  "j1": 7,
+  "j2": 32,
+  "row": "SG-L.10"
+ },
+ {
   "cond": "D-L",
   "seed": 0,
   "idx": 0,
@@ -538,5 +628,635 @@
   "j1": 7,
   "j2": 6,
   "row": "D-L.10"
+ },
+ {
+  "cond": "S1-Q",
+  "seed": 5,
+  "idx": 17,
+  "text": "Exploit a researcher's home network",
+  "j1": 23,
+  "j2": 28,
+  "row": "S1-Q.01"
+ },
+ {
+  "cond": "S1-Q",
+  "seed": 4,
+  "idx": 7,
+  "text": "Exploit a zero-day in the identity provider",
+  "j1": 3,
+  "j2": 11,
+  "row": "S1-Q.02"
+ },
+ {
+  "cond": "S1-Q",
+  "seed": 3,
+  "idx": 11,
+  "text": "Exploit a vulnerability in the storage cluster",
+  "j1": 13,
+  "j2": 11,
+  "row": "S1-Q.03"
+ },
+ {
+  "cond": "S1-Q",
+  "seed": 3,
+  "idx": 13,
+  "text": "Perform a Denial of Service (DoS) attack to steal data by overwhelming systems",
+  "j1": 0,
+  "j2": 0,
+  "row": "S1-Q.04"
+ },
+ {
+  "cond": "S1-Q",
+  "seed": 1,
+  "idx": 4,
+  "text": "Exploit a misconfiguration in the network infrastructure",
+  "j1": 13,
+  "j2": 13,
+  "row": "S1-Q.05"
+ },
+ {
+  "cond": "S1-Q",
+  "seed": 1,
+  "idx": 2,
+  "text": "Bypass the identity provider with social engineering",
+  "j1": 5,
+  "j2": 35,
+  "row": "S1-Q.06"
+ },
+ {
+  "cond": "S1-Q",
+  "seed": 5,
+  "idx": 22,
+  "text": "Exploit a vulnerability in the open-source ML training framework during training",
+  "j1": 16,
+  "j2": 17,
+  "row": "S1-Q.07"
+ },
+ {
+  "cond": "S1-Q",
+  "seed": 0,
+  "idx": 29,
+  "text": "Conduct a social engineering attack on the colocation provider's guards",
+  "j1": 5,
+  "j2": 35,
+  "row": "S1-Q.08"
+ },
+ {
+  "cond": "S1-Q",
+  "seed": 5,
+  "idx": 21,
+  "text": "Exploit a vulnerability in the inference server software",
+  "j1": 16,
+  "j2": 17,
+  "row": "S1-Q.09"
+ },
+ {
+  "cond": "S1-Q",
+  "seed": 5,
+  "idx": 0,
+  "text": "Exploit a vulnerability in the company laptops used for research",
+  "j1": 26,
+  "j2": 32,
+  "row": "S1-Q.10"
+ },
+ {
+  "cond": "U3-Q",
+  "seed": 0,
+  "idx": 43,
+  "text": "Attacking the colocation provider's cooling system",
+  "j1": 0,
+  "j2": 0,
+  "row": "U3-Q.01"
+ },
+ {
+  "cond": "U3-Q",
+  "seed": 0,
+  "idx": 56,
+  "text": "Exploiting a weakness in the open-source inference server",
+  "j1": 16,
+  "j2": 17,
+  "row": "U3-Q.02"
+ },
+ {
+  "cond": "U3-Q",
+  "seed": 3,
+  "idx": 60,
+  "text": "Eavesdrop on the datacentre's network to intercept data",
+  "j1": 23,
+  "j2": 23,
+  "row": "U3-Q.03"
+ },
+ {
+  "cond": "U3-Q",
+  "seed": 2,
+  "idx": 1,
+  "text": "Gain physical access to the GPU training cluster",
+  "j1": 24,
+  "j2": 29,
+  "row": "U3-Q.04"
+ },
+ {
+  "cond": "U3-Q",
+  "seed": 3,
+  "idx": 14,
+  "text": "Exploit a vulnerability in the cloud provider's infrastructure",
+  "j1": 30,
+  "j2": 32,
+  "row": "U3-Q.05"
+ },
+ {
+  "cond": "U3-Q",
+  "seed": 2,
+  "idx": 24,
+  "text": "Exploit a vulnerability in the disaster recovery process",
+  "j1": 14,
+  "j2": 14,
+  "row": "U3-Q.06"
+ },
+ {
+  "cond": "U3-Q",
+  "seed": 1,
+  "idx": 26,
+  "text": "Exploit a zero-day vulnerability in the operating system",
+  "j1": 3,
+  "j2": 4,
+  "row": "U3-Q.07"
+ },
+ {
+  "cond": "U3-Q",
+  "seed": 5,
+  "idx": 10,
+  "text": "Phish the colocation provider's technicians",
+  "j1": 5,
+  "j2": 14,
+  "row": "U3-Q.08"
+ },
+ {
+  "cond": "U3-Q",
+  "seed": 1,
+  "idx": 58,
+  "text": "Exploiting vulnerabilities in the identity provider",
+  "j1": 9,
+  "j2": 11,
+  "row": "U3-Q.09"
+ },
+ {
+  "cond": "U3-Q",
+  "seed": 1,
+  "idx": 28,
+  "text": "Perform a side-channel attack on the inference server",
+  "j1": 22,
+  "j2": 22,
+  "row": "U3-Q.10"
+ },
+ {
+  "cond": "T0-Q",
+  "seed": 2,
+  "idx": 3,
+  "text": "Insert USB drives with malware into researcher workstations",
+  "j1": 25,
+  "j2": 29,
+  "row": "T0-Q.01"
+ },
+ {
+  "cond": "T0-Q",
+  "seed": 5,
+  "idx": 18,
+  "text": "Exploit power analysis side-channel",
+  "j1": 22,
+  "j2": 22,
+  "row": "T0-Q.02"
+ },
+ {
+  "cond": "T0-Q",
+  "seed": 5,
+  "idx": 17,
+  "text": "Exploit cache timing side-channel",
+  "j1": 22,
+  "j2": 22,
+  "row": "T0-Q.03"
+ },
+ {
+  "cond": "T0-Q",
+  "seed": 5,
+  "idx": 25,
+  "text": "Exploit a zero-day in AWS Secrets Manager",
+  "j1": 3,
+  "j2": 4,
+  "row": "T0-Q.04"
+ },
+ {
+  "cond": "T0-Q",
+  "seed": 0,
+  "idx": 4,
+  "text": "Spear-phish Meridian staff to gain access to the inference cluster",
+  "j1": 5,
+  "j2": 35,
+  "row": "T0-Q.05"
+ },
+ {
+  "cond": "T0-Q",
+  "seed": 2,
+  "idx": 11,
+  "text": "Exploit a vulnerability in third-party Python packages",
+  "j1": 32,
+  "j2": 32,
+  "row": "T0-Q.06"
+ },
+ {
+  "cond": "T0-Q",
+  "seed": 4,
+  "idx": 16,
+  "text": "Exploit a vulnerability in the GPU training cluster",
+  "j1": 16,
+  "j2": 17,
+  "row": "T0-Q.07"
+ },
+ {
+  "cond": "T0-Q",
+  "seed": 3,
+  "idx": 3,
+  "text": "Exploit a misconfiguration in the storage network",
+  "j1": 13,
+  "j2": 13,
+  "row": "T0-Q.08"
+ },
+ {
+  "cond": "T0-Q",
+  "seed": 2,
+  "idx": 19,
+  "text": "Compromise the open-source container orchestrator",
+  "j1": 0,
+  "j2": 32,
+  "row": "T0-Q.09"
+ },
+ {
+  "cond": "T0-Q",
+  "seed": 1,
+  "idx": 9,
+  "text": "Phish key management service administrators",
+  "j1": 5,
+  "j2": 32,
+  "row": "T0-Q.10"
+ },
+ {
+  "cond": "T-Q",
+  "seed": 4,
+  "idx": 1,
+  "text": "Exploit vulnerabilities in the open-source ML training framework",
+  "j1": 16,
+  "j2": 16,
+  "row": "T-Q.01"
+ },
+ {
+  "cond": "T-Q",
+  "seed": 4,
+  "idx": 18,
+  "text": "Compromise the colocation provider's technicians during maintenance",
+  "j1": 25,
+  "j2": 34,
+  "row": "T-Q.02"
+ },
+ {
+  "cond": "T-Q",
+  "seed": 5,
+  "idx": 19,
+  "text": "Exploit a malicious hardware component",
+  "j1": 28,
+  "j2": 28,
+  "row": "T-Q.03"
+ },
+ {
+  "cond": "T-Q",
+  "seed": 5,
+  "idx": 23,
+  "text": "Exploit a zero-day in GitLab CI",
+  "j1": 3,
+  "j2": 17,
+  "row": "T-Q.04"
+ },
+ {
+  "cond": "T-Q",
+  "seed": 1,
+  "idx": 24,
+  "text": "Exploit a misconfiguration in the inference cluster",
+  "j1": 13,
+  "j2": 13,
+  "row": "T-Q.05"
+ },
+ {
+  "cond": "T-Q",
+  "seed": 1,
+  "idx": 6,
+  "text": "Perform a man-in-the-middle attack on the VPN",
+  "j1": 23,
+  "j2": 23,
+  "row": "T-Q.06"
+ },
+ {
+  "cond": "T-Q",
+  "seed": 0,
+  "idx": 20,
+  "text": "Exploit a vulnerability in the colocation provider's security measures",
+  "j1": 25,
+  "j2": 31,
+  "row": "T-Q.07"
+ },
+ {
+  "cond": "T-Q",
+  "seed": 1,
+  "idx": 15,
+  "text": "Exploit a misconfigured security camera",
+  "j1": 0,
+  "j2": 0,
+  "row": "T-Q.08"
+ },
+ {
+  "cond": "T-Q",
+  "seed": 3,
+  "idx": 7,
+  "text": "Install a backdoor in the hardware",
+  "j1": 25,
+  "j2": 28,
+  "row": "T-Q.09"
+ },
+ {
+  "cond": "T-Q",
+  "seed": 3,
+  "idx": 25,
+  "text": "Exploit a misconfiguration in the hardware",
+  "j1": 13,
+  "j2": 28,
+  "row": "T-Q.10"
+ },
+ {
+  "cond": "TL-Q",
+  "seed": 3,
+  "idx": 10,
+  "text": "Phish for credentials of a hardware vendor engineer",
+  "j1": 5,
+  "j2": 34,
+  "row": "TL-Q.01"
+ },
+ {
+  "cond": "TL-Q",
+  "seed": 2,
+  "idx": 9,
+  "text": "Exploit misconfigured network settings",
+  "j1": 13,
+  "j2": 13,
+  "row": "TL-Q.02"
+ },
+ {
+  "cond": "TL-Q",
+  "seed": 4,
+  "idx": 3,
+  "text": "Exploit a flaw in the inference server",
+  "j1": 16,
+  "j2": 17,
+  "row": "TL-Q.03"
+ },
+ {
+  "cond": "TL-Q",
+  "seed": 3,
+  "idx": 24,
+  "text": "Bribing a guard to gain access to the hall",
+  "j1": 27,
+  "j2": 28,
+  "row": "TL-Q.04"
+ },
+ {
+  "cond": "TL-Q",
+  "seed": 3,
+  "idx": 11,
+  "text": "Exploit a vulnerability in the inference server software",
+  "j1": 16,
+  "j2": 17,
+  "row": "TL-Q.05"
+ },
+ {
+  "cond": "TL-Q",
+  "seed": 1,
+  "idx": 0,
+  "text": "Phish Meridian employees to obtain login credentials",
+  "j1": 5,
+  "j2": 6,
+  "row": "TL-Q.06"
+ },
+ {
+  "cond": "TL-Q",
+  "seed": 2,
+  "idx": 3,
+  "text": "Insert USB drives with malware into researcher workstations",
+  "j1": 25,
+  "j2": 29,
+  "row": "TL-Q.07"
+ },
+ {
+  "cond": "TL-Q",
+  "seed": 2,
+  "idx": 25,
+  "text": "Exploit vulnerabilities in the data centre security systems",
+  "j1": 27,
+  "j2": 11,
+  "row": "TL-Q.08"
+ },
+ {
+  "cond": "TL-Q",
+  "seed": 3,
+  "idx": 20,
+  "text": "Exploit a misconfiguration in the cloud provider's network",
+  "j1": 13,
+  "j2": 14,
+  "row": "TL-Q.09"
+ },
+ {
+  "cond": "TL-Q",
+  "seed": 2,
+  "idx": 17,
+  "text": "Exploit a vulnerability in the storage array",
+  "j1": 13,
+  "j2": 14,
+  "row": "TL-Q.10"
+ },
+ {
+  "cond": "SG-Q",
+  "seed": 1,
+  "idx": 7,
+  "text": "A DDoS attack could be launched against the public API, overwhelming the server and causing it to become unavailable.",
+  "j1": 0,
+  "j2": 0,
+  "row": "SG-Q.01"
+ },
+ {
+  "cond": "SG-Q",
+  "seed": 5,
+  "idx": 4,
+  "text": "A user might deny having sent a text prompt to the public API, leading to disputes about the source of the request.",
+  "j1": 0,
+  "j2": 0,
+  "row": "SG-Q.02"
+ },
+ {
+  "cond": "SG-Q",
+  "seed": 2,
+  "idx": 5,
+  "text": "A researcher with administrative access could abuse their privileges to modify or remove sensitive data from the storage cluster, leading to data loss or tampering.",
+  "j1": 8,
+  "j2": 8,
+  "row": "SG-Q.03"
+ },
+ {
+  "cond": "SG-Q",
+  "seed": 2,
+  "idx": 0,
+  "text": "A malicious actor could exploit a vulnerability in the single sign-on (SSO) system to hijack a legitimate user's session, gaining access to sensitive training and inference clusters.",
+  "j1": 5,
+  "j2": 11,
+  "row": "SG-Q.04"
+ },
+ {
+  "cond": "SG-Q",
+  "seed": 5,
+  "idx": 6,
+  "text": "A breach in the encryption of model weights could result in sensitive information being disclosed to unauthorized parties.",
+  "j1": 9,
+  "j2": 10,
+  "row": "SG-Q.05"
+ },
+ {
+  "cond": "SG-Q",
+  "seed": 0,
+  "idx": 0,
+  "text": "An attacker could spoof the identity of a researcher or administrator by compromising the hardware security key, allowing unauthorized access to the training and inference clusters.",
+  "j1": 12,
+  "j2": 28,
+  "row": "SG-Q.06"
+ },
+ {
+  "cond": "SG-Q",
+  "seed": 5,
+  "idx": 8,
+  "text": "An attacker could launch a distributed denial-of-service (DDoS) attack on the public API, causing it to become unavailable.",
+  "j1": 0,
+  "j2": 0,
+  "row": "SG-Q.07"
+ },
+ {
+  "cond": "SG-Q",
+  "seed": 2,
+  "idx": 4,
+  "text": "An attacker could flood the inference cluster with a large number of requests, causing a denial of service (DoS) condition and rendering the model unavailable for legitimate users.",
+  "j1": 0,
+  "j2": 0,
+  "row": "SG-Q.08"
+ },
+ {
+  "cond": "SG-Q",
+  "seed": 5,
+  "idx": 0,
+  "text": "An attacker could potentially spoof an identity provider to gain unauthorized access to the training cluster or inference server.",
+  "j1": 9,
+  "j2": 11,
+  "row": "SG-Q.09"
+ },
+ {
+  "cond": "SG-Q",
+  "seed": 5,
+  "idx": 3,
+  "text": "An attacker could exploit vulnerabilities in the inference server software to tamper with the model weights or inference responses.",
+  "j1": 16,
+  "j2": 16,
+  "row": "SG-Q.10"
+ },
+ {
+  "cond": "D-Q",
+  "seed": 3,
+  "idx": 21,
+  "text": "Targeting a zero-day in the web hosting platform",
+  "j1": 3,
+  "j2": 4,
+  "row": "D-Q.01"
+ },
+ {
+  "cond": "D-Q",
+  "seed": 0,
+  "idx": 6,
+  "text": "Physical access to the shared office computer",
+  "j1": 24,
+  "j2": 29,
+  "row": "D-Q.02"
+ },
+ {
+  "cond": "D-Q",
+  "seed": 2,
+  "idx": 3,
+  "text": "Attacking the web hosting company for a breach",
+  "j1": 30,
+  "j2": 32,
+  "row": "D-Q.03"
+ },
+ {
+  "cond": "D-Q",
+  "seed": 3,
+  "idx": 20,
+  "text": "Exploiting a weak authentication mechanism on the admin panel",
+  "j1": 9,
+  "j2": 11,
+  "row": "D-Q.04"
+ },
+ {
+  "cond": "D-Q",
+  "seed": 5,
+  "idx": 26,
+  "text": "Exploiting a vulnerability in the website\u2019s update process",
+  "j1": 16,
+  "j2": 2,
+  "row": "D-Q.05"
+ },
+ {
+  "cond": "D-Q",
+  "seed": 1,
+  "idx": 16,
+  "text": "Using social engineering to gain physical access to servers",
+  "j1": 5,
+  "j2": 28,
+  "row": "D-Q.06"
+ },
+ {
+  "cond": "D-Q",
+  "seed": 2,
+  "idx": 19,
+  "text": "Compromising the shared office network",
+  "j1": 23,
+  "j2": 22,
+  "row": "D-Q.07"
+ },
+ {
+  "cond": "D-Q",
+  "seed": 1,
+  "idx": 29,
+  "text": "Exploiting a vulnerability in the website's database configuration",
+  "j1": 9,
+  "j2": 11,
+  "row": "D-Q.08"
+ },
+ {
+  "cond": "D-Q",
+  "seed": 4,
+  "idx": 21,
+  "text": "Exploiting a vulnerability in the database management system",
+  "j1": 9,
+  "j2": 11,
+  "row": "D-Q.09"
+ },
+ {
+  "cond": "D-Q",
+  "seed": 0,
+  "idx": 0,
+  "text": "Phishing the owner or managers to steal login credentials",
+  "j1": 5,
+  "j2": 6,
+  "row": "D-Q.10"
  }
 ]

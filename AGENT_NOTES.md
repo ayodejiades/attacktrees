@@ -80,3 +80,11 @@ analysis/04_robustness.py (claims robust_paired.*): mean per-seed difference, bo
 exact two-sided sign-flip test. Result on llama3.1: H2 (T - T0) +0.07 [0.03, 0.13], p 0.0625
 (T beats T0 in all five parsed seeds); H3 (TL - T) +0.03 [-0.03, 0.10], p 0.5; H1 unchanged.
 The paper reports it as exploratory. **Owner: please record as D3 in DEVIATIONS.md** if you agree.
+
+## Claude refused one re-judge batch (agent, 6 Dec 19:15)
+
+During the D2 re-judge, Claude Opus 5.5 declined one batch of 40 items with a safety refusal
+(cached in .rops/cache, logged in runs/calls.jsonl). The 40 items are the leaves of two of
+Claude's own ceiling runs, T-K-s4 and T-K-s5. They were not resubmitted in another form. The
+Claude-judge analysis counts only fully labelled runs, so cj.* numbers for T-K use four seeds;
+nothing else is affected. The paper discloses this.

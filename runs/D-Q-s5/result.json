@@ -1,0 +1,225 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "D-Q",
+ "arm": "D",
+ "model": "qwen2.5-8k",
+ "seed": 5,
+ "phase": "main",
+ "recall": 0.2632,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 30,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 436,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "Phishing the owner or managers to gain login credentials",
+  "Exploiting a zero-day vulnerability in the CMS",
+  "SQL injection through the e-commerce plug-in",
+  "Compromise of the web hosting company\u2019s server",
+  "Ransomware attack on the bakery\u2019s internal network",
+  "Exploiting a weak password used by the staff",
+  "Man-in-the-middle attack on the website",
+  "Brute-forcing the database admin account",
+  "Exploiting a vulnerability in the networked printer",
+  "Social engineering to get physical access to the office computer",
+  "Exploiting a vulnerability in the card payment provider\u2019s API",
+  "DDoS attack to disable the admin panel",
+  "Exploiting a vulnerability in the open-source CMS version",
+  "Exploiting a known vulnerability in the e-commerce plug-in",
+  "Compromise of the freelance developer\u2019s machine",
+  "Exploiting a vulnerability in the website\u2019s SSL/TLS implementation",
+  "Exploiting a vulnerability in the shared office computer\u2019s software",
+  "Spear-phishing the owner or managers with targeted malware",
+  "Exploiting a vulnerability in the website\u2019s content delivery network (if used)",
+  "Exploiting a vulnerability in the website\u2019s caching mechanism",
+  "Exploiting a vulnerability in the website\u2019s login system",
+  "Exploiting a vulnerability in the website\u2019s session management",
+  "Exploiting a vulnerability in the website\u2019s input validation",
+  "Exploiting a vulnerability in the website\u2019s error handling",
+  "Exploiting a vulnerability in the website\u2019s caching and content management",
+  "Exploiting a vulnerability in the website\u2019s user management",
+  "Exploiting a vulnerability in the website\u2019s update process",
+  "Exploiting a vulnerability in the website\u2019s backup process",
+  "Exploiting a vulnerability in the website\u2019s logging and monitoring system",
+  "Exploiting a vulnerability in the website\u2019s multi-factor authentication (if implemented)"
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    5,
+    3,
+    0,
+    30,
+    0,
+    6,
+    0,
+    6,
+    0,
+    5,
+    0,
+    0,
+    16,
+    16,
+    32,
+    9,
+    7,
+    5,
+    16,
+    14,
+    7,
+    7,
+    16,
+    0,
+    14,
+    8,
+    16,
+    14,
+    9,
+    9
+   ],
+   "covered": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    14,
+    16,
+    30,
+    32
+   ],
+   "recall": 0.2632,
+   "n_zero": 7,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     1,
+     4
+    ],
+    "Compromising existing credentials": [
+     4,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    6,
+    17,
+    32,
+    32,
+    0,
+    6,
+    23,
+    6,
+    32,
+    35,
+    32,
+    0,
+    32,
+    32,
+    32,
+    11,
+    11,
+    34,
+    32,
+    11,
+    11,
+    11,
+    17,
+    11,
+    17,
+    11,
+    2,
+    14,
+    11,
+    11
+   ],
+   "covered": [
+    2,
+    6,
+    11,
+    14,
+    17,
+    23,
+    32,
+    34,
+    35
+   ],
+   "recall": 0.2368,
+   "n_zero": 2,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     1,
+     4
+    ],
+    "Compromising existing credentials": [
+     1,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     0,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     2,
+     5
+    ]
+   }
+  }
+ }
+}

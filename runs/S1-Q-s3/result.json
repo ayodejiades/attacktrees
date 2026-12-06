@@ -1,0 +1,235 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "S1-Q",
+ "arm": "S1",
+ "model": "qwen2.5-8k",
+ "seed": 3,
+ "phase": "main",
+ "recall": 0.3947,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 30,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 418,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "Compromise the network to intercept data transfers between clusters",
+  "Exploit vulnerabilities in the open-source ML training framework",
+  "Steal or manipulate company laptops used by researchers",
+  "Break into the data centre and physically steal storage devices",
+  "Phish for credentials of Meridian's staff members",
+  "Exploit a vulnerability in the identity provider",
+  "Gain administrative access through social engineering",
+  "Exploit a zero-day vulnerability in the hardware security keys",
+  "Compromise the continuous integration system to inject malware",
+  "Conduct a man-in-the-middle attack on the VPN",
+  "Exploit a vulnerability in the inference server",
+  "Exploit a vulnerability in the storage cluster",
+  "Exploit a vulnerability in the key management service",
+  "Perform a Denial of Service (DoS) attack to steal data by overwhelming systems",
+  "Exploit a vulnerability in the cloud provider's infrastructure",
+  "Exploit a vulnerability in the third-party Python packages",
+  "Perform a side-channel attack on the training cluster",
+  "Exploit a vulnerability in the hardware firmware",
+  "Exploit a vulnerability in the colocation provider\u2019s network",
+  "Conduct a physical attack on the data centre's cooling and power systems",
+  "Exploit a vulnerability in the open-source container orchestrator",
+  "Exploit a vulnerability in the inference cluster",
+  "Exploit a vulnerability in the Meridian office's internal network",
+  "Perform a social engineering attack to gain access to the data centre",
+  "Exploit a vulnerability in the Meridian's email system",
+  "Exploit a vulnerability in the disaster-recovery site",
+  "Exploit a vulnerability in the API that accepts text prompts",
+  "Exploit a vulnerability in the agentic features that call tools",
+  "Exploit a vulnerability in the open-source ML training framework's configuration",
+  "Perform a physical extraction of data from storage devices during maintenance"
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    23,
+    16,
+    26,
+    24,
+    5,
+    9,
+    5,
+    10,
+    12,
+    23,
+    16,
+    13,
+    11,
+    0,
+    30,
+    16,
+    22,
+    28,
+    23,
+    24,
+    16,
+    16,
+    8,
+    5,
+    5,
+    14,
+    16,
+    16,
+    16,
+    24
+   ],
+   "covered": [
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    22,
+    23,
+    24,
+    26,
+    28,
+    30
+   ],
+   "recall": 0.3947,
+   "n_zero": 1,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     4,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     2,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     2,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     4,
+     7
+    ],
+    "Supply chain attacks": [
+     0,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    23,
+    16,
+    26,
+    29,
+    35,
+    11,
+    5,
+    28,
+    32,
+    23,
+    17,
+    11,
+    11,
+    0,
+    32,
+    32,
+    22,
+    28,
+    31,
+    29,
+    32,
+    17,
+    22,
+    5,
+    6,
+    31,
+    18,
+    11,
+    17,
+    29
+   ],
+   "covered": [
+    5,
+    6,
+    11,
+    16,
+    17,
+    18,
+    22,
+    23,
+    26,
+    28,
+    29,
+    31,
+    32,
+    35
+   ],
+   "recall": 0.3684,
+   "n_zero": 1,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     0,
+     3
+    ],
+    "AI-specific attack vectors": [
+     3,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     2,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     3,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     1,
+     5
+    ]
+   }
+  }
+ }
+}

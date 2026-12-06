@@ -1,20 +1,97 @@
 [
   {
     "id": "frontier.s1_k.runs",
-    "value": 0,
+    "value": 6,
     "abstract": false,
     "source": {
       "script": "analysis/05_frontier.py"
     },
-    "n": 0
+    "n": 6
+  },
+  {
+    "id": "frontier.s1_k.recall",
+    "value": 0.5044,
+    "abstract": false,
+    "source": {
+      "script": "analysis/05_frontier.py"
+    },
+    "ci": [
+      0.4825,
+      0.5263
+    ],
+    "n": 6
   },
   {
     "id": "frontier.t_k.runs",
-    "value": 0,
+    "value": 6,
     "abstract": false,
     "source": {
       "script": "analysis/05_frontier.py"
     },
-    "n": 0
+    "n": 6
+  },
+  {
+    "id": "frontier.t_k.recall",
+    "value": 0.4035,
+    "abstract": false,
+    "source": {
+      "script": "analysis/05_frontier.py"
+    },
+    "ci": [
+      0.3816,
+      0.4255
+    ],
+    "n": 6
+  },
+  {
+    "id": "frontier.t_k_minus_s1_k",
+    "value": -0.1009,
+    "abstract": false,
+    "source": {
+      "script": "analysis/05_frontier.py"
+    },
+    "ci": [
+      -0.1316,
+      -0.0701
+    ],
+    "n": 6,
+    "text": "interval below 0"
+  },
+  {
+    "id": "frontier.t_k_minus_s1_k.p",
+    "value": 0.0014,
+    "abstract": false,
+    "source": {
+      "script": "analysis/05_frontier.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "frontier.t_k_minus_t_l",
+    "value": 0.1316,
+    "abstract": false,
+    "source": {
+      "script": "analysis/05_frontier.py"
+    },
+    "ci": [
+      0.0395,
+      0.2544
+    ],
+    "n": 6,
+    "text": "interval above 0"
+  },
+  {
+    "id": "frontier.t_k_minus_u3_l",
+    "value": -0.1842,
+    "abstract": false,
+    "source": {
+      "script": "analysis/05_frontier.py"
+    },
+    "ci": [
+      -0.2237,
+      -0.1403
+    ],
+    "n": 6,
+    "text": "interval below 0"
   }
 ]

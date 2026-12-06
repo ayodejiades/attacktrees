@@ -2,3 +2,39 @@
 wrote 60 rows to labels/sample.csv and labels/key.json
 claude has labelled 60 of 60 rows
 Sun Dec  6 16:32:01 WAT 2026
+1328 of 1328 labelled
+wrote 80 rows to labels/sample.csv and labels/key.json
+claude has labelled 80 of 80 rows
+Sun Dec  6 16:48:48 WAT 2026
+1535 of 1615 labelled
+wrote 90 rows to labels/sample.csv and labels/key.json
+claude has labelled 90 of 90 rows
+Sun Dec  6 17:06:03 WAT 2026
+stopped after 1695 labels: claude-cli request failed after 5 attempts: claude-cli: You've hit your 5-hour limit · resets 6:30pm (Africa/Lagos)
+wrote 100 rows to labels/sample.csv and labels/key.json
+RuntimeError: claude-cli request failed after 5 attempts: claude-cli: You've hit your 5-hour limit · resets 6:30pm (Africa/Lagos)
+Sun Dec  6 17:24:05 WAT 2026
+stopped after 1695 labels: claude-cli request failed after 5 attempts: claude-cli: You've hit your 5-hour limit · resets 6:30pm (Africa/Lagos)
+wrote 110 rows to labels/sample.csv and labels/key.json
+RuntimeError: claude-cli request failed after 5 attempts: claude-cli: You've hit your 5-hour limit · resets 6:30pm (Africa/Lagos)
+Sun Dec  6 17:40:46 WAT 2026
+stopped after 1695 labels: claude-cli request failed after 5 attempts: claude-cli: You've hit your 5-hour limit · resets 6:30pm (Africa/Lagos)
+wrote 120 rows to labels/sample.csv and labels/key.json
+RuntimeError: claude-cli request failed after 5 attempts: claude-cli: You've hit your 5-hour limit · resets 6:30pm (Africa/Lagos)
+Sun Dec  6 17:57:27 WAT 2026
+stopped after 1695 labels: claude-cli request failed after 5 attempts: claude-cli: You've hit your 5-hour limit · resets 6:30pm (Africa/Lagos)
+wrote 120 rows to labels/sample.csv and labels/key.json
+RuntimeError: claude-cli request failed after 5 attempts: claude-cli: You've hit your 5-hour limit · resets 6:30pm (Africa/Lagos)
+Sun Dec  6 18:14:08 WAT 2026
+stopped after 1695 labels: claude-cli request failed after 5 attempts: claude-cli: You've hit your 5-hour limit · resets 6:30pm (Africa/Lagos)
+wrote 130 rows to labels/sample.csv and labels/key.json
+claude has labelled 130 of 130 rows
+Sun Dec  6 18:30:23 WAT 2026
+2220 of 2220 labelled
+wrote 140 rows to labels/sample.csv and labels/key.json
+claude has labelled 140 of 140 rows
+Sun Dec  6 18:50:29 WAT 2026
+2370 of 2370 labelled
+wrote 140 rows to labels/sample.csv and labels/key.json
+claude has labelled 140 of 140 rows
+Sun Dec  6 19:06:53 WAT 2026

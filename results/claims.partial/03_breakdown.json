@@ -1041,98 +1041,98 @@
       0.0,
       0.0
     ],
-    "n": 4
+    "n": 6
   },
   {
     "id": "cat.sg_l.compromising_existing_credentials",
-    "value": 0.375,
+    "value": 0.4167,
     "abstract": false,
     "source": {
       "script": "analysis/03_breakdown.py"
     },
     "ci": [
-      0.25,
+      0.3333,
       0.5
     ],
-    "n": 4
+    "n": 6
   },
   {
     "id": "cat.sg_l.undermining_the_access_control_system_itself",
-    "value": 0.3125,
+    "value": 0.2917,
     "abstract": false,
     "source": {
       "script": "analysis/03_breakdown.py"
     },
     "ci": [
-      0.25,
-      0.4375
+      0.1667,
+      0.4167
     ],
-    "n": 4
+    "n": 6
   },
   {
     "id": "cat.sg_l.bypassing_primary_security_system_altogether",
-    "value": 0.1667,
+    "value": 0.2222,
     "abstract": false,
     "source": {
       "script": "analysis/03_breakdown.py"
     },
     "ci": [
-      0.0,
-      0.3333
+      0.0556,
+      0.4444
     ],
-    "n": 4
+    "n": 6
   },
   {
     "id": "cat.sg_l.ai_specific_attack_vectors",
-    "value": 0.15,
-    "abstract": false,
-    "source": {
-      "script": "analysis/03_breakdown.py"
-    },
-    "ci": [
-      0.0,
-      0.3
-    ],
-    "n": 4
-  },
-  {
-    "id": "cat.sg_l.nontrivial_access_to_data_or_networks",
     "value": 0.1667,
     "abstract": false,
     "source": {
       "script": "analysis/03_breakdown.py"
     },
     "ci": [
-      0.0,
+      0.0667,
+      0.2667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.sg_l.nontrivial_access_to_data_or_networks",
+    "value": 0.2222,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1111,
       0.3333
     ],
-    "n": 4
+    "n": 6
   },
   {
     "id": "cat.sg_l.unauthorized_physical_access_to_systems",
-    "value": 0.1071,
+    "value": 0.1429,
     "abstract": false,
     "source": {
       "script": "analysis/03_breakdown.py"
     },
     "ci": [
-      0.0,
-      0.2143
+      0.0476,
+      0.2381
     ],
-    "n": 4
+    "n": 6
   },
   {
     "id": "cat.sg_l.supply_chain_attacks",
-    "value": 0.0833,
+    "value": 0.0556,
     "abstract": false,
     "source": {
       "script": "analysis/03_breakdown.py"
     },
     "ci": [
       0.0,
-      0.25
+      0.1667
     ],
-    "n": 4
+    "n": 6
   },
   {
     "id": "cat.sg_l.human_intelligence",
@@ -1145,26 +1145,1396 @@
       0.0,
       0.0
     ],
-    "n": 4
+    "n": 6
   },
   {
     "id": "jaccard.sg_l",
-    "value": 0.1185,
+    "value": 0.2002,
     "abstract": false,
     "source": {
       "script": "analysis/03_breakdown.py"
     },
-    "n": 4,
+    "n": 6,
     "text": "mean pairwise Jaccard of covered-vector sets across seeds"
   },
   {
     "id": "union.sg_l",
-    "value": 15,
+    "value": 17,
     "abstract": false,
     "source": {
       "script": "analysis/03_breakdown.py"
     },
-    "n": 4,
+    "n": 6,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
+    "id": "cat.d_q.running_unauthorized_code",
+    "value": 0.25,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.25,
+      0.25
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.d_q.compromising_existing_credentials",
+    "value": 0.9167,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.75,
+      1.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.d_q.undermining_the_access_control_system_itself",
+    "value": 0.2917,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.25,
+      0.375
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.d_q.bypassing_primary_security_system_altogether",
+    "value": 0.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1667,
+      0.5
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.d_q.ai_specific_attack_vectors",
+    "value": 0.2,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2,
+      0.2
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.d_q.nontrivial_access_to_data_or_networks",
+    "value": 0.3889,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2222,
+      0.5556
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.d_q.unauthorized_physical_access_to_systems",
+    "value": 0.2381,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1905,
+      0.2857
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.d_q.supply_chain_attacks",
+    "value": 0.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1111,
+      0.5556
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.d_q.human_intelligence",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "jaccard.d_q",
+    "value": 0.604,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.d_q",
+    "value": 18,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
+    "id": "cat.s1_q.running_unauthorized_code",
+    "value": 0.1667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0833,
+      0.25
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_q.compromising_existing_credentials",
+    "value": 0.5833,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.4167,
+      0.7917
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_q.undermining_the_access_control_system_itself",
+    "value": 0.5833,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.4167,
+      0.7917
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_q.bypassing_primary_security_system_altogether",
+    "value": 0.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3889,
+      0.6111
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_q.ai_specific_attack_vectors",
+    "value": 0.3,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2333,
+      0.3667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_q.nontrivial_access_to_data_or_networks",
+    "value": 0.5556,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.4444,
+      0.6667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_q.unauthorized_physical_access_to_systems",
+    "value": 0.619,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.5238,
+      0.7381
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_q.supply_chain_attacks",
+    "value": 0.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1111,
+      0.5556
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_q.human_intelligence",
+    "value": 0.0667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.2
+    ],
+    "n": 6
+  },
+  {
+    "id": "jaccard.s1_q",
+    "value": 0.5104,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.s1_q",
+    "value": 27,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
+    "id": "cat.u3_q.running_unauthorized_code",
+    "value": 0.4167,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2917,
+      0.5833
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.u3_q.compromising_existing_credentials",
+    "value": 0.9167,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.8333,
+      1.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.u3_q.undermining_the_access_control_system_itself",
+    "value": 0.875,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.7917,
+      0.9583
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.u3_q.bypassing_primary_security_system_altogether",
+    "value": 0.6111,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.5,
+      0.6667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.u3_q.ai_specific_attack_vectors",
+    "value": 0.4667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3333,
+      0.5667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.u3_q.nontrivial_access_to_data_or_networks",
+    "value": 0.7778,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.6667,
+      0.8889
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.u3_q.unauthorized_physical_access_to_systems",
+    "value": 0.7381,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.6667,
+      0.8095
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.u3_q.supply_chain_attacks",
+    "value": 0.7778,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.5556,
+      0.9444
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.u3_q.human_intelligence",
+    "value": 0.1333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0333,
+      0.2667
+    ],
+    "n": 6
+  },
+  {
+    "id": "jaccard.u3_q",
+    "value": 0.7126,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.u3_q",
+    "value": 31,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
+    "id": "cat.t0_q.running_unauthorized_code",
+    "value": 0.2083,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.125,
+      0.25
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t0_q.compromising_existing_credentials",
+    "value": 0.4583,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2917,
+      0.625
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t0_q.undermining_the_access_control_system_itself",
+    "value": 0.375,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.25,
+      0.5417
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t0_q.bypassing_primary_security_system_altogether",
+    "value": 0.2778,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1667,
+      0.3333
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t0_q.ai_specific_attack_vectors",
+    "value": 0.2333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2,
+      0.3
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t0_q.nontrivial_access_to_data_or_networks",
+    "value": 0.3889,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2222,
+      0.5556
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t0_q.unauthorized_physical_access_to_systems",
+    "value": 0.5238,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.4048,
+      0.619
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t0_q.supply_chain_attacks",
+    "value": 0.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1667,
+      0.5
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t0_q.human_intelligence",
+    "value": 0.0333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.1
+    ],
+    "n": 6
+  },
+  {
+    "id": "jaccard.t0_q",
+    "value": 0.4456,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.t0_q",
+    "value": 23,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
+    "id": "cat.t_q.running_unauthorized_code",
+    "value": 0.2083,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.125,
+      0.25
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_q.compromising_existing_credentials",
+    "value": 0.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3333,
+      0.6667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_q.undermining_the_access_control_system_itself",
+    "value": 0.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3333,
+      0.6667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_q.bypassing_primary_security_system_altogether",
+    "value": 0.2778,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1667,
+      0.3333
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_q.ai_specific_attack_vectors",
+    "value": 0.2333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2,
+      0.3
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_q.nontrivial_access_to_data_or_networks",
+    "value": 0.4444,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2222,
+      0.6111
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_q.unauthorized_physical_access_to_systems",
+    "value": 0.5476,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.5,
+      0.5714
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_q.supply_chain_attacks",
+    "value": 0.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1667,
+      0.5
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_q.human_intelligence",
+    "value": 0.0667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.2
+    ],
+    "n": 6
+  },
+  {
+    "id": "jaccard.t_q",
+    "value": 0.4835,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.t_q",
+    "value": 24,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
+    "id": "cat.tl_q.running_unauthorized_code",
+    "value": 0.1667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0833,
+      0.25
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.tl_q.compromising_existing_credentials",
+    "value": 0.4583,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2917,
+      0.625
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.tl_q.undermining_the_access_control_system_itself",
+    "value": 0.4583,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3333,
+      0.5833
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.tl_q.bypassing_primary_security_system_altogether",
+    "value": 0.2778,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1667,
+      0.3333
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.tl_q.ai_specific_attack_vectors",
+    "value": 0.2333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2,
+      0.3
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.tl_q.nontrivial_access_to_data_or_networks",
+    "value": 0.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3889,
+      0.6111
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.tl_q.unauthorized_physical_access_to_systems",
+    "value": 0.4762,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.381,
+      0.5952
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.tl_q.supply_chain_attacks",
+    "value": 0.4444,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3333,
+      0.5556
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.tl_q.human_intelligence",
+    "value": 0.0333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.1
+    ],
+    "n": 6
+  },
+  {
+    "id": "jaccard.tl_q",
+    "value": 0.4737,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.tl_q",
+    "value": 23,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
+    "id": "cat.sg_q.running_unauthorized_code",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.sg_q.compromising_existing_credentials",
+    "value": 0.4583,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3333,
+      0.5833
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.sg_q.undermining_the_access_control_system_itself",
+    "value": 0.25,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0833,
+      0.4583
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.sg_q.bypassing_primary_security_system_altogether",
+    "value": 0.1667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.3889
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.sg_q.ai_specific_attack_vectors",
+    "value": 0.1667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0667,
+      0.2667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.sg_q.nontrivial_access_to_data_or_networks",
+    "value": 0.0556,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.1667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.sg_q.unauthorized_physical_access_to_systems",
+    "value": 0.0476,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0952
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.sg_q.supply_chain_attacks",
+    "value": 0.0556,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.1667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.sg_q.human_intelligence",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "jaccard.sg_q",
+    "value": 0.2633,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.sg_q",
+    "value": 13,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
+    "id": "cat.bpop.running_unauthorized_code",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.bpop.compromising_existing_credentials",
+    "value": 0.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.5,
+      0.5
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.bpop.undermining_the_access_control_system_itself",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.bpop.bypassing_primary_security_system_altogether",
+    "value": 0.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3333,
+      0.3333
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.bpop.ai_specific_attack_vectors",
+    "value": 0.2,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2,
+      0.2
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.bpop.nontrivial_access_to_data_or_networks",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.bpop.unauthorized_physical_access_to_systems",
+    "value": 0.1429,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1429,
+      0.1429
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.bpop.supply_chain_attacks",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.bpop.human_intelligence",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "jaccard.bpop",
+    "value": 1.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.bpop",
+    "value": 5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
+    "id": "cat.s1_k.running_unauthorized_code",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_k.compromising_existing_credentials",
+    "value": 0.75,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.625,
+      0.875
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_k.undermining_the_access_control_system_itself",
+    "value": 0.5417,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.4167,
+      0.6667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_k.bypassing_primary_security_system_altogether",
+    "value": 0.6667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.5,
+      0.8333
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_k.ai_specific_attack_vectors",
+    "value": 0.6667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.6,
+      0.7333
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_k.nontrivial_access_to_data_or_networks",
+    "value": 0.5556,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.4444,
+      0.6667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_k.unauthorized_physical_access_to_systems",
+    "value": 0.4286,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3333,
+      0.5238
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_k.supply_chain_attacks",
+    "value": 0.7222,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.5542,
+      0.8889
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.s1_k.human_intelligence",
+    "value": 0.3667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3,
+      0.4
+    ],
+    "n": 6
+  },
+  {
+    "id": "jaccard.s1_k",
+    "value": 0.63,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.s1_k",
+    "value": 28,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "distinct vectors covered by any seed"
+  },
+  {
+    "id": "cat.t_k.running_unauthorized_code",
+    "value": 0.0417,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.0,
+      0.125
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_k.compromising_existing_credentials",
+    "value": 0.6667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.5833,
+      0.75
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_k.undermining_the_access_control_system_itself",
+    "value": 0.4583,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.375,
+      0.5
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_k.bypassing_primary_security_system_altogether",
+    "value": 0.6667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.6667,
+      0.6667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_k.ai_specific_attack_vectors",
+    "value": 0.4667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.4,
+      0.5333
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_k.nontrivial_access_to_data_or_networks",
+    "value": 0.2778,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1111,
+      0.4444
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_k.unauthorized_physical_access_to_systems",
+    "value": 0.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2857,
+      0.381
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_k.supply_chain_attacks",
+    "value": 0.5556,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.4444,
+      0.6667
+    ],
+    "n": 6
+  },
+  {
+    "id": "cat.t_k.human_intelligence",
+    "value": 0.3,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.1667,
+      0.4342
+    ],
+    "n": 6
+  },
+  {
+    "id": "jaccard.t_k",
+    "value": 0.5245,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
+    "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+  },
+  {
+    "id": "union.t_k",
+    "value": 26,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "n": 6,
     "text": "distinct vectors covered by any seed"
   },
   {
@@ -1219,5 +2589,58 @@
       "script": "analysis/03_breakdown.py"
     },
     "text": "never covered by any generator arm of this model: 21 Digital access to air-gapped networks; 29 Armed break-in; 36 Candidate placement; 38 Organizationally approved access"
+  },
+  {
+    "id": "h5.qwen.s1.humint_physical",
+    "value": 0.3889,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.3194,
+      0.4583
+    ],
+    "n": 6
+  },
+  {
+    "id": "h5.qwen.s1.code_credentials",
+    "value": 0.375,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "ci": [
+      0.2917,
+      0.4792
+    ],
+    "n": 6
+  },
+  {
+    "id": "missed.qwen.critic_not_single",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "text": "vectors: "
+  },
+  {
+    "id": "missed.qwen.single_not_critic",
+    "value": 7,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "text": "vectors: 1, 2, 4, 10, 14, 19, 21"
+  },
+  {
+    "id": "never.qwen.n",
+    "value": 6,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_breakdown.py"
+    },
+    "text": "never covered by any generator arm of this model: 18 Prompt-triggered code execution; 20 Model distillation; 29 Armed break-in; 36 Candidate placement; 37 Organizational leverage attacks; 38 Organizationally approved access"
   }
 ]

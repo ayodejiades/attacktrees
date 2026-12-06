@@ -1,0 +1,143 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "SG-Q",
+ "arm": "SG",
+ "model": "qwen2.5-8k",
+ "seed": 2,
+ "phase": "main",
+ "recall": 0.1053,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 6,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 552,
+ "stride_parse": "json",
+ "source_ids": null,
+ "items": [
+  "A malicious actor could exploit a vulnerability in the single sign-on (SSO) system to hijack a legitimate user's session, gaining access to sensitive training and inference clusters.",
+  "An attacker could spoof the identity of a hardware vendor's engineer to gain physical access to the colocation hall and tamper with hardware or storage devices.",
+  "A user could claim they did not initiate a sensitive operation, such as a model update, due to weak logging and auditing mechanisms.",
+  "The public API could be exposed to information disclosure vulnerabilities, allowing attackers to infer sensitive model weights or training parameters through request patterns.",
+  "An attacker could flood the inference cluster with a large number of requests, causing a denial of service (DoS) condition and rendering the model unavailable for legitimate users.",
+  "A researcher with administrative access could abuse their privileges to modify or remove sensitive data from the storage cluster, leading to data loss or tampering."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    5,
+    25,
+    0,
+    16,
+    0,
+    8
+   ],
+   "covered": [
+    5,
+    8,
+    16,
+    25
+   ],
+   "recall": 0.1053,
+   "n_zero": 2,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     0,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     0,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    11,
+    28,
+    14,
+    17,
+    0,
+    8
+   ],
+   "covered": [
+    8,
+    11,
+    14,
+    17,
+    28
+   ],
+   "recall": 0.1316,
+   "n_zero": 1,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     1,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     0,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  }
+ }
+}

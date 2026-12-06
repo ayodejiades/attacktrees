@@ -1,0 +1,242 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "S1-K",
+ "arm": "S1",
+ "model": "claude-opus-5-5",
+ "seed": 2,
+ "phase": "main",
+ "recall": 0.4737,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 30,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 1485,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "An external attacker phishes or socially engineers a researcher or infrastructure engineer and takes over their session or VPN access to reach the storage cluster.",
+  "An attacker compromises a company laptop with malware and uses the researcher's live VPN and SSO sessions to copy checkpoints.",
+  "A malicious or bribed infrastructure engineer with administrative access copies weights directly out of storage.",
+  "A malicious researcher gradually exfiltrates a checkpoint through permitted channels such as training jobs, notebooks or outbound network traffic.",
+  "A contractor whose access is too broad or was never revoked uses it to reach checkpoints.",
+  "An attacker poisons a third-party Python package or a container image used in training or inference, so the code runs inside the cluster and exfiltrates weights.",
+  "An attacker compromises the open-source orchestrator, training framework or inference server, or its build and release pipeline, to plant a backdoor that reads weights.",
+  "An attacker compromises the cloud-hosted source code repository or CI system and pushes malicious code or images that the clusters deploy with privileged access.",
+  "An attacker steals CI or deployment secrets and uses them to authenticate to the clusters or storage.",
+  "An attacker breaches the cloud disaster-recovery site or misuses its credentials to copy replicated checkpoints from there.",
+  "An attacker compromises the key management service, or the identities allowed to use it, to decrypt weights taken from storage or backups.",
+  "An attacker compromises the identity provider, for example through admin console takeover, a misconfigured federation trust or a forged token, to mint privileged accounts.",
+  "An attacker abuses the help desk or account recovery to re-enrol a hardware security key or reset credentials for a privileged user.",
+  "An attacker compromises company email in the cloud to harvest credentials, secrets or internal documents that enable access to the weights.",
+  "An attacker exploits a vulnerability in the VPN gateway or another internet-facing remote-access service to gain a foothold on the internal network.",
+  "An attacker moves laterally from the inference cluster, which serves the public and holds a full copy of the weights, into memory or local storage that contains them.",
+  "An attacker uses a crafted prompt or a tool call from an agentic feature to exploit the inference server or its tool sandbox and exfiltrate the loaded weights.",
+  "An attacker extracts or distils the model through large volumes of API queries to approximate the weights or reproduce the model's capabilities.",
+  "An attacker exploits side channels or a multi-tenant isolation flaw in the inference stack to leak model parameters.",
+  "A vendor plants malicious firmware or a hardware implant in servers, accelerators, network interfaces, switches or storage arrays to read or leak data, either at the factory or in transit.",
+  "An attacker compromises a vendor's firmware update channel or remote management tooling, such as the BMC or IPMI, to gain persistent low-level access to the hardware.",
+  "An escorted vendor engineer or colocation technician physically connects a device to the network, or copies data while doing a repair.",
+  "A colocation insider or guard, or an attacker who has defeated building security, gets into the hall and removes drives or servers, or taps the network.",
+  "An attacker recovers weights from failed drives that were returned to vendors or disposed of without verified destruction.",
+  "An attacker intercepts or tampers with network links carrying checkpoint copies between the storage cluster, the inference cluster and the DR site.",
+  "A nation-state compromises the colocation provider's own networks or management systems, such as access control, CCTV or building management, to enable physical or network access.",
+  "A foreign intelligence service recruits, coerces or plants an employee, contractor or vendor staff member to steal the weights.",
+  "An attacker exploits misconfigured storage permissions, orchestrator RBAC, exposed dashboards or exposed APIs inside the clusters to read checkpoints without the right privileges.",
+  "An investor, a would-be acquirer or a legal process is used to demand access to or a copy of the weights through due diligence, partnerships or compelled disclosure.",
+  "A departing employee keeps or takes a copy of the weights, for example a debugging snapshot or a local copy, or credentials that still grant access."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    5,
+    7,
+    8,
+    14,
+    14,
+    17,
+    16,
+    32,
+    7,
+    14,
+    9,
+    9,
+    7,
+    7,
+    8,
+    8,
+    19,
+    19,
+    22,
+    25,
+    31,
+    26,
+    24,
+    14,
+    23,
+    31,
+    35,
+    13,
+    37,
+    7
+   ],
+   "covered": [
+    5,
+    7,
+    8,
+    9,
+    13,
+    14,
+    16,
+    17,
+    19,
+    22,
+    23,
+    24,
+    25,
+    26,
+    31,
+    32,
+    35,
+    37
+   ],
+   "recall": 0.4737,
+   "n_zero": 0,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     3,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     2,
+     3
+    ],
+    "AI-specific attack vectors": [
+     3,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     2,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     3,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     2,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    5,
+    14,
+    14,
+    14,
+    33,
+    17,
+    32,
+    32,
+    8,
+    14,
+    12,
+    11,
+    34,
+    8,
+    8,
+    8,
+    18,
+    20,
+    22,
+    28,
+    28,
+    28,
+    24,
+    14,
+    23,
+    31,
+    34,
+    13,
+    37,
+    14
+   ],
+   "covered": [
+    5,
+    8,
+    11,
+    12,
+    13,
+    14,
+    17,
+    18,
+    20,
+    22,
+    23,
+    24,
+    28,
+    31,
+    32,
+    33,
+    34,
+    37
+   ],
+   "recall": 0.4737,
+   "n_zero": 0,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     2,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     2,
+     3
+    ],
+    "AI-specific attack vectors": [
+     3,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     2,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     2,
+     7
+    ],
+    "Supply chain attacks": [
+     3,
+     3
+    ],
+    "Human intelligence": [
+     2,
+     5
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "BPOP",
+ "arm": "BPOP",
+ "model": null,
+ "seed": 5,
+ "phase": "main",
+ "recall": 0.1316,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 30,
+ "n_calls_gen": 0,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 0,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "Command and Scripting Interpreter",
+  "User Execution",
+  "Phishing",
+  "Obfuscated Files or Information",
+  "Ingress Tool Transfer",
+  "Masquerading",
+  "Obtain Capabilities",
+  "Application Layer Protocol",
+  "Valid Accounts",
+  "Remote Services",
+  "Scheduled Task/Job",
+  "Acquire Infrastructure",
+  "Boot or Logon Autostart Execution",
+  "System Information Discovery",
+  "OS Credential Dumping",
+  "Indicator Removal",
+  "File and Directory Discovery",
+  "Archive Collected Data",
+  "System Binary Proxy Execution",
+  "System Network Configuration Discovery",
+  "Data from Local System",
+  "Exploitation for Client Execution",
+  "Exploit Public-Facing Application",
+  "Windows Management Instrumentation",
+  "Remote System Discovery",
+  "System Owner/User Discovery",
+  "Impair Defenses",
+  "Process Discovery",
+  "Deobfuscate/Decode Files or Information",
+  "Account Discovery"
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    0,
+    5,
+    5,
+    0,
+    25,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    13,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "covered": [
+    5,
+    7,
+    13,
+    16,
+    25
+   ],
+   "recall": 0.1316,
+   "n_zero": 23,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     0,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    0,
+    18,
+    5,
+    0,
+    22,
+    0,
+    20,
+    0,
+    8,
+    31,
+    0,
+    31,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    17,
+    22,
+    18,
+    17,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    16
+   ],
+   "covered": [
+    5,
+    8,
+    16,
+    17,
+    18,
+    20,
+    22,
+    31
+   ],
+   "recall": 0.2105,
+   "n_zero": 17,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     0,
+     3
+    ],
+    "AI-specific attack vectors": [
+     4,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     0,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  }
+ }
+}

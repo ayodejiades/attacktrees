@@ -1,0 +1,227 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "D-Q",
+ "arm": "D",
+ "model": "qwen2.5-8k",
+ "seed": 0,
+ "phase": "main",
+ "recall": 0.3421,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 30,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 419,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "Phishing the owner or managers to steal login credentials",
+  "Exploiting a zero-day vulnerability in the CMS",
+  "SQL injection through user input on the website",
+  "Brute-forcing the admin panel login",
+  "Exploiting a weak encryption protocol for data transmission",
+  "Phishing the freelance developer to compromise their access",
+  "Physical access to the shared office computer",
+  "Exploiting a vulnerability in the e-commerce plug-in",
+  "DDoS attack to temporarily disable security monitoring",
+  "Exploiting a vulnerability in the web hosting company\u2019s infrastructure",
+  "Exploiting a vulnerability in the networked printers",
+  "Malware on the admin panel to capture credentials",
+  "Exploiting a zero-day vulnerability in the open-source CMS",
+  "Exploiting a weak password policy for staff accounts",
+  "Exploiting a vulnerability in the card payment provider API",
+  "Exploiting a weak firewall configuration",
+  "Exploiting a vulnerability in the website\u2019s SSL/TLS implementation",
+  "Exploiting a vulnerability in the hosting environment",
+  "Exploiting a vulnerability in the database management system",
+  "Exploiting a vulnerability in the mobile devices used for admin access",
+  "Exploiting a vulnerability in the network equipment",
+  "Exploiting a vulnerability in the operating system of the shared office computer",
+  "Exploiting a vulnerability in the web server software",
+  "Exploiting a vulnerability in the printer firmware",
+  "Exploiting a vulnerability in the web hosting control panel",
+  "Exploiting a vulnerability in the open-source e-commerce plug-in",
+  "Exploiting a vulnerability in the website\u2019s session management",
+  "Exploiting a vulnerability in the website\u2019s input validation",
+  "Exploiting a vulnerability in the website\u2019s error handling",
+  "Exploiting a vulnerability in the website\u2019s caching mechanisms"
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    5,
+    3,
+    0,
+    6,
+    9,
+    5,
+    24,
+    16,
+    0,
+    31,
+    0,
+    7,
+    3,
+    6,
+    0,
+    9,
+    9,
+    9,
+    9,
+    26,
+    22,
+    9,
+    6,
+    0,
+    8,
+    32,
+    7,
+    16,
+    0,
+    14
+   ],
+   "covered": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    14,
+    16,
+    22,
+    24,
+    26,
+    31,
+    32
+   ],
+   "recall": 0.3421,
+   "n_zero": 6,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     1,
+     4
+    ],
+    "Compromising existing credentials": [
+     4,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     2,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    6,
+    17,
+    0,
+    6,
+    11,
+    35,
+    29,
+    32,
+    0,
+    32,
+    32,
+    11,
+    17,
+    6,
+    32,
+    13,
+    11,
+    17,
+    11,
+    32,
+    23,
+    11,
+    17,
+    32,
+    11,
+    32,
+    11,
+    17,
+    11,
+    11
+   ],
+   "covered": [
+    6,
+    11,
+    13,
+    17,
+    23,
+    29,
+    32,
+    35
+   ],
+   "recall": 0.2105,
+   "n_zero": 2,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     1,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     1,
+     5
+    ]
+   }
+  }
+ }
+}
