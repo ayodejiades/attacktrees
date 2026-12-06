@@ -1,0 +1,9 @@
+Reference system: Meridian AI (fictional), a frontier AI developer, and the data centre that holds its model weights.
+
+Meridian trains and serves a frontier language model. The most valuable asset is the trained model weights (about 2 TB per checkpoint).
+
+Facilities and hardware. Meridian leases a dedicated hall in a third-party colocation data centre. The hall holds a GPU training cluster of 4,000 accelerators, a storage cluster, and an inference cluster. Servers, accelerators, network switches and storage arrays are bought from several hardware vendors and arrive with vendor firmware. The colocation provider runs power, cooling, the building and its guards. Meridian staff enter the hall with badges; the provider's technicians and hardware vendors' engineers are escorted in for repairs. Failed drives are replaced and returned or disposed of.
+
+Software and networks. The clusters run Linux, an open-source container orchestrator, an open-source ML training framework and an inference server, with many third-party Python packages. Researchers reach the training cluster over a VPN from the Meridian office and from home using company laptops. Weights are written to the storage cluster as checkpoints during training and copied to the inference cluster for serving. An identity provider with single sign-on and hardware security keys controls staff accounts; weights at rest are encrypted, with keys held in a key management service. A cloud provider hosts a disaster-recovery site, the company's email, source code hosting and the continuous integration system.
+
+People and organisation. Meridian has 600 employees, including 150 researchers and 40 infrastructure engineers who hold administrative access, plus contractors. It raises money from outside investors and sells API access to the model to customers worldwide. The public API accepts text prompts and returns text, and some customers use agentic features that let the model call tools.

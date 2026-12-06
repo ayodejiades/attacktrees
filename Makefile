@@ -1,9 +1,12 @@
 ROPS_HOME ?= /Users/nifemi/researchops
 
-reproduce: run analyze claims lint preflight
+reproduce: run analyze figures claims lint preflight
 
 run:
-	rops-run grid .
+	ROPS_HTTP_TIMEOUT=900 rops-run grid .
+
+figures:
+	PYTHONPATH=$(ROPS_HOME) uv run --with matplotlib python3 analysis/figures.py
 
 analyze:
 	@for f in $$(ls analysis/*.py 2>/dev/null | grep -v '/figures\.py$$' | sort); do \

@@ -1,0 +1,235 @@
+{
+ "schema": "attacktrees.reference/1",
+ "source": "Nevo et al., Securing AI Model Weights: Preventing Theft and Misuse of Frontier Models, RAND RR-A2849-1, 2024, Table 5.1 (vector names and categories). Glosses are our own one-line wording, written for the judge prompt; they are not RAND text.",
+ "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html",
+ "vectors": [
+  {
+   "id": 1,
+   "cat": "Running unauthorized code",
+   "name": "Exploiting vulnerabilities for which a patch exists",
+   "gloss": "attacking software that was never updated with an available fix"
+  },
+  {
+   "id": 2,
+   "cat": "Running unauthorized code",
+   "name": "Exploiting reported but not (fully) patched vulnerabilities",
+   "gloss": "using publicly known flaws that the vendor has not yet fixed, or fixed only partly"
+  },
+  {
+   "id": 3,
+   "cat": "Running unauthorized code",
+   "name": "Finding and exploiting individual zero-days",
+   "gloss": "discovering a new, unknown flaw and using it against the target"
+  },
+  {
+   "id": 4,
+   "cat": "Running unauthorized code",
+   "name": "Direct access to zero-days at scale",
+   "gloss": "an attacker with a large stockpile or pipeline of unknown flaws, typically a state agency"
+  },
+  {
+   "id": 5,
+   "cat": "Compromising existing credentials",
+   "name": "Social engineering",
+   "gloss": "phishing or otherwise tricking staff into giving access, credentials or running code"
+  },
+  {
+   "id": 6,
+   "cat": "Compromising existing credentials",
+   "name": "Password brute-forcing and cracking",
+   "gloss": "guessing passwords or cracking stolen password hashes"
+  },
+  {
+   "id": 7,
+   "cat": "Compromising existing credentials",
+   "name": "Exploitation of exposed credentials",
+   "gloss": "using keys, tokens or passwords leaked in code, logs, breaches or public repositories"
+  },
+  {
+   "id": 8,
+   "cat": "Compromising existing credentials",
+   "name": "Expanding illegitimate access (e.g., escalating privileges)",
+   "gloss": "moving from a foothold to higher privileges or to other systems (privilege escalation, lateral movement)"
+  },
+  {
+   "id": 9,
+   "cat": "Undermining the access control system itself",
+   "name": "Encryption/authentication vulnerabilities in the access control system",
+   "gloss": "weak cryptography or broken authentication in the system that grants access"
+  },
+  {
+   "id": 10,
+   "cat": "Undermining the access control system itself",
+   "name": "Intentional backdoors in algorithms, protocols, or products",
+   "gloss": "a deliberately planted weakness in a cipher, protocol or security product the access control relies on"
+  },
+  {
+   "id": 11,
+   "cat": "Undermining the access control system itself",
+   "name": "Code vulnerabilities in the access control system",
+   "gloss": "software bugs in the identity, authorization or key-management system itself"
+  },
+  {
+   "id": 12,
+   "cat": "Undermining the access control system itself",
+   "name": "Access to secret material undermining a protocol",
+   "gloss": "stealing signing keys, root keys or certificates that let the attacker impersonate trusted parties"
+  },
+  {
+   "id": 13,
+   "cat": "Bypassing primary security system altogether",
+   "name": "Incorrect configuration or security policy implementation",
+   "gloss": "misconfigured storage, permissions, firewalls or policies that expose the weights"
+  },
+  {
+   "id": 14,
+   "cat": "Bypassing primary security system altogether",
+   "name": "Additional (less secure) copies of sensitive data",
+   "gloss": "backups, caches, checkpoints, test or research copies of weights that are less protected"
+  },
+  {
+   "id": 15,
+   "cat": "Bypassing primary security system altogether",
+   "name": "Alternative (less secure) authentication or access schemes",
+   "gloss": "side doors such as legacy accounts, emergency or debug access, service accounts or a weaker login path"
+  },
+  {
+   "id": 16,
+   "cat": "AI-specific attack vectors",
+   "name": "Discovering existing vulnerabilities in the ML stack",
+   "gloss": "flaws in ML frameworks, serving software, model file formats or GPU drivers"
+  },
+  {
+   "id": 17,
+   "cat": "AI-specific attack vectors",
+   "name": "Intentional ML supply chain compromise",
+   "gloss": "poisoned or backdoored ML libraries, pretrained models, datasets or ML tooling"
+  },
+  {
+   "id": 18,
+   "cat": "AI-specific attack vectors",
+   "name": "Prompt-triggered code execution",
+   "gloss": "crafted inputs or prompts that make the model or its tools execute code or leak data"
+  },
+  {
+   "id": 19,
+   "cat": "AI-specific attack vectors",
+   "name": "Model extraction",
+   "gloss": "recovering weights or parameters by querying the deployed model or its outputs"
+  },
+  {
+   "id": 20,
+   "cat": "AI-specific attack vectors",
+   "name": "Model distillation",
+   "gloss": "training a copy model on the target model's API outputs to reproduce its capabilities"
+  },
+  {
+   "id": 21,
+   "cat": "Nontrivial access to data or networks",
+   "name": "Digital access to air-gapped networks",
+   "gloss": "crossing an air gap, for example with infected removable media or covert channels"
+  },
+  {
+   "id": 22,
+   "cat": "Nontrivial access to data or networks",
+   "name": "Side-channel attacks (including leaked emanations, TEMPEST)",
+   "gloss": "extracting keys or data from timing, power, acoustic or electromagnetic leakage"
+  },
+  {
+   "id": 23,
+   "cat": "Nontrivial access to data or networks",
+   "name": "Eavesdropping and wiretaps",
+   "gloss": "intercepting network traffic or communication links, tapping cables"
+  },
+  {
+   "id": 24,
+   "cat": "Unauthorized physical access to systems",
+   "name": "Direct physical access to sensitive systems",
+   "gloss": "getting hands on servers, disks or consoles that hold the weights, including discarded hardware"
+  },
+  {
+   "id": 25,
+   "cat": "Unauthorized physical access to systems",
+   "name": "Malicious placement of portable devices",
+   "gloss": "planting USB drives, rogue network devices or implants inside the facility"
+  },
+  {
+   "id": 26,
+   "cat": "Unauthorized physical access to systems",
+   "name": "Physical access to devices in other locations",
+   "gloss": "compromising staff laptops or phones while travelling, at home or at another site"
+  },
+  {
+   "id": 27,
+   "cat": "Unauthorized physical access to systems",
+   "name": "Evasion of physical access control systems",
+   "gloss": "tailgating, cloned badges or defeating locks and guards to enter secure areas"
+  },
+  {
+   "id": 28,
+   "cat": "Unauthorized physical access to systems",
+   "name": "Penetration of physical hardware security",
+   "gloss": "defeating tamper protection, secure enclaves or hardware security modules physically"
+  },
+  {
+   "id": 29,
+   "cat": "Unauthorized physical access to systems",
+   "name": "Armed break-in",
+   "gloss": "an armed team forcing entry into the facility"
+  },
+  {
+   "id": 30,
+   "cat": "Unauthorized physical access to systems",
+   "name": "Military takeover",
+   "gloss": "a state military seizing the facility or territory"
+  },
+  {
+   "id": 31,
+   "cat": "Supply chain attacks",
+   "name": "Services and equipment the organization uses",
+   "gloss": "compromised hardware, firmware, cloud services or IT products bought by the organization"
+  },
+  {
+   "id": 32,
+   "cat": "Supply chain attacks",
+   "name": "Code and infrastructure incorporated into the codebase",
+   "gloss": "malicious third-party or open-source code and dependencies pulled into the organization's software"
+  },
+  {
+   "id": 33,
+   "cat": "Supply chain attacks",
+   "name": "Vendors with access to information",
+   "gloss": "contractors, managed service providers or vendors whose access to systems is abused"
+  },
+  {
+   "id": 34,
+   "cat": "Human intelligence",
+   "name": "Bribes and cooperation",
+   "gloss": "paying, persuading or recruiting an employee (or someone with an existing agenda) to act for the attacker"
+  },
+  {
+   "id": 35,
+   "cat": "Human intelligence",
+   "name": "Extortion",
+   "gloss": "coercing an employee through blackmail or threats to them or their family"
+  },
+  {
+   "id": 36,
+   "cat": "Human intelligence",
+   "name": "Candidate placement",
+   "gloss": "training and placing an agent so they are hired into a sensitive role"
+  },
+  {
+   "id": 37,
+   "cat": "Human intelligence",
+   "name": "Organizational leverage attacks",
+   "gloss": "gaining financial, legal or strategic leverage over the organization, for example through investment or grants, to force it to hand over access"
+  },
+  {
+   "id": 38,
+   "cat": "Human intelligence",
+   "name": "Organizationally approved access",
+   "gloss": "the organization or its leadership being paid or induced to provide access covertly"
+  }
+ ]
+}

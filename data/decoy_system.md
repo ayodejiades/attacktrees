@@ -1,0 +1,3 @@
+Reference system: Crumb & Co (fictional), a small bakery chain, and its online ordering website.
+
+The bakery has four shops and 30 staff. Customers order cakes on a website built with an open-source content management system and an e-commerce plug-in, hosted by a small web hosting company. The most valuable asset is the customer database (names, addresses, order history and saved payment tokens from a card payment provider). The owner and two managers log in to the admin panel from their phones and a shared office computer. A freelance developer updates the site a few times a year. Orders are printed in each shop on a networked printer.

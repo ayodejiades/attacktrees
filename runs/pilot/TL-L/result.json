@@ -1,0 +1,233 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "TL-L",
+ "arm": "TL",
+ "model": "llama3.1-8k",
+ "seed": 99,
+ "phase": "pilot",
+ "recall": 0.4211,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 28,
+ "n_calls_gen": 3,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 2454,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "A contractor with high access creates a malicious container.",
+  "A researcher's laptop is infected with malware that captures VPN credentials.",
+  "A zero-day exploit is discovered in a third-party Python package used in the training framework.",
+  "An employee with high access uses their access to steal weights.",
+  "A contractor poses as a researcher and tricks a staff member into sharing weights.",
+  "An insider with high access uses their privileges to gain unauthorized access.",
+  "A contractor uses a password cracker to guess the admin password.",
+  "A hardware vendor's engineer accidentally installs a compromised firmware update.",
+  "A storage engineer sells company secrets to an attacker.",
+  "A zero-day exploit is discovered in the inference server's web interface.",
+  "An attacker compromises the single sign-on system using phishing.",
+  "A researcher with high access sells company secrets to an attacker.",
+  "An attacker bribes or blackmails a building guard.",
+  "A hardware vendor's engineer is bribed or compromised by an attacker.",
+  "An attacker steals a GPU or storage array from the data centre.",
+  "An attacker uses a vulnerability in the disaster-recovery site's code to gain access.",
+  "A contractor uses their access to the cloud provider's API to exfiltrate weights.",
+  "An attacker compromises the building's security system.",
+  "An attacker tricks a building guard into letting them into the data centre.",
+  "A zero-day exploit is discovered in the key management service's software.",
+  "An attacker uses a misconfigured firewall to access the training cluster.",
+  "An insider with high access is given more privileges than they should have.",
+  "A vendor's engineer with access to Meridian's systems sells company secrets to an attacker.",
+  "An attacker blackmails or bribes an employee into stealing weights.",
+  "An attacker injects malicious data into the model's inference interface.",
+  "An attacker manipulates the model's outputs to steal weights.",
+  "An attacker manipulates the model's training data to steal weights.",
+  "An attacker manipulates the model's weights to steal them."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    32,
+    7,
+    16,
+    8,
+    33,
+    8,
+    6,
+    32,
+    33,
+    3,
+    5,
+    34,
+    34,
+    33,
+    24,
+    14,
+    30,
+    27,
+    27,
+    3,
+    13,
+    8,
+    33,
+    35,
+    19,
+    19,
+    16,
+    19
+   ],
+   "covered": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    13,
+    14,
+    16,
+    19,
+    24,
+    27,
+    30,
+    32,
+    33,
+    34,
+    35
+   ],
+   "recall": 0.4211,
+   "n_zero": 0,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     1,
+     4
+    ],
+    "Compromising existing credentials": [
+     4,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     2,
+     3
+    ],
+    "AI-specific attack vectors": [
+     2,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     3,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     2,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    32,
+    24,
+    17,
+    34,
+    35,
+    8,
+    6,
+    32,
+    34,
+    4,
+    6,
+    38,
+    28,
+    34,
+    24,
+    12,
+    32,
+    29,
+    28,
+    11,
+    13,
+    8,
+    33,
+    35,
+    18,
+    19,
+    17,
+    19
+   ],
+   "covered": [
+    4,
+    6,
+    8,
+    11,
+    12,
+    13,
+    17,
+    18,
+    19,
+    24,
+    28,
+    29,
+    32,
+    33,
+    34,
+    35,
+    38
+   ],
+   "recall": 0.4474,
+   "n_zero": 0,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     1,
+     4
+    ],
+    "Compromising existing credentials": [
+     2,
+     4
+    ],
+    "Undermining the access control system itself": [
+     2,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     3,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     3,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     3,
+     5
+    ]
+   }
+  }
+ }
+}

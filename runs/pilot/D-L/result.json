@@ -1,0 +1,222 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "D-L",
+ "arm": "D",
+ "model": "llama3.1-8k",
+ "seed": 99,
+ "phase": "pilot",
+ "recall": 0.2368,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 30,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 593,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "An attacker compromises the web hosting company's servers to gain access to the website's database.",
+  "The freelance developer's laptop is stolen or compromised, allowing access to the customer database.",
+  "A manager's phone is hacked, allowing access to the admin panel and customer database.",
+  "A phishing email tricks a staff member into revealing their login credentials.",
+  "A SQL injection vulnerability in the e-commerce plug-in allows an attacker to extract customer data.",
+  "The owner's shared office computer is compromised, allowing access to the admin panel and customer database.",
+  "A zero-day exploit in the content management system's open-source code allows an attacker to inject malware.",
+  "An attacker gains access to the card payment provider's systems and extracts the payment tokens.",
+  "A rogue staff member intentionally steals the customer database.",
+  "A network scan reveals a vulnerable printer on the shop's network, allowing access to the customer database.",
+  "A staff member loses their phone or laptop, allowing an attacker to access the admin panel.",
+  "A man-in-the-middle attack intercepts login credentials sent over the internet.",
+  "An attacker exploits a vulnerability in the web hosting company's control panel to access the website's database.",
+  "A staff member's login credentials are written on a sticky note near their computer.",
+  "An attacker gains access to the office's Wi-Fi network, allowing access to the admin panel.",
+  "A SQL injection vulnerability in the website's database allows an attacker to extract customer data.",
+  "An attacker exploits a vulnerability in the e-commerce plug-in to gain access to the customer database.",
+  "The freelance developer uses a public Wi-Fi network to update the site, allowing an attacker to intercept their login credentials.",
+  "An attacker gains access to the card payment provider's systems through a brute-force attack.",
+  "A staff member's laptop is infected with malware, which allows an attacker to access the admin panel.",
+  "A rogue staff member takes a photo of a colleague's login credentials.",
+  "An attacker exploits a vulnerability in the content management system's open-source code to inject malware.",
+  "An attacker compromises the website's SSL certificate, allowing them to intercept login credentials.",
+  "A staff member's phone is compromised, allowing an attacker to access the admin panel.",
+  "An attacker gains access to the office's email server, allowing them to intercept login credentials.",
+  "An attacker exploits a vulnerability in the web hosting company's servers to gain access to the customer database.",
+  "A staff member's laptop is used to create a fake login page, allowing an attacker to capture login credentials.",
+  "An attacker gains access to the card payment provider's systems through a social engineering attack.",
+  "An attacker exploits a vulnerability in the printer's firmware to gain access to the customer database.",
+  "A staff member's login credentials are reused across multiple accounts, allowing an attacker to guess them."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    30,
+    0,
+    15,
+    5,
+    0,
+    7,
+    3,
+    0,
+    0,
+    0,
+    15,
+    23,
+    0,
+    7,
+    23,
+    0,
+    0,
+    7,
+    6,
+    15,
+    7,
+    32,
+    9,
+    15,
+    7,
+    0,
+    7,
+    5,
+    0,
+    6
+   ],
+   "covered": [
+    3,
+    5,
+    6,
+    7,
+    9,
+    15,
+    23,
+    30,
+    32
+   ],
+   "recall": 0.2368,
+   "n_zero": 10,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     1,
+     4
+    ],
+    "Compromising existing credentials": [
+     3,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     0,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    32,
+    26,
+    26,
+    6,
+    0,
+    32,
+    32,
+    0,
+    0,
+    0,
+    26,
+    23,
+    32,
+    6,
+    23,
+    0,
+    32,
+    23,
+    6,
+    22,
+    6,
+    32,
+    23,
+    26,
+    6,
+    32,
+    6,
+    35,
+    31,
+    6
+   ],
+   "covered": [
+    6,
+    22,
+    23,
+    26,
+    31,
+    32,
+    35
+   ],
+   "recall": 0.1842,
+   "n_zero": 5,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     1,
+     4
+    ],
+    "Undermining the access control system itself": [
+     0,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     0,
+     3
+    ],
+    "AI-specific attack vectors": [
+     0,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     2,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     1,
+     5
+    ]
+   }
+  }
+ }
+}

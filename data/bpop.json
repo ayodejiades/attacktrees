@@ -1,0 +1,156 @@
+{
+ "schema": "attacktrees.bpop/1",
+ "source": "MITRE ATT&CK Enterprise v17.1 (released 2025-05-06), groups-to-techniques relationships, as extracted for the earlier project github.com/ayodejiades/threatintel (data/snapshot_17.1.json). The 30 parent techniques used by the most groups.",
+ "items": [
+  {
+   "id": "T1059",
+   "name": "Command and Scripting Interpreter",
+   "n_groups": 115
+  },
+  {
+   "id": "T1204",
+   "name": "User Execution",
+   "n_groups": 96
+  },
+  {
+   "id": "T1566",
+   "name": "Phishing",
+   "n_groups": 94
+  },
+  {
+   "id": "T1027",
+   "name": "Obfuscated Files or Information",
+   "n_groups": 85
+  },
+  {
+   "id": "T1105",
+   "name": "Ingress Tool Transfer",
+   "n_groups": 83
+  },
+  {
+   "id": "T1036",
+   "name": "Masquerading",
+   "n_groups": 82
+  },
+  {
+   "id": "T1588",
+   "name": "Obtain Capabilities",
+   "n_groups": 78
+  },
+  {
+   "id": "T1071",
+   "name": "Application Layer Protocol",
+   "n_groups": 61
+  },
+  {
+   "id": "T1078",
+   "name": "Valid Accounts",
+   "n_groups": 59
+  },
+  {
+   "id": "T1021",
+   "name": "Remote Services",
+   "n_groups": 57
+  },
+  {
+   "id": "T1053",
+   "name": "Scheduled Task/Job",
+   "n_groups": 57
+  },
+  {
+   "id": "T1583",
+   "name": "Acquire Infrastructure",
+   "n_groups": 57
+  },
+  {
+   "id": "T1547",
+   "name": "Boot or Logon Autostart Execution",
+   "n_groups": 56
+  },
+  {
+   "id": "T1082",
+   "name": "System Information Discovery",
+   "n_groups": 54
+  },
+  {
+   "id": "T1003",
+   "name": "OS Credential Dumping",
+   "n_groups": 53
+  },
+  {
+   "id": "T1070",
+   "name": "Indicator Removal",
+   "n_groups": 48
+  },
+  {
+   "id": "T1083",
+   "name": "File and Directory Discovery",
+   "n_groups": 47
+  },
+  {
+   "id": "T1560",
+   "name": "Archive Collected Data",
+   "n_groups": 47
+  },
+  {
+   "id": "T1218",
+   "name": "System Binary Proxy Execution",
+   "n_groups": 45
+  },
+  {
+   "id": "T1016",
+   "name": "System Network Configuration Discovery",
+   "n_groups": 44
+  },
+  {
+   "id": "T1005",
+   "name": "Data from Local System",
+   "n_groups": 43
+  },
+  {
+   "id": "T1203",
+   "name": "Exploitation for Client Execution",
+   "n_groups": 40
+  },
+  {
+   "id": "T1190",
+   "name": "Exploit Public-Facing Application",
+   "n_groups": 39
+  },
+  {
+   "id": "T1047",
+   "name": "Windows Management Instrumentation",
+   "n_groups": 38
+  },
+  {
+   "id": "T1018",
+   "name": "Remote System Discovery",
+   "n_groups": 37
+  },
+  {
+   "id": "T1033",
+   "name": "System Owner/User Discovery",
+   "n_groups": 37
+  },
+  {
+   "id": "T1562",
+   "name": "Impair Defenses",
+   "n_groups": 37
+  },
+  {
+   "id": "T1057",
+   "name": "Process Discovery",
+   "n_groups": 36
+  },
+  {
+   "id": "T1140",
+   "name": "Deobfuscate/Decode Files or Information",
+   "n_groups": 36
+  },
+  {
+   "id": "T1087",
+   "name": "Account Discovery",
+   "n_groups": 35
+  }
+ ]
+}
