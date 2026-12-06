@@ -29,7 +29,7 @@ discreet, Lagos, Nigeria
 
 ## PDF
 
-checked (sha256 7c0ad08d927e)
+checked (sha256 dbb96168c09c)
 
 ## Before you press submit
 
