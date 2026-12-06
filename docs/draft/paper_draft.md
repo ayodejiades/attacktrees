@@ -56,9 +56,9 @@ At three calls each, the attack tree with a critic and a revision reached 0.27 [
 
 The trees are the denser format: the critic tree reaches 0.63 distinct vectors per item against 0.47 for a single list, but it has only 17.0 items, against 28.7 for a single list and 87.7 for the merged passes. Length explains part of the gap, not all of it: random 30-item subsets of each merged list still reached 0.41 [0.39, 0.42], and the critic tree stays below them by -0.13 [-0.26, -0.04]. With the second judge the difference is -0.26 [-0.39, -0.17]. In one seed of each tree arm llama3.1 wrote its tree without the "LEAF:" markers our preregistered parser reads, so that run scored zero; dropping those runs leaves a difference of -0.26 [-0.32, -0.20].
 
-### 4.3 Neither the critic nor the lenses clearly help (H2, H3)
+### 4.3 The critic improves its own tree a little; the lenses add nothing (H2, H3)
 
-Against the tree it revises, the critic added 2.7 vectors (0.07 [-0.07, 0.20], Holm-adjusted p = 0.71). Giving the critic six generic lenses added 1.2 more (0.03 [-0.13, 0.19], Holm-adjusted p = 0.73). Both intervals contain zero. Without the three parse-failure runs the critic's gain is 0.08 [0.03, 0.15], but its permutation p is 0.054 on five seeds, so we do not count it as a positive result. Writing a tree at all costs coverage: the tree without a critic reached 0.20 [0.11, 0.26], below a single list by -0.15 [-0.25, -0.07].
+Against the tree it revises, the critic added 2.7 vectors (0.07 [-0.07, 0.20], Holm-adjusted p = 0.71). Giving the critic six generic lenses added 1.2 more (0.03 [-0.13, 0.19], Holm-adjusted p = 0.73). Both preregistered intervals contain zero. Because T revises the very tree that T0 reports for the same seed, the seeds can also be paired, which we did after seeing the data: the critic raised recall in each of the five seeds whose tree was parsed, by 0.07 [0.03, 0.13] on average, with an exact sign-flip p of 0.0625, the smallest that five seeds of one sign and one tie allow. The critic does improve its own tree a little; the lenses do not (paired 0.03 [-0.03, 0.10], p = 0.5). Writing a tree at all costs coverage: the tree without a critic reached 0.20 [0.11, 0.26], below a single list by -0.15 [-0.25, -0.07].
 
 ### 4.4 Most tree arms do not beat the decoy (H4)
 

@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import itertools  # noqa: E402
 from at_common import (JUDGES, N_VEC, claim, conditions, diff, mci, r4, recalls, runs, slug,  # noqa: E402
                        verdict, write)
 from rops.stats import cohen_kappa  # noqa: E402
@@ -86,6 +87,23 @@ def main():
             m, lo, hi = mci(vals)
             if m is not None:
                 claims.append(claim(f"robust_noparsefail.recall.{slug(arm)}_{sfx.lower()}", m, ci=(lo, hi), n=len(vals)))
+    # paired by seed (arms that share a seed share their first call): mean of per-seed
+    # differences, bootstrap interval, exact two-sided sign-flip test over all 2^n sign patterns
+    for sfx, model in (("L", "llama"), ("Q", "qwen")):
+        for h, x, y in HYP:
+            ax, ay = recalls(f"{x}-{sfx}"), recalls(f"{y}-{sfx}")
+            seeds = sorted(set(ax) & set(ay))
+            if len(seeds) < 2:
+                continue
+            d = [ax[k] - ay[k] for k in seeds]
+            m, lo, hi = mci(d)
+            obs = abs(sum(d))
+            flips = [abs(sum(sg * v for sg, v in zip(signs, d)))
+                     for signs in itertools.product((1, -1), repeat=len(d))]
+            p = sum(1 for f in flips if f >= obs - 1e-12) / len(flips)
+            cid = f"robust_paired.{h}.{model}.{slug(x)}_minus_{slug(y)}"
+            claims.append(claim(cid, m, ci=(lo, hi), n=len(d), text=verdict(lo, hi)))
+            claims.append(claim(f"{cid}.p", r4(p), n=len(d), text="exact sign-flip test"))
     write("04_robustness", claims)
 
 

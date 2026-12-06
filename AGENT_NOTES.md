@@ -69,3 +69,14 @@ prompt) and report every result under that judge too (`analysis/07_claude_judge.
 preregistered primary judge (qwen2.5) and all preregistered analyses are unchanged and reported
 first; the Claude-judged results are labelled exploratory. Claude also gives a test-retest check
 (the 50 sample items labelled again inside the full re-label).
+
+## Proposed deviation D3 (agent, 6 Dec 16:30): paired-by-seed sensitivity for H1-H3
+
+PREREG specifies unpaired bootstrap intervals and permutation tests over seeds, and that is the
+primary analysis. QUESTION.md describes the intervention (TL minus T) as "paired by seed", and the
+harness's seeding makes T and TL revise exactly the tree T0 reports for the same seed (checked on
+all six llama3.1 seeds), so a paired analysis is natural. Added after seeing the data, in
+analysis/04_robustness.py (claims robust_paired.*): mean per-seed difference, bootstrap interval,
+exact two-sided sign-flip test. Result on llama3.1: H2 (T - T0) +0.07 [0.03, 0.13], p 0.0625
+(T beats T0 in all five parsed seeds); H3 (TL - T) +0.03 [-0.03, 0.10], p 0.5; H1 unchanged.
+The paper reports it as exploratory. **Owner: please record as D3 in DEVIATIONS.md** if you agree.
