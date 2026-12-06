@@ -1,0 +1,113 @@
+{
+  "schema": "rops.sprint/1",
+  "title": "Threat Intelligence & Threat Modelling Hackathon",
+  "url": "https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026",
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-06",
+  "deadline": {
+    "aoe": "2026-12-06T23:59:00-12:00",
+    "utc": "2026-12-07T11:59:00+00:00",
+    "local": "2026-12-07T12:59:00+01:00",
+    "tz": "Africa/Lagos"
+  },
+  "tracks": [
+    {
+      "id": "1",
+      "name": "Threat Intelligence",
+      "questions": [
+        {
+          "id": "1.1",
+          "text": "Can you build a pipeline that writes a sourced capability assessment of one publicly attributed actor, and measure how many of its claims survive a check against the cited sources?",
+          "detail": "",
+          "untested": false,
+          "budget": null
+        },
+        {
+          "id": "1.2",
+          "text": "Can an agent fill a structured profile of one actor from MITRE ATT&CK Groups and public government advisories published before a cut-off date, and does the profile anticipate what a later advisory on the same actor reports, better than simply listing the techniques most common across all groups?",
+          "detail": "",
+          "untested": false,
+          "budget": null
+        },
+        {
+          "id": "1.3",
+          "text": "Can an LLM pipeline pull reliable, cited signals about organisations from non-English sources, and how often does translating or summarising change what a source actually says?",
+          "detail": "",
+          "untested": false,
+          "budget": null
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Threat Modelling",
+      "questions": [
+        {
+          "id": "2.1",
+          "text": "If several models and agent setups threat-model the same reference system, how much of a held-out list of threats does each one find, how many of its other threats turn out invalid when checked by hand, and how much do repeated runs agree?",
+          "detail": "",
+          "untested": false,
+          "budget": null
+        },
+        {
+          "id": "2.2",
+          "text": "Can an LLM run STPA-Sec on a notional reference system, and does it find attack paths that a STRIDE threat model of the same system misses?",
+          "detail": "",
+          "untested": false,
+          "budget": null
+        },
+        {
+          "id": "2.3",
+          "text": "Can an agent extract the map of assets, trust boundaries and data flows from the public documentation of a system into a machine-readable model such as Threagile YAML, and what share of a hand-written model does it get right?",
+          "detail": "",
+          "untested": false,
+          "budget": null
+        },
+        {
+          "id": "2.4",
+          "text": "Taking RAND's approximately 38 attack vectors against model weights as the list of threats, can an LLM map each SL5 control to the vectors it addresses and list the vectors no control covers, in a form an expert can check mapping by mapping?",
+          "detail": "",
+          "untested": false,
+          "budget": null
+        },
+        {
+          "id": "2.5",
+          "text": "Can LLM agents find attack vectors against a data centre that a single pass misses, for example with one agent generating attack trees and another critiquing them?",
+          "detail": "",
+          "untested": false,
+          "budget": null
+        }
+      ]
+    }
+  ],
+  "rubric": [
+    "Impact Potential & Innovation",
+    "Execution Quality",
+    "Presentation & Clarity"
+  ],
+  "abstract_min_words": 150,
+  "abstract_max_words": 250,
+  "pages": {
+    "min": 4,
+    "max": 8
+  },
+  "required_sections": [
+    "Limitations and Dual-Use / Ethical Considerations"
+  ],
+  "requires_positive_control": true,
+  "ai_policy": "Use AI tools however they help you: to check your reasoning, find gaps in a draft, write and debug code, or help with the writing. Your team is responsible for everything in the report, and made-up results or references can disqualify a project. Judges score each report on the rubric, and a judge can decline to score one too unclear to follow.",
+  "starter_repos": [
+    "https://github.com/mrwadams/stride-gpt",
+    "https://github.com/mitre-attack/attack-stix-data"
+  ],
+  "template_url": "https://docs.google.com/document/d/1vbJBxspRtoSvn95dPYdXSqHtHKhTSDRU8t-h_lz-kRw/copy?usp=sharing",
+  "prizes": [
+    2500,
+    1250,
+    750,
+    250,
+    250
+  ],
+  "unknown": [],
+  "_hand_edits": "2026-12-04: questions copied by hand from the sprint page (intake found tracks only); requires_positive_control set true by team policy (PLAYBOOK W2), not by the page."
+}
