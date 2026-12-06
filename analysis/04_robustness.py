@@ -64,6 +64,28 @@ def main():
                 claims.append(claim(f"u3at30.{model}.t_minus_u3at30", v, ci=(lo, hi),
                                     n=min(na, nb), text=verdict(lo, hi)))
                 claims.append(claim(f"u3at30.{model}.t_minus_u3at30.p", p, n=min(na, nb)))
+    # parse failures: runs whose output yielded no items (the tree had no "LEAF:" markers)
+    for cond in conditions():
+        rr = runs(cond)
+        if rr:
+            nf = sum(1 for r in rr.values() if r["n_items"] == 0)
+            claims.append(claim(f"parse_fail.{slug(cond)}", nf, n=len(rr)))
+    # sensitivity: H1-H3 with parse-failure runs dropped (primary judge)
+    for sfx, model in (("L", "llama"), ("Q", "qwen")):
+        for h, x, y in HYP:
+            ax = [r["judges"][j1]["recall"] for r in runs(f"{x}-{sfx}").values() if r["n_items"]]
+            ay = [r["judges"][j1]["recall"] for r in runs(f"{y}-{sfx}").values() if r["n_items"]]
+            res = diff(ax, ay)
+            if res:
+                v, lo, hi, p, na, nb = res
+                cid = f"robust_noparsefail.{h}.{model}.{slug(x)}_minus_{slug(y)}"
+                claims.append(claim(cid, v, ci=(lo, hi), n=min(na, nb), text=verdict(lo, hi)))
+                claims.append(claim(f"{cid}.p", p, n=min(na, nb)))
+        for arm in ("T0", "T", "TL"):
+            vals = [r["judges"][j1]["recall"] for r in runs(f"{arm}-{sfx}").values() if r["n_items"]]
+            m, lo, hi = mci(vals)
+            if m is not None:
+                claims.append(claim(f"robust_noparsefail.recall.{slug(arm)}_{sfx.lower()}", m, ci=(lo, hi), n=len(vals)))
     write("04_robustness", claims)
 
 

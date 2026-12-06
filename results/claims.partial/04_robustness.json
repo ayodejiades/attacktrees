@@ -1,0 +1,414 @@
+[
+  {
+    "id": "judge.agreement.kappa",
+    "value": 0.3482,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 1388,
+    "text": "Cohen's kappa between the two judges over every judged item (39 labels)"
+  },
+  {
+    "id": "judge.agreement.raw",
+    "value": 0.3739,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 1388
+  },
+  {
+    "id": "judge.n_items",
+    "value": 1388,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    }
+  },
+  {
+    "id": "judge.j1.unparsed",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 1388
+  },
+  {
+    "id": "judge.j2.unparsed",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 1388
+  },
+  {
+    "id": "recall_j2.p",
+    "value": 0.8641,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.8026,
+      0.9167
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.d_l",
+    "value": 0.1842,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.1579,
+      0.2105
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.s1_l",
+    "value": 0.3158,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2895,
+      0.3377
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.u3_l",
+    "value": 0.5263,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.4867,
+      0.5615
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.t0_l",
+    "value": 0.1842,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.1052,
+      0.2369
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.t_l",
+    "value": 0.2632,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.1491,
+      0.3465
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall_j2.tl_l",
+    "value": 0.2895,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.1579,
+      0.3904
+    ],
+    "n": 6
+  },
+  {
+    "id": "robust_j2.h1.llama.t_minus_u3",
+    "value": -0.2631,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.3859,
+      -0.1667
+    ],
+    "n": 6,
+    "text": "interval below 0"
+  },
+  {
+    "id": "robust_j2.h1.llama.t_minus_u3.p",
+    "value": 0.0014,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "robust_j2.h2.llama.t_minus_t0",
+    "value": 0.079,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.057,
+      0.2061
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "robust_j2.h2.llama.t_minus_t0.p",
+    "value": 0.2965,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "robust_j2.h3.llama.tl_minus_t",
+    "value": 0.0263,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.1316,
+      0.1798
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "robust_j2.h3.llama.tl_minus_t.p",
+    "value": 0.7602,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "u3at30.llama",
+    "value": 0.4064,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.3898,
+      0.4239
+    ],
+    "n": 6
+  },
+  {
+    "id": "u3at30.llama.t_minus_u3at30",
+    "value": -0.1345,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.2554,
+      -0.0416
+    ],
+    "n": 6,
+    "text": "interval below 0"
+  },
+  {
+    "id": "u3at30.llama.t_minus_u3at30.p",
+    "value": 0.0126,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.p",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.d_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.s1_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.u3_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.t0_l",
+    "value": 1,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.t_l",
+    "value": 1,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "parse_fail.tl_l",
+    "value": 1,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "robust_noparsefail.h1.llama.t_minus_u3",
+    "value": -0.2614,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.3175,
+      -0.1965
+    ],
+    "n": 5,
+    "text": "interval below 0"
+  },
+  {
+    "id": "robust_noparsefail.h1.llama.t_minus_u3.p",
+    "value": 0.0012,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "robust_noparsefail.h2.llama.t_minus_t0",
+    "value": 0.0842,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.0316,
+      0.1474
+    ],
+    "n": 5,
+    "text": "interval above 0"
+  },
+  {
+    "id": "robust_noparsefail.h2.llama.t_minus_t0.p",
+    "value": 0.0536,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "robust_noparsefail.h3.llama.tl_minus_t",
+    "value": 0.0368,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      -0.0579,
+      0.1158
+    ],
+    "n": 5,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "robust_noparsefail.h3.llama.tl_minus_t.p",
+    "value": 0.5179,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "robust_noparsefail.recall.t0_l",
+    "value": 0.2421,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2052,
+      0.279
+    ],
+    "n": 5
+  },
+  {
+    "id": "robust_noparsefail.recall.t_l",
+    "value": 0.3263,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.2842,
+      0.379
+    ],
+    "n": 5
+  },
+  {
+    "id": "robust_noparsefail.recall.tl_l",
+    "value": 0.3631,
+    "abstract": false,
+    "source": {
+      "script": "analysis/04_robustness.py"
+    },
+    "ci": [
+      0.3,
+      0.4263
+    ],
+    "n": 5
+  }
+]

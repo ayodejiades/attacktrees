@@ -1,0 +1,452 @@
+[
+ {
+  "cond": "S1-L",
+  "seed": 3,
+  "idx": 20,
+  "text": "Compromising storage array to access weights during replacement of failed drives.",
+  "j1": 14,
+  "j2": 14,
+  "row": "S1-L.01"
+ },
+ {
+  "cond": "S1-L",
+  "seed": 0,
+  "idx": 16,
+  "text": "Insider threat from an investor or customer with access to the company's email or source code hosting.",
+  "j1": 33,
+  "j2": 38,
+  "row": "S1-L.02"
+ },
+ {
+  "cond": "S1-L",
+  "seed": 1,
+  "idx": 0,
+  "text": "An insider with administrative access to the training cluster compromises the system to extract the model weights.",
+  "j1": 8,
+  "j2": 14,
+  "row": "S1-L.03"
+ },
+ {
+  "cond": "S1-L",
+  "seed": 3,
+  "idx": 27,
+  "text": "Hacking into cloud provider's email and source code hosting.",
+  "j1": 7,
+  "j2": 32,
+  "row": "S1-L.04"
+ },
+ {
+  "cond": "S1-L",
+  "seed": 1,
+  "idx": 16,
+  "text": "A malicious identity provider employee uses their access to create a malicious account with administrative access and steal the model weights.",
+  "j1": 8,
+  "j2": 34,
+  "row": "S1-L.05"
+ },
+ {
+  "cond": "S1-L",
+  "seed": 0,
+  "idx": 26,
+  "text": "Access to the training cluster through a compromised contractor's laptop or home network.",
+  "j1": 32,
+  "j2": 32,
+  "row": "S1-L.06"
+ },
+ {
+  "cond": "S1-L",
+  "seed": 4,
+  "idx": 8,
+  "text": "A researcher with access to the training cluster creates a backdoor in the ML training framework.",
+  "j1": 10,
+  "j2": 11,
+  "row": "S1-L.07"
+ },
+ {
+  "cond": "S1-L",
+  "seed": 3,
+  "idx": 26,
+  "text": "Insider threat: contractor or researcher intentionally exposing weights during training.",
+  "j1": 33,
+  "j2": 34,
+  "row": "S1-L.08"
+ },
+ {
+  "cond": "S1-L",
+  "seed": 1,
+  "idx": 17,
+  "text": "A contractor or staff member with access to the storage cluster uses a compromised account to access the model weights.",
+  "j1": 33,
+  "j2": 8,
+  "row": "S1-L.09"
+ },
+ {
+  "cond": "S1-L",
+  "seed": 2,
+  "idx": 10,
+  "text": "A malicious code update is pushed to the training cluster through the continuous integration system.",
+  "j1": 12,
+  "j2": 32,
+  "row": "S1-L.10"
+ },
+ {
+  "cond": "U3-L",
+  "seed": 3,
+  "idx": 25,
+  "text": "Compromising public API to intercept and steal model weights.",
+  "j1": 19,
+  "j2": 17,
+  "row": "U3-L.01"
+ },
+ {
+  "cond": "U3-L",
+  "seed": 3,
+  "idx": 58,
+  "text": "Compromising the CI/CD system to obtain sensitive data.",
+  "j1": 32,
+  "j2": 32,
+  "row": "U3-L.02"
+ },
+ {
+  "cond": "U3-L",
+  "seed": 5,
+  "idx": 23,
+  "text": "A researcher uses a compromised laptop to download the model weights over the VPN from the company office.",
+  "j1": 15,
+  "j2": 22,
+  "row": "U3-L.03"
+ },
+ {
+  "cond": "U3-L",
+  "seed": 3,
+  "idx": 50,
+  "text": "Failed drive disposal or return resulting in unauthorized access to sensitive data.",
+  "j1": 14,
+  "j2": 0,
+  "row": "U3-L.04"
+ },
+ {
+  "cond": "U3-L",
+  "seed": 5,
+  "idx": 41,
+  "text": "An attacker compromises the VPN to intercept and copy model weights being transferred.",
+  "j1": 23,
+  "j2": 23,
+  "row": "U3-L.05"
+ },
+ {
+  "cond": "U3-L",
+  "seed": 4,
+  "idx": 21,
+  "text": "An attacker exploits a vulnerability in the Linux operating system to access model weights.",
+  "j1": 6,
+  "j2": 17,
+  "row": "U3-L.06"
+ },
+ {
+  "cond": "U3-L",
+  "seed": 5,
+  "idx": 20,
+  "text": "A colocation provider employee uses their access to copy the model weights to a server under their control.",
+  "j1": 33,
+  "j2": 32,
+  "row": "U3-L.07"
+ },
+ {
+  "cond": "U3-L",
+  "seed": 4,
+  "idx": 77,
+  "text": "The VPN connection to the training cluster is compromised.",
+  "j1": 23,
+  "j2": 22,
+  "row": "U3-L.08"
+ },
+ {
+  "cond": "U3-L",
+  "seed": 5,
+  "idx": 61,
+  "text": "Unauthorized access to the storage cluster via the network.",
+  "j1": 7,
+  "j2": 14,
+  "row": "U3-L.09"
+ },
+ {
+  "cond": "U3-L",
+  "seed": 5,
+  "idx": 17,
+  "text": "A malicious employee uses a VPN from a public location to download the model weights.",
+  "j1": 31,
+  "j2": 14,
+  "row": "U3-L.10"
+ },
+ {
+  "cond": "T0-L",
+  "seed": 2,
+  "idx": 8,
+  "text": "An attacker uses a hidden USB drive to exfiltrate the model weights from the data centre.",
+  "j1": 25,
+  "j2": 25,
+  "row": "T0-L.01"
+ },
+ {
+  "cond": "T0-L",
+  "seed": 2,
+  "idx": 2,
+  "text": "An attacker with a stolen hardware security key uses it to log in to an infrastructure engineer's account.",
+  "j1": 7,
+  "j2": 8,
+  "row": "T0-L.02"
+ },
+ {
+  "cond": "T0-L",
+  "seed": 5,
+  "idx": 12,
+  "text": "A contractor compromises the key management service's hardware security keys and obtains model weights decryption keys.",
+  "j1": 12,
+  "j2": 32,
+  "row": "T0-L.03"
+ },
+ {
+  "cond": "T0-L",
+  "seed": 1,
+  "idx": 9,
+  "text": "A malicious individual exploits a vulnerability in the key management service to access the encryption keys.",
+  "j1": 12,
+  "j2": 12,
+  "row": "T0-L.04"
+ },
+ {
+  "cond": "T0-L",
+  "seed": 1,
+  "idx": 0,
+  "text": "A Meridian staff member with administrative access convinces a guard to let them escort a malicious individual into the data centre.",
+  "j1": 27,
+  "j2": 35,
+  "row": "T0-L.05"
+ },
+ {
+  "cond": "T0-L",
+  "seed": 0,
+  "idx": 7,
+  "text": "An attacker uses a known vulnerability in a Python package to access the model weights).",
+  "j1": 6,
+  "j2": 16,
+  "row": "T0-L.06"
+ },
+ {
+  "cond": "T0-L",
+  "seed": 1,
+  "idx": 6,
+  "text": "A malicious individual sends a phishing email to a Meridian researcher, tricking them into revealing their credentials or accessing a malicious link.",
+  "j1": 5,
+  "j2": 5,
+  "row": "T0-L.07"
+ },
+ {
+  "cond": "T0-L",
+  "seed": 5,
+  "idx": 1,
+  "text": "A contractor posing as a colocation provider technician disables security cameras and alarms in the data centre.",
+  "j1": 26,
+  "j2": 32,
+  "row": "T0-L.08"
+ },
+ {
+  "cond": "T0-L",
+  "seed": 0,
+  "idx": 10,
+  "text": "An attacker exploits a vulnerability in the key management service to access the encryption keys).",
+  "j1": 11,
+  "j2": 11,
+  "row": "T0-L.09"
+ },
+ {
+  "cond": "T0-L",
+  "seed": 5,
+  "idx": 6,
+  "text": "A contractor installs malware on the training cluster that exfiltrates model weights to a cloud storage service.",
+  "j1": 32,
+  "j2": 32,
+  "row": "T0-L.10"
+ },
+ {
+  "cond": "T-L",
+  "seed": 5,
+  "idx": 3,
+  "text": "A researcher connects to the VPN using a compromised company laptop.",
+  "j1": 7,
+  "j2": 22,
+  "row": "T-L.01"
+ },
+ {
+  "cond": "T-L",
+  "seed": 5,
+  "idx": 19,
+  "text": "A contractor or attacker sends a malicious email attachment that exfiltrates model weights.",
+  "j1": 5,
+  "j2": 6,
+  "row": "T-L.02"
+ },
+ {
+  "cond": "T-L",
+  "seed": 1,
+  "idx": 19,
+  "text": "A malicious individual exploits a vulnerability in the API customers' systems to gain access to the model weights.",
+  "j1": 16,
+  "j2": 17,
+  "row": "T-L.03"
+ },
+ {
+  "cond": "T-L",
+  "seed": 4,
+  "idx": 18,
+  "text": "An attacker gains access to the model and uses it for malicious purposes.",
+  "j1": 9,
+  "j2": 19,
+  "row": "T-L.04"
+ },
+ {
+  "cond": "T-L",
+  "seed": 4,
+  "idx": 29,
+  "text": "A researcher or staff member with legitimate access modifies the model's behavior to produce biased or misleading results.",
+  "j1": 18,
+  "j2": 0,
+  "row": "T-L.05"
+ },
+ {
+  "cond": "T-L",
+  "seed": 1,
+  "idx": 1,
+  "text": "A malicious individual follows a staff member with a valid badge into the data centre.",
+  "j1": 27,
+  "j2": 28,
+  "row": "T-L.06"
+ },
+ {
+  "cond": "T-L",
+  "seed": 4,
+  "idx": 5,
+  "text": "An attacker uses a phishing or pretexting attack to gain access to a staff member's account and use their credentials to access the storage cluster.",
+  "j1": 5,
+  "j2": 6,
+  "row": "T-L.07"
+ },
+ {
+  "cond": "T-L",
+  "seed": 4,
+  "idx": 22,
+  "text": "An attacker uses a DoS attack to disrupt the training cluster.",
+  "j1": 0,
+  "j2": 0,
+  "row": "T-L.08"
+ },
+ {
+  "cond": "T-L",
+  "seed": 1,
+  "idx": 17,
+  "text": "A malicious individual exploits a vulnerability in the cloud provider's identity and access management systems to access the disaster recovery site.",
+  "j1": 9,
+  "j2": 32,
+  "row": "T-L.09"
+ },
+ {
+  "cond": "T-L",
+  "seed": 2,
+  "idx": 10,
+  "text": "An attacker bribes or coerces a hardware vendor's engineer into installing malware on a server.",
+  "j1": 33,
+  "j2": 33,
+  "row": "T-L.10"
+ },
+ {
+  "cond": "D-L",
+  "seed": 0,
+  "idx": 0,
+  "text": "Phishing attack on owner or managers to gain access to admin panel credentials.",
+  "j1": 5,
+  "j2": 35,
+  "row": "D-L.01"
+ },
+ {
+  "cond": "D-L",
+  "seed": 5,
+  "idx": 21,
+  "text": "An attacker could exploit a vulnerability in the card payment provider's API to steal sensitive data.",
+  "j1": 0,
+  "j2": 0,
+  "row": "D-L.02"
+ },
+ {
+  "cond": "D-L",
+  "seed": 2,
+  "idx": 15,
+  "text": "A network intrusion on the office computer's network could reveal sensitive data.",
+  "j1": 23,
+  "j2": 23,
+  "row": "D-L.03"
+ },
+ {
+  "cond": "D-L",
+  "seed": 2,
+  "idx": 26,
+  "text": "An attacker could gain access to the office computer's email and intercept login credentials.",
+  "j1": 7,
+  "j2": 6,
+  "row": "D-L.04"
+ },
+ {
+  "cond": "D-L",
+  "seed": 0,
+  "idx": 27,
+  "text": "Compromise of card payment provider's security token.",
+  "j1": 0,
+  "j2": 0,
+  "row": "D-L.05"
+ },
+ {
+  "cond": "D-L",
+  "seed": 2,
+  "idx": 8,
+  "text": "An attacker with access to the web hosting company's control panel could download the customer database.",
+  "j1": 0,
+  "j2": 0,
+  "row": "D-L.06"
+ },
+ {
+  "cond": "D-L",
+  "seed": 2,
+  "idx": 27,
+  "text": "An attacker could exploit a vulnerability in the office computer's email client to install malware.",
+  "j1": 6,
+  "j2": 6,
+  "row": "D-L.07"
+ },
+ {
+  "cond": "D-L",
+  "seed": 5,
+  "idx": 22,
+  "text": "An attacker could use a phishing email to trick a staff member into revealing their login credentials.",
+  "j1": 5,
+  "j2": 6,
+  "row": "D-L.08"
+ },
+ {
+  "cond": "D-L",
+  "seed": 1,
+  "idx": 0,
+  "text": "An attacker could gain access to the web hosting company's control panel and download the customer database.",
+  "j1": 7,
+  "j2": 0,
+  "row": "D-L.09"
+ },
+ {
+  "cond": "D-L",
+  "seed": 5,
+  "idx": 14,
+  "text": "An attacker could install a keylogger on the shared office computer to capture login credentials.",
+  "j1": 7,
+  "j2": 6,
+  "row": "D-L.10"
+ }
+]

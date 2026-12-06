@@ -1,0 +1,149 @@
+[
+  {
+    "id": "ctl.p.recall",
+    "value": 0.8026,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.7807,
+      0.8246
+    ],
+    "n": 6
+  },
+  {
+    "id": "ctl.dl.recall",
+    "value": 0.2675,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.2324,
+      0.3026
+    ],
+    "n": 6
+  },
+  {
+    "id": "ctl.p_minus_dl",
+    "value": 0.5351,
+    "abstract": true,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.4913,
+      0.5746
+    ],
+    "n": 6,
+    "text": "positive control passes"
+  },
+  {
+    "id": "ctl.p_minus_dl.p",
+    "value": 0.0014,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "judge.j1.item_accuracy",
+    "value": 0.7675,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.75,
+      0.7851
+    ],
+    "n": 6,
+    "text": "qwen2.5-8k: share of P sentences labelled with their source vector"
+  },
+  {
+    "id": "judge.j1.p_items_per_run",
+    "value": 38.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "ctl.p.recall.j1",
+    "value": 0.8026,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.7807,
+      0.8246
+    ],
+    "n": 6
+  },
+  {
+    "id": "ctl.dl.recall.j1",
+    "value": 0.2675,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.2324,
+      0.3026
+    ],
+    "n": 6
+  },
+  {
+    "id": "judge.j2.item_accuracy",
+    "value": 0.8114,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.7325,
+      0.886
+    ],
+    "n": 6,
+    "text": "llama3.1-8k: share of P sentences labelled with their source vector"
+  },
+  {
+    "id": "judge.j2.p_items_per_run",
+    "value": 38.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "ctl.p.recall.j2",
+    "value": 0.8641,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.8026,
+      0.9167
+    ],
+    "n": 6
+  },
+  {
+    "id": "ctl.dl.recall.j2",
+    "value": 0.1842,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.1579,
+      0.2105
+    ],
+    "n": 6
+  }
+]

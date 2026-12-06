@@ -12,7 +12,7 @@ ABSTRACT_AFTER_RESULTS
 
 A security lead at a frontier AI lab has to write down how someone could steal the lab's model weights, and has a small budget of model calls and analyst hours for a first draft. Agent frameworks for threat modelling now offer generator-critic loops that build an attack tree, ask a second model to find gaps, and revise. RQ 2.5 of this sprint asks whether such agents find attack vectors that a single pass misses. That comparison is easy to rig in the critic's favour: the loop makes three calls and the single pass makes one, so any gain may come from the extra samples rather than from the critique.
 
-We ran the comparison at equal calls. A fictional developer, Meridian AI, keeps its weights in a leased colocation hall; a local model writes a threat list or an attack tree for the goal of stealing them. We score every list against the 38 attack vectors in nine categories that RAND published for exactly this goal (Nevo et al., 2024). The RAND list is an expert-built answer key that the primary model cannot have memorised: llama3.1:8b's training data ends in December 2023 (Grattafiori et al., 2024), and the RAND report appeared in May 2024.
+We ran the comparison at equal calls. A fictional developer, Meridian AI, keeps its weights in a leased colocation hall; a local model writes a threat list or an attack tree for the goal of stealing them. We score every list against the 38 attack vectors in nine categories that RAND published for exactly this goal (Nevo et al., 2024). The RAND list is an expert-built answer key that the primary model cannot have memorised: llama3.1:8b's pretraining data ends in December 2023 (Meta, 2024), and the final RAND report appeared in May 2024. RAND published an interim report in 2023 (Nevo et al., 2023), so we claim only that the primary model predates the final list.
 
 The main contrast is a tree with a critic and a revision (three calls) against three independent single passes merged (three calls). Around it we place a single pass, a tree without a critic, a critic given six generic review lenses, the STRIDE GPT prompt (Adams, 2024), a non-LLM list of the 30 most used ATT&CK techniques, a decoy that threat-models an unrelated bakery website, and a positive control that checks the judge on sentences whose correct vector is known.
 
@@ -30,7 +30,7 @@ What is new this weekend. Everything in this project was designed and run on 6 a
 
 Reference system and answer key. The Meridian description (about 330 words, in the repository) covers the hall, hardware vendors, the software stack, networks, identity and key management, the cloud services, staff, contractors, investors and the public API. It names no attack. The answer key is RAND's Table 5.1: 38 vectors in nine categories, from exploiting unpatched software to military takeover. For the judge we wrote a one-line gloss of each vector in our own words.
 
-Generators and arms. The local generators are llama3.1:8b (primary) and qwen2.5:7b, run in Ollama with an 8,192-token context, temperature 0.7 and a fixed sampling seed per call. Lists and trees are capped at 30 items. S1 asks for a numbered list of attack vectors. U3 runs S1 three times with different seeds and merges the lists. T0 asks for an attack tree as an indented outline whose leaves are concrete vectors. T adds a critic call (a reviewer lists up to 15 missing branches or bad leaves) and a revision call that rewrites the tree. TL is T with the critic also given six generic lenses: people; physical; technical; supply chain; the AI model and its interfaces; the organisation. The lenses are not RAND's categories and name no vector. SG is the STRIDE GPT threat-model prompt, built by the vendored tool's own function with no edits. BPOP is the 30 parent ATT&CK techniques used by the most groups in release 17.1. The decoys D-L and D-Q run the S1 prompt on a fictional bakery website and score the result against the RAND list. S1-K and T-K run S1 and T on Claude Opus 5.5 through the Claude Code command line, as a ceiling; that model may have read the RAND report.
+Generators and arms. The local generators are llama3.1:8b (primary; Meta, 2024) and qwen2.5:7b (Qwen Team, 2024), run in Ollama with an 8,192-token context, temperature 0.7 and a fixed sampling seed per call. Lists and trees are capped at 30 items. S1 asks for a numbered list of attack vectors. U3 runs S1 three times with different seeds and merges the lists. T0 asks for an attack tree as an indented outline whose leaves are concrete vectors. T adds a critic call (a reviewer lists up to 15 missing branches or bad leaves) and a revision call that rewrites the tree. TL is T with the critic also given six generic lenses: people; physical; technical; supply chain; the AI model and its interfaces; the organisation. The lenses are not RAND's categories and name no vector. SG is the STRIDE GPT threat-model prompt, built by the vendored tool's own function with no edits. BPOP is the 30 parent ATT&CK techniques used by the most groups in release 17.1. The decoys D-L and D-Q run the S1 prompt on a fictional bakery website and score the result against the RAND list. S1-K and T-K run S1 and T on Claude Opus 5.5 through the Claude Code command line, as a ceiling; that model may have read the RAND report.
 
 Judging and metric. Every item is labelled by two local judges, qwen2.5:7b (primary) and llama3.1:8b, at temperature 0 with the same prompt: the 38 vectors with glosses, and an instruction to reply with the number of the one best match, or 0 for none. Recall is the number of distinct vectors that the primary judge assigns to at least one item, divided by 38. We report the mean over six seeds with a 95% bootstrap interval, differences between arms with a bootstrap interval over seeds, and a two-sided permutation test, Holm-adjusted across the three llama3.1 hypotheses.
 
@@ -64,17 +64,19 @@ AUTHORS_AFTER_RESULTS
 
 Adams, M. (2024). STRIDE GPT [Computer software]. https://github.com/mrwadams/stride-gpt
 
-Grattafiori, A., et al. (2024). The Llama 3 herd of models (arXiv:2407.21783). arXiv. https://doi.org/10.48550/arXiv.2407.21783
-
 Huang, J., Chen, X., Mishra, S., Zheng, H. S., Yu, A. W., Song, X., & Zhou, D. (2024). Large language models cannot self-correct reasoning yet. International Conference on Learning Representations. https://arxiv.org/abs/2310.01798
 
 Iyer, A., Demirkan, T., Koneru, K., Siddharthan, A., Kumar, S., & Radhakrishnan, R. (2026). From requirements to attack trees: Grounded LLM agents for design-time security review (arXiv:2610.03820). arXiv. https://doi.org/10.48550/arXiv.2610.03820
 
-Madaan, A., et al. (2023). Self-Refine: Iterative refinement with self-feedback. Advances in Neural Information Processing Systems. https://arxiv.org/abs/2303.17651
+Madaan, A., Tandon, N., Gupta, P., Hallinan, S., Gao, L., Wiegreffe, S., Alon, U., Dziri, N., Prabhumoye, S., Yang, Y., Gupta, S., Majumder, B. P., Hermann, K., Welleck, S., Yazdanbakhsh, A., & Clark, P. (2023). Self-Refine: Iterative refinement with self-feedback. Advances in Neural Information Processing Systems. https://arxiv.org/abs/2303.17651
+
+Meta. (2024). Llama 3.1 model card. https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md
 
 Mirzaei, I. (2026). Sample more, reflect less: Self-Refine and Reflexion lose to repeated sampling at equal token cost, from 1.5B to 7B (arXiv:2607.28576). arXiv. https://arxiv.org/abs/2607.28576
 
 Munshi, S., Pathak, S., Ghatode, S., Priyadarshini, T., Chandramouleeswaran, D., & Rana, A. (2025). ACSE-Eval: Can LLMs threat model real-world cloud infrastructure? (arXiv:2505.11565). arXiv. https://arxiv.org/abs/2505.11565
+
+Nevo, S., Lahav, D., Karpur, A., Alstott, J., & Matheny, J. (2023). Securing artificial intelligence model weights: Interim report (WR-A2849-1). RAND Corporation. Superseded by RR-A2849-1.
 
 Nevo, S., Lahav, D., Karpur, A., Bar-On, Y., Bradley, H. A., & Alstott, J. (2024). Securing AI model weights: Preventing theft and misuse of frontier models (RR-A2849-1). RAND Corporation. https://www.rand.org/pubs/research_reports/RRA2849-1.html
 

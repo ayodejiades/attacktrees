@@ -1,0 +1,793 @@
+[
+  {
+    "id": "cj.items_labelled",
+    "value": 40,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    }
+  },
+  {
+    "id": "cj.runs.p",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.d_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.s1_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.u3_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.t0_l",
+    "value": 1,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1
+  },
+  {
+    "id": "cj.recall.t0_l",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.recall.t0_l.vectors",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t0_l.running_unauthorized_code",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t0_l.compromising_existing_credentials",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t0_l.undermining_the_access_control_system_itself",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t0_l.bypassing_primary_security_system_altogether",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t0_l.ai_specific_attack_vectors",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t0_l.nontrivial_access_to_data_or_networks",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t0_l.unauthorized_physical_access_to_systems",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t0_l.supply_chain_attacks",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t0_l.human_intelligence",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.union.t0_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1
+  },
+  {
+    "id": "cj.runs.t_l",
+    "value": 1,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1
+  },
+  {
+    "id": "cj.recall.t_l",
+    "value": 0.0,
+    "abstract": true,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.recall.t_l.vectors",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t_l.running_unauthorized_code",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t_l.compromising_existing_credentials",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t_l.undermining_the_access_control_system_itself",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t_l.bypassing_primary_security_system_altogether",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t_l.ai_specific_attack_vectors",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t_l.nontrivial_access_to_data_or_networks",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t_l.unauthorized_physical_access_to_systems",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t_l.supply_chain_attacks",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.t_l.human_intelligence",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.union.t_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1
+  },
+  {
+    "id": "cj.runs.tl_l",
+    "value": 1,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1
+  },
+  {
+    "id": "cj.recall.tl_l",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.recall.tl_l.vectors",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.tl_l.running_unauthorized_code",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.tl_l.compromising_existing_credentials",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.tl_l.undermining_the_access_control_system_itself",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.tl_l.bypassing_primary_security_system_altogether",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.tl_l.ai_specific_attack_vectors",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.tl_l.nontrivial_access_to_data_or_networks",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.tl_l.unauthorized_physical_access_to_systems",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.tl_l.supply_chain_attacks",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.cat.tl_l.human_intelligence",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.union.tl_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1
+  },
+  {
+    "id": "cj.runs.sg_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.d_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.s1_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.u3_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.t0_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.t_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.tl_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.sg_q",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.bpop",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.s1_k",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.runs.t_k",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "cj.h2.llama.t_minus_t0",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "cj.h2.llama.t_minus_t0.vectors",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.h2.llama.t_minus_t0.p",
+    "value": 1.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1
+  },
+  {
+    "id": "cj.h2.llama.t_minus_t0.p_holm",
+    "value": 1.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1
+  },
+  {
+    "id": "cj.h3.llama.tl_minus_t",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "cj.h3.llama.tl_minus_t.vectors",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 1
+  },
+  {
+    "id": "cj.h3.llama.tl_minus_t.p",
+    "value": 1.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1
+  },
+  {
+    "id": "cj.h3.llama.tl_minus_t.p_holm",
+    "value": 1.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 1
+  },
+  {
+    "id": "cj.agree.j1.accuracy",
+    "value": 0.3404,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 47
+  },
+  {
+    "id": "cj.agree.j1.kappa",
+    "value": 0.3108,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 47
+  },
+  {
+    "id": "cj.agree.j1.binary",
+    "value": 0.8511,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 47,
+    "text": "agreement on any-vector versus none"
+  },
+  {
+    "id": "cj.agree.j2.accuracy",
+    "value": 0.3617,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 47
+  },
+  {
+    "id": "cj.agree.j2.kappa",
+    "value": 0.325,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 47
+  },
+  {
+    "id": "cj.agree.j2.binary",
+    "value": 0.9149,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 47,
+    "text": "agreement on any-vector versus none"
+  },
+  {
+    "id": "cj.retest.agreement",
+    "value": 1.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 3,
+    "text": "same item, two Claude batches"
+  },
+  {
+    "id": "cj.retest.kappa",
+    "value": 1.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/07_claude_judge.py"
+    },
+    "n": 3
+  }
+]

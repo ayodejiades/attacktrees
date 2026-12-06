@@ -1,0 +1,202 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "TL-L",
+ "arm": "TL",
+ "model": "llama3.1-8k",
+ "seed": 0,
+ "phase": "main",
+ "recall": 0.3158,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 21,
+ "n_calls_gen": 3,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 2306,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "An infrastructure engineer intentionally leaves a network port open).",
+  "An employee with a badge lets a contractor with a fake badge into the hall).",
+  "A hardware vendor's engineer is convinced to bring in a \"test device\" that contains a data extraction tool).",
+  "An attacker swaps a legitimate device with a tampered one).",
+  "A hardware vendor's engineer installs a \"test\" device without authorization).",
+  "An attacker uses a known vulnerability in the network switch to access the training cluster).",
+  "A researcher's company laptop is infected with malware that uses the VPN to access the training cluster).",
+  "An attacker uses a password cracking tool to guess an SSH password).",
+  "An attacker uses a known vulnerability in an unpatched Python package to access the model weights).",
+  "An attacker uses a misconfigured container orchestrator to access the model weights).",
+  "An attacker uses a known vulnerability in the ML training framework to access the model weights).",
+  "An attacker uses a known vulnerability in a Python package to access the model weights).",
+  "The colocation provider's security team is compromised and allows an attacker to access the data centre).",
+  "A hardware vendor's engineer is tricked into installing a \"test\" device that contains a data extraction tool).",
+  "An attacker exploits a vulnerability in the key management service to access the encryption keys).",
+  "An attacker gains access to a backup of the encryption keys stored in the cloud provider's systems).",
+  "An attacker uses a known vulnerability in the AI model to access the model weights).",
+  "A hardware vendor provides counterfeit hardware to the data centre).",
+  "An attacker is motivated by the prospect of selling the stolen model weights on the black market).",
+  "An attacker is motivated by the prospect of exposing a regulatory violation and causing reputational damage).",
+  "The organisation's governance processes fail to detect a vulnerability in the ML training framework)."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    13,
+    27,
+    33,
+    25,
+    25,
+    9,
+    25,
+    6,
+    2,
+    13,
+    16,
+    6,
+    31,
+    32,
+    11,
+    12,
+    2,
+    25,
+    9,
+    0,
+    16
+   ],
+   "covered": [
+    2,
+    6,
+    9,
+    11,
+    12,
+    13,
+    16,
+    25,
+    27,
+    31,
+    32,
+    33
+   ],
+   "recall": 0.3158,
+   "n_zero": 1,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     1,
+     4
+    ],
+    "Compromising existing credentials": [
+     1,
+     4
+    ],
+    "Undermining the access control system itself": [
+     3,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     2,
+     7
+    ],
+    "Supply chain attacks": [
+     3,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    14,
+    28,
+    32,
+    28,
+    28,
+    1,
+    22,
+    6,
+    17,
+    14,
+    16,
+    16,
+    32,
+    32,
+    11,
+    32,
+    2,
+    32,
+    0,
+    37,
+    17
+   ],
+   "covered": [
+    1,
+    2,
+    6,
+    11,
+    14,
+    16,
+    17,
+    22,
+    28,
+    32,
+    37
+   ],
+   "recall": 0.2895,
+   "n_zero": 1,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     2,
+     4
+    ],
+    "Compromising existing credentials": [
+     1,
+     4
+    ],
+    "Undermining the access control system itself": [
+     1,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     1,
+     3
+    ],
+    "AI-specific attack vectors": [
+     2,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     1,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     1,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     1,
+     5
+    ]
+   }
+  }
+ }
+}

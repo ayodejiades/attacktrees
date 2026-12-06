@@ -4,6 +4,7 @@ Reference 1: Claude Opus 5.5 labels (labels/claude_labels.json).
 Reference 2: the owner's hand labels, when labels/sample.csv has its label column filled.
 """
 import csv
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -40,15 +41,16 @@ def main():
     refs = {}
     cl = ROOT / "labels" / "claude_labels.json"
     if cl.exists():
-        refs["claude"] = {int(k): v for k, v in json.loads(cl.read_text())["labels"].items()}
+        refs["claude"] = dict(json.loads(cl.read_text())["labels"])
+    blind = {hashlib.sha256(r["row"].encode()).hexdigest()[:8]: r["row"] for r in rows}
     sheet = ROOT / "labels" / "owner_labels.csv"
     if sheet.exists():
         own = {}
         with open(sheet) as f:
             for row in csv.DictReader(f):
                 val = (row.get("label (1-38 or 0)") or "").strip()
-                if val.isdigit():
-                    own[int(row["row"])] = int(val)
+                if val.isdigit() and row["row"] in blind:
+                    own[blind[row["row"]]] = int(val)
         if own:
             refs["owner"] = own
     for name, ref in refs.items():

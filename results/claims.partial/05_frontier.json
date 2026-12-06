@@ -1,0 +1,20 @@
+[
+  {
+    "id": "frontier.s1_k.runs",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/05_frontier.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "frontier.t_k.runs",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/05_frontier.py"
+    },
+    "n": 0
+  }
+]

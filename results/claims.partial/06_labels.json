@@ -1,0 +1,96 @@
+[
+  {
+    "id": "labels.sample.n",
+    "value": 50,
+    "abstract": false,
+    "source": {
+      "script": "analysis/06_labels.py"
+    }
+  },
+  {
+    "id": "labels.claude.n",
+    "value": 50,
+    "abstract": false,
+    "source": {
+      "script": "analysis/06_labels.py"
+    }
+  },
+  {
+    "id": "labels.claude.zero_share",
+    "value": 0.14,
+    "abstract": false,
+    "source": {
+      "script": "analysis/06_labels.py"
+    },
+    "ci": [
+      0.0695,
+      0.2619
+    ],
+    "n": 50,
+    "text": "share of sampled items the reference maps to no RAND vector"
+  },
+  {
+    "id": "labels.claude.j1.accuracy",
+    "value": 0.32,
+    "abstract": false,
+    "source": {
+      "script": "analysis/06_labels.py"
+    },
+    "ci": [
+      0.2076,
+      0.4581
+    ],
+    "n": 50
+  },
+  {
+    "id": "labels.claude.j1.kappa",
+    "value": 0.2842,
+    "abstract": false,
+    "source": {
+      "script": "analysis/06_labels.py"
+    },
+    "n": 50
+  },
+  {
+    "id": "labels.claude.j1.binary_agreement",
+    "value": 0.94,
+    "abstract": false,
+    "source": {
+      "script": "analysis/06_labels.py"
+    },
+    "n": 50,
+    "text": "agreement on matched-any-vector versus none"
+  },
+  {
+    "id": "labels.claude.j2.accuracy",
+    "value": 0.26,
+    "abstract": false,
+    "source": {
+      "script": "analysis/06_labels.py"
+    },
+    "ci": [
+      0.1587,
+      0.3955
+    ],
+    "n": 50
+  },
+  {
+    "id": "labels.claude.j2.kappa",
+    "value": 0.2308,
+    "abstract": false,
+    "source": {
+      "script": "analysis/06_labels.py"
+    },
+    "n": 50
+  },
+  {
+    "id": "labels.claude.j2.binary_agreement",
+    "value": 0.96,
+    "abstract": false,
+    "source": {
+      "script": "analysis/06_labels.py"
+    },
+    "n": 50,
+    "text": "agreement on matched-any-vector versus none"
+  }
+]

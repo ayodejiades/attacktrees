@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "runs.p.n",
+    "value": 6,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "recall.p",
+    "value": 0.8026,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.7807,
+      0.8246
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall.p.vectors",
+    "value": 30.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      29.6667,
+      31.3333
+    ],
+    "n": 6,
+    "text": "mean number of the 38 vectors covered"
+  },
+  {
+    "id": "items.p",
+    "value": 38.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      38.0,
+      38.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "zero_share.p",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 6,
+    "text": "share of items the primary judge mapped to no RAND vector"
+  },
+  {
+    "id": "vectors_per_item.p",
+    "value": 0.8026,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.7807,
+      0.8246
+    ],
+    "n": 6
+  },
+  {
+    "id": "gen_truncated.p",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "runs.d_l.n",
+    "value": 6,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "recall.d_l",
+    "value": 0.2675,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.2324,
+      0.3026
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall.d_l.vectors",
+    "value": 10.1667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      8.8333,
+      11.5
+    ],
+    "n": 6,
+    "text": "mean number of the 38 vectors covered"
+  },
+  {
+    "id": "items.d_l",
+    "value": 29.6667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      29.3333,
+      30.0
+    ],
+    "n": 6
+  },
+  {
+    "id": "zero_share.d_l",
+    "value": 0.382,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.3111,
+      0.4487
+    ],
+    "n": 6,
+    "text": "share of items the primary judge mapped to no RAND vector"
+  },
+  {
+    "id": "vectors_per_item.d_l",
+    "value": 0.3425,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.2983,
+      0.387
+    ],
+    "n": 6
+  },
+  {
+    "id": "gen_truncated.d_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "runs.s1_l.n",
+    "value": 6,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "recall.s1_l",
+    "value": 0.3553,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.3158,
+      0.3991
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall.s1_l.vectors",
+    "value": 13.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      12.0,
+      15.1667
+    ],
+    "n": 6,
+    "text": "mean number of the 38 vectors covered"
+  },
+  {
+    "id": "items.s1_l",
+    "value": 28.6667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      27.8333,
+      29.5
+    ],
+    "n": 6
+  },
+  {
+    "id": "zero_share.s1_l",
+    "value": 0.006,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0,
+      0.0179
+    ],
+    "n": 6,
+    "text": "share of items the primary judge mapped to no RAND vector"
+  },
+  {
+    "id": "vectors_per_item.s1_l",
+    "value": 0.4724,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.4152,
+      0.5334
+    ],
+    "n": 6
+  },
+  {
+    "id": "gen_truncated.s1_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "runs.u3_l.n",
+    "value": 6,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "recall.u3_l",
+    "value": 0.5877,
+    "abstract": true,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.5526,
+      0.6228
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall.u3_l.vectors",
+    "value": 22.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      21.0,
+      23.6667
+    ],
+    "n": 6,
+    "text": "mean number of the 38 vectors covered"
+  },
+  {
+    "id": "items.u3_l",
+    "value": 87.6667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      85.5,
+      89.5
+    ],
+    "n": 6
+  },
+  {
+    "id": "zero_share.u3_l",
+    "value": 0.0039,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0,
+      0.0079
+    ],
+    "n": 6,
+    "text": "share of items the primary judge mapped to no RAND vector"
+  },
+  {
+    "id": "vectors_per_item.u3_l",
+    "value": 0.2551,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.2374,
+      0.2728
+    ],
+    "n": 6
+  },
+  {
+    "id": "gen_truncated.u3_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "runs.t0_l.n",
+    "value": 6,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "recall.t0_l",
+    "value": 0.2017,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.114,
+      0.2632
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall.t0_l.vectors",
+    "value": 7.6667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      4.3333,
+      10.0
+    ],
+    "n": 6,
+    "text": "mean number of the 38 vectors covered"
+  },
+  {
+    "id": "items.t0_l",
+    "value": 11.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      6.5,
+      13.8333
+    ],
+    "n": 6
+  },
+  {
+    "id": "zero_share.t0_l",
+    "value": 0.0167,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0,
+      0.05
+    ],
+    "n": 5,
+    "text": "share of items the primary judge mapped to no RAND vector"
+  },
+  {
+    "id": "vectors_per_item.t0_l",
+    "value": 0.7002,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.5963,
+      0.8272
+    ],
+    "n": 5
+  },
+  {
+    "id": "gen_truncated.t0_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "runs.t_l.n",
+    "value": 6,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "recall.t_l",
+    "value": 0.2719,
+    "abstract": true,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.1491,
+      0.3597
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall.t_l.vectors",
+    "value": 10.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      5.6667,
+      13.6667
+    ],
+    "n": 6,
+    "text": "mean number of the 38 vectors covered"
+  },
+  {
+    "id": "items.t_l",
+    "value": 17.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      9.1667,
+      23.5
+    ],
+    "n": 6
+  },
+  {
+    "id": "zero_share.t_l",
+    "value": 0.048,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0095,
+      0.0918
+    ],
+    "n": 5,
+    "text": "share of items the primary judge mapped to no RAND vector"
+  },
+  {
+    "id": "vectors_per_item.t_l",
+    "value": 0.6268,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.5477,
+      0.716
+    ],
+    "n": 5
+  },
+  {
+    "id": "gen_truncated.t_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "runs.tl_l.n",
+    "value": 6,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "recall.tl_l",
+    "value": 0.3026,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.1579,
+      0.4079
+    ],
+    "n": 6
+  },
+  {
+    "id": "recall.tl_l.vectors",
+    "value": 11.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      6.0,
+      15.5
+    ],
+    "n": 6,
+    "text": "mean number of the 38 vectors covered"
+  },
+  {
+    "id": "items.tl_l",
+    "value": 19.3333,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      10.5,
+      25.8333
+    ],
+    "n": 6
+  },
+  {
+    "id": "zero_share.tl_l",
+    "value": 0.0262,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0,
+      0.0595
+    ],
+    "n": 5,
+    "text": "share of items the primary judge mapped to no RAND vector"
+  },
+  {
+    "id": "vectors_per_item.tl_l",
+    "value": 0.596,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.5497,
+      0.6393
+    ],
+    "n": 5
+  },
+  {
+    "id": "gen_truncated.tl_l",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "runs.sg_l.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "runs.d_q.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "runs.s1_q.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "runs.u3_q.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "runs.t0_q.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "runs.t_q.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "runs.tl_q.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "runs.sg_q.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "runs.bpop.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "runs.s1_k.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "runs.t_k.n",
+    "value": 0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 0
+  },
+  {
+    "id": "h1.llama.t_minus_u3",
+    "value": -0.3158,
+    "abstract": true,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -0.4386,
+      -0.2192
+    ],
+    "n": 6,
+    "text": "interval below 0"
+  },
+  {
+    "id": "h1.llama.t_minus_u3.vectors",
+    "value": -12.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -16.7,
+      -8.3
+    ],
+    "n": 6
+  },
+  {
+    "id": "h1.llama.t_minus_u3.p",
+    "value": 0.0014,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "h1.llama.t_minus_u3.p_holm",
+    "value": 0.0042,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "h2.llama.t_minus_t0",
+    "value": 0.0702,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -0.0702,
+      0.2018
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "h2.llama.t_minus_t0.vectors",
+    "value": 2.7,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -2.7,
+      7.7
+    ],
+    "n": 6
+  },
+  {
+    "id": "h2.llama.t_minus_t0.p",
+    "value": 0.3567,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "h2.llama.t_minus_t0.p_holm",
+    "value": 0.7134,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "h3.llama.tl_minus_t",
+    "value": 0.0307,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -0.1316,
+      0.1886
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "h3.llama.tl_minus_t.vectors",
+    "value": 1.2,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -5.0,
+      7.2
+    ],
+    "n": 6
+  },
+  {
+    "id": "h3.llama.tl_minus_t.p",
+    "value": 0.7277,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "h3.llama.tl_minus_t.p_holm",
+    "value": 0.7277,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "h4.llama.s1_minus_decoy",
+    "value": 0.0877,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0307,
+      0.1447
+    ],
+    "n": 6,
+    "text": "interval above 0"
+  },
+  {
+    "id": "h4.llama.s1_minus_decoy.p",
+    "value": 0.0278,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "h4.llama.u3_minus_decoy",
+    "value": 0.3202,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.2719,
+      0.3684
+    ],
+    "n": 6,
+    "text": "interval above 0"
+  },
+  {
+    "id": "h4.llama.u3_minus_decoy.p",
+    "value": 0.0014,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "h4.llama.t0_minus_decoy",
+    "value": -0.0658,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -0.1623,
+      0.0132
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "h4.llama.t0_minus_decoy.p",
+    "value": 0.2629,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "h4.llama.t_minus_decoy",
+    "value": 0.0044,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -0.114,
+      0.1009
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "h4.llama.t_minus_decoy.p",
+    "value": 0.9464,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "h4.llama.tl_minus_decoy",
+    "value": 0.0351,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -0.1009,
+      0.1491
+    ],
+    "n": 6,
+    "text": "interval contains 0 (null)"
+  },
+  {
+    "id": "h4.llama.tl_minus_decoy.p",
+    "value": 0.7035,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "extra.llama.t0_minus_s1",
+    "value": -0.1535,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -0.25,
+      -0.0746
+    ],
+    "n": 6,
+    "text": "interval below 0"
+  },
+  {
+    "id": "extra.llama.t0_minus_s1.p",
+    "value": 0.0054,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "extra.llama.tl_minus_u3",
+    "value": -0.2851,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -0.4211,
+      -0.1667
+    ],
+    "n": 6,
+    "text": "interval below 0"
+  },
+  {
+    "id": "extra.llama.tl_minus_u3.p",
+    "value": 0.0014,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  },
+  {
+    "id": "extra.llama.u3_minus_s1",
+    "value": 0.2324,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.1798,
+      0.2851
+    ],
+    "n": 6,
+    "text": "interval above 0"
+  },
+  {
+    "id": "extra.llama.u3_minus_s1.p",
+    "value": 0.0014,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 6
+  }
+]

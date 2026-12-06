@@ -1,0 +1,179 @@
+{
+ "schema": "attacktrees.run/1",
+ "condition": "T0-L",
+ "arm": "T0",
+ "model": "llama3.1-8k",
+ "seed": 1,
+ "phase": "main",
+ "recall": 0.2895,
+ "primary_judge": "qwen2.5-8k",
+ "n_items": 14,
+ "n_calls_gen": 1,
+ "gen_truncated": 0,
+ "gen_completion_tokens": 617,
+ "stride_parse": null,
+ "source_ids": null,
+ "items": [
+  "A Meridian staff member with administrative access convinces a guard to let them escort a malicious individual into the data centre.",
+  "A malicious individual follows a staff member with a valid badge into the data centre.",
+  "A disgruntled infrastructure engineer with administrative access intentionally lets a malicious individual into the data centre.",
+  "A malicious individual exploits a vulnerability in the VPN to gain access to the training cluster.",
+  "A malicious individual exploits a vulnerability in the container orchestrator to gain access to the training cluster.",
+  "A malicious individual exploits a vulnerability in the inference server to gain access to the model weights.",
+  "A malicious individual sends a phishing email to a Meridian researcher, tricking them into revealing their credentials or accessing a malicious link.",
+  "A malicious individual impersonates a Meridian staff member or contractor, gaining access to the data centre or network.",
+  "A malicious individual compromises the identity provider, allowing them to access staff accounts without credentials.",
+  "A malicious individual exploits a vulnerability in the key management service to access the encryption keys.",
+  "A hardware vendor's engineer intentionally leaves a malicious device in the data centre, which is then installed as part of the hardware.",
+  "A Meridian data centre staff member steals a device containing the model weights.",
+  "A malicious individual exploits a vulnerability in the cloud provider's infrastructure to access the disaster recovery site.",
+  "A cloud provider employee intentionally gives a malicious individual access to the disaster recovery site."
+ ],
+ "judges": {
+  "qwen2.5-8k": {
+   "labels": [
+    27,
+    27,
+    8,
+    9,
+    6,
+    16,
+    5,
+    33,
+    5,
+    12,
+    25,
+    24,
+    31,
+    33
+   ],
+   "covered": [
+    5,
+    6,
+    8,
+    9,
+    12,
+    16,
+    24,
+    25,
+    27,
+    31,
+    33
+   ],
+   "recall": 0.2895,
+   "n_zero": 0,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     0,
+     4
+    ],
+    "Compromising existing credentials": [
+     3,
+     4
+    ],
+    "Undermining the access control system itself": [
+     2,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     0,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     3,
+     7
+    ],
+    "Supply chain attacks": [
+     2,
+     3
+    ],
+    "Human intelligence": [
+     0,
+     5
+    ]
+   }
+  },
+  "llama3.1-8k": {
+   "labels": [
+    35,
+    28,
+    34,
+    1,
+    17,
+    17,
+    5,
+    28,
+    11,
+    12,
+    28,
+    24,
+    32,
+    34
+   ],
+   "covered": [
+    1,
+    5,
+    11,
+    12,
+    17,
+    24,
+    28,
+    32,
+    34,
+    35
+   ],
+   "recall": 0.2632,
+   "n_zero": 0,
+   "n_unparsed": 0,
+   "n_truncated": 0,
+   "by_category": {
+    "Running unauthorized code": [
+     1,
+     4
+    ],
+    "Compromising existing credentials": [
+     1,
+     4
+    ],
+    "Undermining the access control system itself": [
+     2,
+     4
+    ],
+    "Bypassing primary security system altogether": [
+     0,
+     3
+    ],
+    "AI-specific attack vectors": [
+     1,
+     5
+    ],
+    "Nontrivial access to data or networks": [
+     0,
+     3
+    ],
+    "Unauthorized physical access to systems": [
+     2,
+     7
+    ],
+    "Supply chain attacks": [
+     1,
+     3
+    ],
+    "Human intelligence": [
+     2,
+     5
+    ]
+   }
+  }
+ }
+}

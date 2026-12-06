@@ -56,3 +56,16 @@ cannot show whether both local judges share a bias.
   question on paper prose). Claude Opus 5.5 drafts the text in docs/draft/ at the owner's
   instruction; the owner edits it in the Google Doc; the LLM Usage Statement discloses this.
 - Sun 6 Dec 2026 ~14:30 Lagos: owner gave team details in chat ("ayodeji adesegun, independent researcher"); .rops/team.json filled with them at the owner's instruction.
+
+## Proposed deviation D2 (for the owner to record in DEVIATIONS.md)
+
+Added Sun 6 Dec ~16:10 Lagos, exploratory, after seeing the D1 reference labels and before any
+main contrast was computed: on the 50-item stratified sample, both local judges picked the same
+vector as Claude only 32% (qwen2.5) and 26% (llama3.1) of the time, although all three agree on
+whether an item matches any vector (94-96%) and the local judges label the known-answer P
+sentences correctly 77-81% of the time. So we re-label every distinct item of every run with
+Claude Opus 5.5 (`harness/rejudge_claude.py`, 40 items per call, blind hashed ids, same 38-vector
+prompt) and report every result under that judge too (`analysis/07_claude_judge.py`). The
+preregistered primary judge (qwen2.5) and all preregistered analyses are unchanged and reported
+first; the Claude-judged results are labelled exploratory. Claude also gives a test-retest check
+(the 50 sample items labelled again inside the full re-label).
