@@ -1,5 +1,7 @@
 {
  "fig1_recall_by_arm.png": "Recall of RAND's 38 model-weight attack vectors by generation setup (mean over seeds, 95% bootstrap interval; primary judge qwen2.5:7b). U3 and T/TL each use three generator calls. Horizontal lines: the positive control P, the bakery-website decoy, and the 30 most used ATT&CK techniques.",
  "fig2_category_heatmap.png": "Recall within each of RAND's nine attack categories for every llama3.1 arm, pooled over seeds (number of vectors per category in brackets).",
- "fig3_vector_coverage.png": "How often each of the 38 vectors is covered across all llama3.1 generator runs, coloured by RAND category; vectors at the bottom are the blind spots."
+ "fig3_vector_coverage.png": "How often each of the 38 vectors is covered across all llama3.1 generator runs, coloured by RAND category; vectors at the bottom are the blind spots.",
+ "fig4_design.png": "The five generation setups. U3, T and TL each use three generator calls; every item any setup writes is labelled by the same judges, and recall is the share of RAND's vectors covered.",
+ "fig5_recall_vs_items.png": "Recall of each run against the number of items it wrote (primary judge). The grey line is the merged lists cut at random to k items: the tree runs sit on it, so they lose by writing fewer items, not by writing worse ones."
 }
