@@ -88,3 +88,18 @@ During the D2 re-judge, Claude Opus 5.5 declined one batch of 40 items with a sa
 Claude's own ceiling runs, T-K-s4 and T-K-s5. They were not resubmitted in another form. The
 Claude-judge analysis counts only fully labelled runs, so cj.* numbers for T-K use four seeds;
 nothing else is affected. The paper discloses this.
+
+## make guard (agent, 6 Dec 19:35)
+
+`rops-guard check` against rops-guard-base-5: 6 FAIL G6, all the variable name `todo` in
+harness/label_sample.py and harness/rejudge_claude.py read as a placeholder. Renamed to
+`pending` (no behaviour change). Now 0 FAIL, 0 WARN.
+
+## Red team on the draft (agent, 6 Dec 19:30)
+
+Ran the red-team bundle with paper/DRAFT.md in place of the empty paper/paper.md through Claude
+(ledger run redteam-2; reply in docs/draft/redteam_external.md). Its attacks N1, N2 and N4 were
+checked with existing runs (decoy3.*, u3atT.*, cj.selfpref.*). N2 changed the paper: cutting U3
+to the critic tree's own item count removes the gap for both local models, so the paper now says
+the loop loses through item volume at equal calls. docs/draft/REDTEAM_ready.md has every answer
+(A1-A13, N1-N9) for the owner to copy into REDTEAM.md; A13 needs the owner's rewrite first.

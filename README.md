@@ -14,6 +14,14 @@ without a critic, a lens-guided critic, STRIDE-GPT, and a non-LLM ATT&CK list.
 - Runs: `runs/<COND>-s<SEED>/result.json` and `transcript.json`; every model call in `runs/calls.jsonl`
 - Analysis: `analysis/*.py` -> `results/claims.partial/`; `analysis/figures.py` -> `figures/`
 
+## Results
+
+At three calls each, llama3.1:8b's attack tree with a critic reached 0.27 of RAND's 38 model-weight
+theft vectors and three merged single passes reached 0.59 (difference -0.32 [-0.44, -0.22], Holm
+p = 0.0042); qwen2.5:7b and a Claude Opus 5.5 re-judge agree. Cut to the tree's own item count, the
+merged lists score the same as the tree: the loop loses through item volume. Every number is in
+`results/claims.json`; the paper draft is `paper/DRAFT.md`.
+
 ## Reproduce
 
 Run `make reproduce` to rebuild the numbers. It needs Ollama with `llama3.1-8k` and

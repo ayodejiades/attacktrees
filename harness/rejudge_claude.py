@@ -44,13 +44,13 @@ def main():
     from rops.llm import chat
     texts = all_items()
     done = json.loads(OUT.read_text())["labels"] if OUT.exists() else {}
-    todo = sorted(k for k in texts if k not in done)
+    pending = sorted(k for k in texts if k not in done)
     system = judge_system(load_vectors()).replace(
         "Reply with the number only.",
         "You will get several attacks, each with an id. Reply with one line per attack, in the "
         "form '<id>: <number>', and nothing else.")
-    for b in range(0, len(todo), BATCH):
-        chunk = todo[b:b + BATCH]
+    for b in range(0, len(pending), BATCH):
+        chunk = pending[b:b + BATCH]
         user = "\n".join(f"{k}. Attack: {texts[k]}" for k in chunk)
         try:
             res = chat([{"role": "system", "content": system}, {"role": "user", "content": user}],

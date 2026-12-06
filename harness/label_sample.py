@@ -84,14 +84,14 @@ def cmd_claude():
     rows = json.loads((LABELS / "key.json").read_text())
     out_path = LABELS / "claude_labels.json"
     done = json.loads(out_path.read_text())["labels"] if out_path.exists() else {}
-    todo = sorted((r for r in rows if r["row"] not in done), key=lambda r: hash_key(r["row"]))
+    pending = sorted((r for r in rows if r["row"] not in done), key=lambda r: hash_key(r["row"]))
     vectors = load_vectors()
     system = judge_system(vectors).replace(
         "Reply with the number only.",
         "You will get several attacks, each with an id. Reply with one line per attack, in the "
         "form '<id>: <number>', and nothing else.")
-    for b in range(0, len(todo), BATCH):
-        chunk = todo[b:b + BATCH]
+    for b in range(0, len(pending), BATCH):
+        chunk = pending[b:b + BATCH]
         ids = {blind_id(r["row"]): r["row"] for r in chunk}
         user = "\n".join(f"{blind_id(r['row'])}. Attack: {r['text']}" for r in chunk)
         res = chat([{"role": "system", "content": system}, {"role": "user", "content": user}],
