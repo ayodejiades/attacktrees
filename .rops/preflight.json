@@ -60,7 +60,7 @@
       "id": 9,
       "name": "git clean",
       "status": "FAIL",
-      "detail": "uncommitted changes: paper/LINKS.md, paper/paper.md, results/run_report.json",
+      "detail": "uncommitted changes: paper/paper.docx, paper/paper.md, results/claims.json",
       "fix": "git -C /Users/nifemi/Research/attacktrees add -A && git -C /Users/nifemi/Research/attacktrees commit -m 'pre-submission'"
     },
     {
@@ -88,7 +88,7 @@
       "id": 13,
       "name": "deadline",
       "status": "PASS",
-      "detail": "0d 17h 29m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
+      "detail": "0d 17h 8m left · deadline Mon 07 Dec 12:59 Lagos · Sun 06 Dec 23:59 AoE",
       "fix": ""
     },
     {
@@ -101,9 +101,9 @@
     {
       "id": 15,
       "name": "coverage",
-      "status": "FAIL",
-      "detail": "FAIL Abstract: missing [claim:cj.recall.u3_l] = 0.5526",
-      "fix": "rops-outline check /Users/nifemi/Research/attacktrees"
+      "status": "PASS",
+      "detail": "the paper states every required claim",
+      "fix": ""
     },
     {
       "id": 16,
@@ -113,7 +113,7 @@
       "fix": ""
     }
   ],
-  "pass": 11,
-  "fail": 5,
+  "pass": 12,
+  "fail": 4,
   "skip": 0
 }

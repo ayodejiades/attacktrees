@@ -1,6 +1,6 @@
 {
   "schema": "rops.claims/1",
-  "inputs_sha256": "e9d3a533ca2a3d63a6bc14bd9131742f4c18d904f150faeda81c73b4f1fd8da1",
+  "inputs_sha256": "dd7dacaa1d819ab51ac57dd7b863add94e41e640e7f52c05f288dc0c061fd205",
   "claims": [
     {
       "id": "cat",
@@ -10227,7 +10227,7 @@
       },
       "total": {
         "calls": {
-          "value": 7113
+          "value": 7115
         },
         "cost_usd": {
           "value": 0.0
