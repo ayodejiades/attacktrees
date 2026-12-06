@@ -82,7 +82,13 @@ We therefore scored every run again with Claude as the judge (deviation D2). The
 
 ## 5. Discussion
 
-DISCUSSION_AFTER_RESULTS
+What the security lead should do. With three calls of a small local model, the best use we found is to run the plain list prompt three times and merge the lists. That reached 22.3 of the 38 vectors on average, against 10.3 for a critic loop at the same cost. The critic loop is not useless: it improves its own tree, and it is the only setup that reaches the human-intelligence vectors. But the tree format it works on costs more coverage than the critic gives back, so when coverage is the goal the loop is the wrong place to spend calls. DISC_QWEN_CLAUDE
+
+Why the loop loses. The design separates two forces. The first is format: asking for a tree instead of a list cost 0.15 of recall before any critique, because the trees are short. The second is sampling: merging three independent lists added 0.23 over one list, because different seeds reach different vectors; two single lists of the same model share on average 0.46 of their covered vectors (Jaccard). The critic wins back part of the format cost (0.07 paired), and sampling buys about three times as much for the same calls. This matches results outside security that repeated sampling beats self-refinement at equal cost for small models (Huang et al., 2024; Mirzaei, 2026), and it extends them to a task where the critic could plausibly have helped, since there is no single right answer and coverage is what a reviewer adds.
+
+What no setup covers. Some vectors were missed by every llama3.1 arm under both judges: digital access to air-gapped networks, armed break-in, candidate placement and organisationally approved access. Human intelligence as a whole is barely reached by the lists. These are the parts of a model-weight threat model that still need an analyst or an explicit checklist; generic review lenses moved the critic toward people only a little.
+
+How to evaluate such tools. Two lessons for anyone scoring LLM threat models against an expert list. First, report a decoy floor: a list written for a bakery reaches about a quarter of RAND's vectors with the primary judge, so raw recall overstates what a tool knows about the target. Second, check the judge on items with known answers and against a stronger labeller: our local judges found the right family of vector but agreed with Claude on the exact vector for under half of the items. Our main contrast survived both judges, but finer claims, such as which category an arm covers, depend on the judge.
 
 ## 6. Conclusion
 
