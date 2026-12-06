@@ -44,7 +44,7 @@ Response: Recall is given as a share of 38 and also as a count of vectors (for e
 
 ### A11: Does Methods describe exactly what ran, with settings identical to configs/?
 Status: fixed
-Response: Methods gives temperature 0.7, the 8,192-token context, the 30-item cap, the critic's 15-point limit, the judges at temperature 0, six seeds, and the threshold 0.20, all as in configs/experiment.json; every such number is also a cfg.* or design.* claim (analysis/00_design.py, read from the config, data and prompts), so rops-claims verify checks it.
+Response: Methods gives temperature 0.7, the 8,192-token context, the 30-item cap, the critic's 15-point limit, the judges at temperature 0, six seeds, and the threshold 0.20, all as in configs/experiment.json; every such number is also a cfg.* claim (from the config) or a design.* claim (analysis/00_design.py, read from the config, data and prompts), so rops-claims verify checks it.
 
 ### A12: Is any section a second paper that should be cut?
 Status: RESULTS

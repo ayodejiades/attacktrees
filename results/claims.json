@@ -1,0 +1,5638 @@
+{
+  "schema": "rops.claims/1",
+  "inputs_sha256": "25ccff8d8eb5503770fad1a79aabebf8865628fa97fa2cf753ab864856191a22",
+  "claims": [
+    {
+      "id": "cat",
+      "size": {
+        "running_unauthorized_code": {
+          "value": 4,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          }
+        },
+        "compromising_existing_credentials": {
+          "value": 4,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          }
+        },
+        "undermining_the_access_control_system_itself": {
+          "value": 4,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          }
+        },
+        "bypassing_primary_security_system_altogether": {
+          "value": 3,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          }
+        },
+        "ai_specific_attack_vectors": {
+          "value": 5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          }
+        },
+        "nontrivial_access_to_data_or_networks": {
+          "value": 3,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          }
+        },
+        "unauthorized_physical_access_to_systems": {
+          "value": 7,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          }
+        },
+        "supply_chain_attacks": {
+          "value": 3,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          }
+        },
+        "human_intelligence": {
+          "value": 5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          }
+        }
+      },
+      "p": {
+        "running_unauthorized_code": {
+          "value": 0.7083,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.625,
+            0.75
+          ],
+          "n": 6
+        },
+        "compromising_existing_credentials": {
+          "value": 1.0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            1.0,
+            1.0
+          ],
+          "n": 6
+        },
+        "undermining_the_access_control_system_itself": {
+          "value": 0.875,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.7917,
+            0.9583
+          ],
+          "n": 6
+        },
+        "bypassing_primary_security_system_altogether": {
+          "value": 0.9444,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.8333,
+            1.0
+          ],
+          "n": 6
+        },
+        "ai_specific_attack_vectors": {
+          "value": 0.8,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.8,
+            0.8
+          ],
+          "n": 6
+        },
+        "nontrivial_access_to_data_or_networks": {
+          "value": 0.8889,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.7778,
+            1.0
+          ],
+          "n": 6
+        },
+        "unauthorized_physical_access_to_systems": {
+          "value": 0.8333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.7857,
+            0.8571
+          ],
+          "n": 6
+        },
+        "supply_chain_attacks": {
+          "value": 0.5556,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.4444,
+            0.6667
+          ],
+          "n": 6
+        },
+        "human_intelligence": {
+          "value": 0.6333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.6,
+            0.7
+          ],
+          "n": 6
+        }
+      },
+      "d_l": {
+        "running_unauthorized_code": {
+          "value": 0.0833,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.1667
+          ],
+          "n": 6
+        },
+        "compromising_existing_credentials": {
+          "value": 0.7917,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.6667,
+            0.9167
+          ],
+          "n": 6
+        },
+        "undermining_the_access_control_system_itself": {
+          "value": 0.0833,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.1667
+          ],
+          "n": 6
+        },
+        "bypassing_primary_security_system_altogether": {
+          "value": 0.6667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.4444,
+            0.8889
+          ],
+          "n": 6
+        },
+        "ai_specific_attack_vectors": {
+          "value": 0.0667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.1333
+          ],
+          "n": 6
+        },
+        "nontrivial_access_to_data_or_networks": {
+          "value": 0.2778,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1111,
+            0.4444
+          ],
+          "n": 6
+        },
+        "unauthorized_physical_access_to_systems": {
+          "value": 0.1667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0952,
+            0.2381
+          ],
+          "n": 6
+        },
+        "supply_chain_attacks": {
+          "value": 0.5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.2778,
+            0.6667
+          ],
+          "n": 6
+        },
+        "human_intelligence": {
+          "value": 0.1,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0333,
+            0.1667
+          ],
+          "n": 6
+        }
+      },
+      "s1_l": {
+        "running_unauthorized_code": {
+          "value": 0.0833,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.1667
+          ],
+          "n": 6
+        },
+        "compromising_existing_credentials": {
+          "value": 0.7917,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.625,
+            0.9583
+          ],
+          "n": 6
+        },
+        "undermining_the_access_control_system_itself": {
+          "value": 0.5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.375,
+            0.625
+          ],
+          "n": 6
+        },
+        "bypassing_primary_security_system_altogether": {
+          "value": 0.5556,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.3889,
+            0.7778
+          ],
+          "n": 6
+        },
+        "ai_specific_attack_vectors": {
+          "value": 0.2,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1,
+            0.3
+          ],
+          "n": 6
+        },
+        "nontrivial_access_to_data_or_networks": {
+          "value": 0.3333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1667,
+            0.5
+          ],
+          "n": 6
+        },
+        "unauthorized_physical_access_to_systems": {
+          "value": 0.3333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.2143,
+            0.4524
+          ],
+          "n": 6
+        },
+        "supply_chain_attacks": {
+          "value": 0.6667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.5,
+            0.8333
+          ],
+          "n": 6
+        },
+        "human_intelligence": {
+          "value": 0.0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "n": 6
+        }
+      },
+      "u3_l": {
+        "running_unauthorized_code": {
+          "value": 0.3333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1667,
+            0.4583
+          ],
+          "n": 6
+        },
+        "compromising_existing_credentials": {
+          "value": 1.0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            1.0,
+            1.0
+          ],
+          "n": 6
+        },
+        "undermining_the_access_control_system_itself": {
+          "value": 0.8333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.75,
+            0.9167
+          ],
+          "n": 6
+        },
+        "bypassing_primary_security_system_altogether": {
+          "value": 0.8333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.7222,
+            0.9444
+          ],
+          "n": 6
+        },
+        "ai_specific_attack_vectors": {
+          "value": 0.4,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.2667,
+            0.5333
+          ],
+          "n": 6
+        },
+        "nontrivial_access_to_data_or_networks": {
+          "value": 0.5556,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.4444,
+            0.6667
+          ],
+          "n": 6
+        },
+        "unauthorized_physical_access_to_systems": {
+          "value": 0.7143,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.619,
+            0.8095
+          ],
+          "n": 6
+        },
+        "supply_chain_attacks": {
+          "value": 0.7778,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.6667,
+            0.8889
+          ],
+          "n": 6
+        },
+        "human_intelligence": {
+          "value": 0.0333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.1
+          ],
+          "n": 6
+        }
+      },
+      "t0_l": {
+        "running_unauthorized_code": {
+          "value": 0.0833,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.1667
+          ],
+          "n": 6
+        },
+        "compromising_existing_credentials": {
+          "value": 0.5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.25,
+            0.7083
+          ],
+          "n": 6
+        },
+        "undermining_the_access_control_system_itself": {
+          "value": 0.2917,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1667,
+            0.4167
+          ],
+          "n": 6
+        },
+        "bypassing_primary_security_system_altogether": {
+          "value": 0.1111,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.2222
+          ],
+          "n": 6
+        },
+        "ai_specific_attack_vectors": {
+          "value": 0.1,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0333,
+            0.1667
+          ],
+          "n": 6
+        },
+        "nontrivial_access_to_data_or_networks": {
+          "value": 0.0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "n": 6
+        },
+        "unauthorized_physical_access_to_systems": {
+          "value": 0.2143,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0952,
+            0.3095
+          ],
+          "n": 6
+        },
+        "supply_chain_attacks": {
+          "value": 0.5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1667,
+            0.8333
+          ],
+          "n": 6
+        },
+        "human_intelligence": {
+          "value": 0.0667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.2
+          ],
+          "n": 6
+        }
+      },
+      "t_l": {
+        "running_unauthorized_code": {
+          "value": 0.0417,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.125
+          ],
+          "n": 6
+        },
+        "compromising_existing_credentials": {
+          "value": 0.6667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.375,
+            0.9167
+          ],
+          "n": 6
+        },
+        "undermining_the_access_control_system_itself": {
+          "value": 0.2917,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1667,
+            0.4167
+          ],
+          "n": 6
+        },
+        "bypassing_primary_security_system_altogether": {
+          "value": 0.1111,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.2222
+          ],
+          "n": 6
+        },
+        "ai_specific_attack_vectors": {
+          "value": 0.2333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1,
+            0.4
+          ],
+          "n": 6
+        },
+        "nontrivial_access_to_data_or_networks": {
+          "value": 0.1111,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.2222
+          ],
+          "n": 6
+        },
+        "unauthorized_physical_access_to_systems": {
+          "value": 0.3095,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1429,
+            0.4524
+          ],
+          "n": 6
+        },
+        "supply_chain_attacks": {
+          "value": 0.5556,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.2778,
+            0.7778
+          ],
+          "n": 6
+        },
+        "human_intelligence": {
+          "value": 0.1333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0333,
+            0.2333
+          ],
+          "n": 6
+        }
+      },
+      "tl_l": {
+        "running_unauthorized_code": {
+          "value": 0.125,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0417,
+            0.2083
+          ],
+          "n": 6
+        },
+        "compromising_existing_credentials": {
+          "value": 0.4583,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.25,
+            0.6667
+          ],
+          "n": 6
+        },
+        "undermining_the_access_control_system_itself": {
+          "value": 0.3333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.125,
+            0.5417
+          ],
+          "n": 6
+        },
+        "bypassing_primary_security_system_altogether": {
+          "value": 0.1667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0556,
+            0.2778
+          ],
+          "n": 6
+        },
+        "ai_specific_attack_vectors": {
+          "value": 0.3,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1667,
+            0.4
+          ],
+          "n": 6
+        },
+        "nontrivial_access_to_data_or_networks": {
+          "value": 0.0556,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.1667
+          ],
+          "n": 6
+        },
+        "unauthorized_physical_access_to_systems": {
+          "value": 0.3571,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.1667,
+            0.5476
+          ],
+          "n": 6
+        },
+        "supply_chain_attacks": {
+          "value": 0.6667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.3889,
+            0.8889
+          ],
+          "n": 6
+        },
+        "human_intelligence": {
+          "value": 0.2333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0667,
+            0.4
+          ],
+          "n": 6
+        }
+      },
+      "sg_l": {
+        "running_unauthorized_code": {
+          "value": 0.0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "n": 4
+        },
+        "compromising_existing_credentials": {
+          "value": 0.375,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.25,
+            0.5
+          ],
+          "n": 4
+        },
+        "undermining_the_access_control_system_itself": {
+          "value": 0.3125,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.25,
+            0.4375
+          ],
+          "n": 4
+        },
+        "bypassing_primary_security_system_altogether": {
+          "value": 0.1667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.3333
+          ],
+          "n": 4
+        },
+        "ai_specific_attack_vectors": {
+          "value": 0.15,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.3
+          ],
+          "n": 4
+        },
+        "nontrivial_access_to_data_or_networks": {
+          "value": 0.1667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.3333
+          ],
+          "n": 4
+        },
+        "unauthorized_physical_access_to_systems": {
+          "value": 0.1071,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.2143
+          ],
+          "n": 4
+        },
+        "supply_chain_attacks": {
+          "value": 0.0833,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.25
+          ],
+          "n": 4
+        },
+        "human_intelligence": {
+          "value": 0.0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "n": 4
+        }
+      }
+    },
+    {
+      "id": "cfg",
+      "temperature": {
+        "value": 0.7
+      },
+      "num_ctx": {
+        "value": 8192
+      },
+      "max_items": {
+        "value": 30
+      },
+      "positive_control": {
+        "threshold": {
+          "value": 0.2
+        }
+      },
+      "conditions": {
+        "P": {
+          "max_tokens": {
+            "value": 2400
+          }
+        },
+        "D-L": {
+          "max_tokens": {
+            "value": 1600
+          }
+        },
+        "S1-L": {
+          "max_tokens": {
+            "value": 1600
+          }
+        },
+        "U3-L": {
+          "max_tokens": {
+            "value": 1600
+          }
+        },
+        "T0-L": {
+          "max_tokens": {
+            "value": 2000
+          }
+        },
+        "T-L": {
+          "max_tokens": {
+            "value": 2000
+          },
+          "critic_max_tokens": {
+            "value": 700
+          }
+        },
+        "TL-L": {
+          "max_tokens": {
+            "value": 2000
+          },
+          "critic_max_tokens": {
+            "value": 700
+          }
+        },
+        "SG-L": {
+          "max_tokens": {
+            "value": 2000
+          }
+        },
+        "D-Q": {
+          "max_tokens": {
+            "value": 1600
+          }
+        },
+        "S1-Q": {
+          "max_tokens": {
+            "value": 1600
+          }
+        },
+        "U3-Q": {
+          "max_tokens": {
+            "value": 1600
+          }
+        },
+        "T0-Q": {
+          "max_tokens": {
+            "value": 2000
+          }
+        },
+        "T-Q": {
+          "max_tokens": {
+            "value": 2000
+          },
+          "critic_max_tokens": {
+            "value": 700
+          }
+        },
+        "TL-Q": {
+          "max_tokens": {
+            "value": 2000
+          },
+          "critic_max_tokens": {
+            "value": 700
+          }
+        },
+        "SG-Q": {
+          "max_tokens": {
+            "value": 2000
+          }
+        },
+        "BPOP": {
+          "max_tokens": {
+            "value": 0
+          }
+        },
+        "S1-K": {
+          "max_tokens": {
+            "value": 1600
+          }
+        },
+        "T-K": {
+          "max_tokens": {
+            "value": 2000
+          },
+          "critic_max_tokens": {
+            "value": 700
+          }
+        }
+      },
+      "judge": {
+        "temperature": {
+          "value": 0.0
+        }
+      },
+      "n_seeds": {
+        "value": 6
+      },
+      "n_conditions": {
+        "value": 18
+      }
+    },
+    {
+      "id": "cj",
+      "items_labelled": {
+        "value": 1170,
+        "abstract": false,
+        "source": {
+          "script": "analysis/07_claude_judge.py"
+        }
+      },
+      "runs": {
+        "p": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "d_l": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "s1_l": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "u3_l": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "t0_l": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "t_l": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "tl_l": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "sg_l": {
+          "value": 4,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 4
+        },
+        "d_q": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 0
+        },
+        "s1_q": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 0
+        },
+        "u3_q": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 0
+        },
+        "t0_q": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 0
+        },
+        "t_q": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 0
+        },
+        "tl_q": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 0
+        },
+        "sg_q": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 0
+        },
+        "bpop": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 0
+        },
+        "s1_k": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 0
+        },
+        "t_k": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 0
+        }
+      },
+      "recall": {
+        "p": {
+          "value": 0.9386,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.9298,
+            0.9474
+          ],
+          "n": 6,
+          "vectors": {
+            "value": 35.6667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              35.3333,
+              36.0
+            ],
+            "n": 6
+          }
+        },
+        "d_l": {
+          "value": 0.1535,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.1009,
+            0.2018
+          ],
+          "n": 6,
+          "vectors": {
+            "value": 5.8333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              3.8333,
+              7.6667
+            ],
+            "n": 6
+          }
+        },
+        "s1_l": {
+          "value": 0.3289,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.2719,
+            0.3816
+          ],
+          "n": 6,
+          "vectors": {
+            "value": 12.5,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              10.3333,
+              14.5
+            ],
+            "n": 6
+          }
+        },
+        "u3_l": {
+          "value": 0.5526,
+          "abstract": true,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.5175,
+            0.5834
+          ],
+          "n": 6,
+          "vectors": {
+            "value": 21.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              19.6667,
+              22.1708
+            ],
+            "n": 6
+          }
+        },
+        "t0_l": {
+          "value": 0.1886,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.1009,
+            0.2544
+          ],
+          "n": 6,
+          "vectors": {
+            "value": 7.1667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              3.8333,
+              9.6667
+            ],
+            "n": 6
+          }
+        },
+        "t_l": {
+          "value": 0.2237,
+          "abstract": true,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.1272,
+            0.2851
+          ],
+          "n": 6,
+          "vectors": {
+            "value": 8.5,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              4.8333,
+              10.8333
+            ],
+            "n": 6
+          }
+        },
+        "tl_l": {
+          "value": 0.2982,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.1667,
+            0.3947
+          ],
+          "n": 6,
+          "vectors": {
+            "value": 11.3333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              6.3333,
+              15.0
+            ],
+            "n": 6
+          }
+        },
+        "sg_l": {
+          "value": 0.1382,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.0921,
+            0.1842
+          ],
+          "n": 4,
+          "vectors": {
+            "value": 5.25,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              3.5,
+              7.0
+            ],
+            "n": 4
+          }
+        }
+      },
+      "zero_share": {
+        "p": {
+          "value": 0.0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "n": 6
+        },
+        "d_l": {
+          "value": 0.6856,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.5651,
+            0.7966
+          ],
+          "n": 6
+        },
+        "s1_l": {
+          "value": 0.0175,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.0056,
+            0.0298
+          ],
+          "n": 6
+        },
+        "u3_l": {
+          "value": 0.0133,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.0037,
+            0.023
+          ],
+          "n": 6
+        },
+        "t0_l": {
+          "value": 0.0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "n": 5
+        },
+        "t_l": {
+          "value": 0.1061,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.0426,
+            0.179
+          ],
+          "n": 5
+        },
+        "tl_l": {
+          "value": 0.0598,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.0074,
+            0.119
+          ],
+          "n": 5
+        },
+        "sg_l": {
+          "value": 0.2866,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "ci": [
+            0.0962,
+            0.4066
+          ],
+          "n": 4
+        }
+      },
+      "cat": {
+        "p": {
+          "running_unauthorized_code": {
+            "value": 0.75,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.75,
+              0.75
+            ],
+            "n": 6
+          },
+          "compromising_existing_credentials": {
+            "value": 0.9583,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.875,
+              1.0
+            ],
+            "n": 6
+          },
+          "undermining_the_access_control_system_itself": {
+            "value": 0.7917,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.75,
+              0.875
+            ],
+            "n": 6
+          },
+          "bypassing_primary_security_system_altogether": {
+            "value": 1.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "n": 6
+          },
+          "ai_specific_attack_vectors": {
+            "value": 1.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "n": 6
+          },
+          "nontrivial_access_to_data_or_networks": {
+            "value": 0.9444,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.8333,
+              1.0
+            ],
+            "n": 6
+          },
+          "unauthorized_physical_access_to_systems": {
+            "value": 1.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "n": 6
+          },
+          "supply_chain_attacks": {
+            "value": 0.9444,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.8333,
+              1.0
+            ],
+            "n": 6
+          },
+          "human_intelligence": {
+            "value": 1.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "n": 6
+          }
+        },
+        "d_l": {
+          "running_unauthorized_code": {
+            "value": 0.2083,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0833,
+              0.3333
+            ],
+            "n": 6
+          },
+          "compromising_existing_credentials": {
+            "value": 0.4167,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.2917,
+              0.5833
+            ],
+            "n": 6
+          },
+          "undermining_the_access_control_system_itself": {
+            "value": 0.0417,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.125
+            ],
+            "n": 6
+          },
+          "bypassing_primary_security_system_altogether": {
+            "value": 0.2778,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0556,
+              0.5
+            ],
+            "n": 6
+          },
+          "ai_specific_attack_vectors": {
+            "value": 0.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "nontrivial_access_to_data_or_networks": {
+            "value": 0.0556,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.1667
+            ],
+            "n": 6
+          },
+          "unauthorized_physical_access_to_systems": {
+            "value": 0.0714,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0238,
+              0.119
+            ],
+            "n": 6
+          },
+          "supply_chain_attacks": {
+            "value": 0.4444,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.2222,
+              0.6111
+            ],
+            "n": 6
+          },
+          "human_intelligence": {
+            "value": 0.0667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.1333
+            ],
+            "n": 6
+          }
+        },
+        "s1_l": {
+          "running_unauthorized_code": {
+            "value": 0.2083,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0833,
+              0.3333
+            ],
+            "n": 6
+          },
+          "compromising_existing_credentials": {
+            "value": 0.2917,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.125,
+              0.4583
+            ],
+            "n": 6
+          },
+          "undermining_the_access_control_system_itself": {
+            "value": 0.375,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.2917,
+              0.4583
+            ],
+            "n": 6
+          },
+          "bypassing_primary_security_system_altogether": {
+            "value": 0.3333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1667,
+              0.5
+            ],
+            "n": 6
+          },
+          "ai_specific_attack_vectors": {
+            "value": 0.3,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.2,
+              0.4333
+            ],
+            "n": 6
+          },
+          "nontrivial_access_to_data_or_networks": {
+            "value": 0.2778,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1667,
+              0.3333
+            ],
+            "n": 6
+          },
+          "unauthorized_physical_access_to_systems": {
+            "value": 0.2857,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1429,
+              0.4286
+            ],
+            "n": 6
+          },
+          "supply_chain_attacks": {
+            "value": 0.8333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.6111,
+              1.0
+            ],
+            "n": 6
+          },
+          "human_intelligence": {
+            "value": 0.2333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.2,
+              0.3
+            ],
+            "n": 6
+          }
+        },
+        "u3_l": {
+          "running_unauthorized_code": {
+            "value": 0.4583,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.375,
+              0.5
+            ],
+            "n": 6
+          },
+          "compromising_existing_credentials": {
+            "value": 0.7083,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.625,
+              0.75
+            ],
+            "n": 6
+          },
+          "undermining_the_access_control_system_itself": {
+            "value": 0.5833,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.5,
+              0.6667
+            ],
+            "n": 6
+          },
+          "bypassing_primary_security_system_altogether": {
+            "value": 0.6111,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.4444,
+              0.7778
+            ],
+            "n": 6
+          },
+          "ai_specific_attack_vectors": {
+            "value": 0.5667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.4667,
+              0.6667
+            ],
+            "n": 6
+          },
+          "nontrivial_access_to_data_or_networks": {
+            "value": 0.3889,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.3333,
+              0.5
+            ],
+            "n": 6
+          },
+          "unauthorized_physical_access_to_systems": {
+            "value": 0.5714,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.4524,
+              0.6667
+            ],
+            "n": 6
+          },
+          "supply_chain_attacks": {
+            "value": 1.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "n": 6
+          },
+          "human_intelligence": {
+            "value": 0.2333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.2,
+              0.3
+            ],
+            "n": 6
+          }
+        },
+        "t0_l": {
+          "running_unauthorized_code": {
+            "value": 0.1667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0833,
+              0.25
+            ],
+            "n": 6
+          },
+          "compromising_existing_credentials": {
+            "value": 0.375,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.2083,
+              0.5
+            ],
+            "n": 6
+          },
+          "undermining_the_access_control_system_itself": {
+            "value": 0.125,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0417,
+              0.2083
+            ],
+            "n": 6
+          },
+          "bypassing_primary_security_system_altogether": {
+            "value": 0.1667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.3889
+            ],
+            "n": 6
+          },
+          "ai_specific_attack_vectors": {
+            "value": 0.1,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0333,
+              0.1667
+            ],
+            "n": 6
+          },
+          "nontrivial_access_to_data_or_networks": {
+            "value": 0.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "n": 6
+          },
+          "unauthorized_physical_access_to_systems": {
+            "value": 0.2857,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1429,
+              0.4048
+            ],
+            "n": 6
+          },
+          "supply_chain_attacks": {
+            "value": 0.3333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1111,
+              0.5556
+            ],
+            "n": 6
+          },
+          "human_intelligence": {
+            "value": 0.1,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.2333
+            ],
+            "n": 6
+          }
+        },
+        "t_l": {
+          "running_unauthorized_code": {
+            "value": 0.1667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0417,
+              0.3333
+            ],
+            "n": 6
+          },
+          "compromising_existing_credentials": {
+            "value": 0.4167,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.2083,
+              0.5833
+            ],
+            "n": 6
+          },
+          "undermining_the_access_control_system_itself": {
+            "value": 0.1667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0417,
+              0.3333
+            ],
+            "n": 6
+          },
+          "bypassing_primary_security_system_altogether": {
+            "value": 0.1667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.3889
+            ],
+            "n": 6
+          },
+          "ai_specific_attack_vectors": {
+            "value": 0.1333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0667,
+              0.2
+            ],
+            "n": 6
+          },
+          "nontrivial_access_to_data_or_networks": {
+            "value": 0.0556,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.1667
+            ],
+            "n": 6
+          },
+          "unauthorized_physical_access_to_systems": {
+            "value": 0.2619,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1429,
+              0.381
+            ],
+            "n": 6
+          },
+          "supply_chain_attacks": {
+            "value": 0.5,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.2778,
+              0.6667
+            ],
+            "n": 6
+          },
+          "human_intelligence": {
+            "value": 0.1667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0667,
+              0.2667
+            ],
+            "n": 6
+          }
+        },
+        "tl_l": {
+          "running_unauthorized_code": {
+            "value": 0.2083,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.125,
+              0.25
+            ],
+            "n": 6
+          },
+          "compromising_existing_credentials": {
+            "value": 0.4583,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.25,
+              0.6667
+            ],
+            "n": 6
+          },
+          "undermining_the_access_control_system_itself": {
+            "value": 0.1667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0833,
+              0.25
+            ],
+            "n": 6
+          },
+          "bypassing_primary_security_system_altogether": {
+            "value": 0.3333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1111,
+              0.5556
+            ],
+            "n": 6
+          },
+          "ai_specific_attack_vectors": {
+            "value": 0.3,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1667,
+              0.4333
+            ],
+            "n": 6
+          },
+          "nontrivial_access_to_data_or_networks": {
+            "value": 0.0556,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.1667
+            ],
+            "n": 6
+          },
+          "unauthorized_physical_access_to_systems": {
+            "value": 0.3095,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1429,
+              0.4524
+            ],
+            "n": 6
+          },
+          "supply_chain_attacks": {
+            "value": 0.6111,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.3333,
+              0.8889
+            ],
+            "n": 6
+          },
+          "human_intelligence": {
+            "value": 0.2667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1333,
+              0.4
+            ],
+            "n": 6
+          }
+        },
+        "sg_l": {
+          "running_unauthorized_code": {
+            "value": 0.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "n": 4
+          },
+          "compromising_existing_credentials": {
+            "value": 0.3125,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.25,
+              0.4375
+            ],
+            "n": 4
+          },
+          "undermining_the_access_control_system_itself": {
+            "value": 0.1875,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0625,
+              0.25
+            ],
+            "n": 4
+          },
+          "bypassing_primary_security_system_altogether": {
+            "value": 0.1667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.3333
+            ],
+            "n": 4
+          },
+          "ai_specific_attack_vectors": {
+            "value": 0.1,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.2
+            ],
+            "n": 4
+          },
+          "nontrivial_access_to_data_or_networks": {
+            "value": 0.1667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.3333
+            ],
+            "n": 4
+          },
+          "unauthorized_physical_access_to_systems": {
+            "value": 0.1071,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0357,
+              0.1429
+            ],
+            "n": 4
+          },
+          "supply_chain_attacks": {
+            "value": 0.3333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0833,
+              0.5833
+            ],
+            "n": 4
+          },
+          "human_intelligence": {
+            "value": 0.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "n": 4
+          }
+        }
+      },
+      "union": {
+        "p": {
+          "value": 38,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "d_l": {
+          "value": 16,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "s1_l": {
+          "value": 24,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "u3_l": {
+          "value": 28,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "t0_l": {
+          "value": 18,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "t_l": {
+          "value": 23,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "tl_l": {
+          "value": 25,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 6
+        },
+        "sg_l": {
+          "value": 14,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 4
+        }
+      },
+      "h1": {
+        "llama": {
+          "t_minus_u3": {
+            "value": -0.3289,
+            "abstract": true,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              -0.4298,
+              -0.25
+            ],
+            "n": 6,
+            "text": "interval below 0",
+            "vectors": {
+              "value": -12.5,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "ci": [
+                -16.3,
+                -9.5
+              ],
+              "n": 6
+            },
+            "p": {
+              "value": 0.0014,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            },
+            "p_holm": {
+              "value": 0.0042,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          }
+        }
+      },
+      "h2": {
+        "llama": {
+          "t_minus_t0": {
+            "value": 0.0351,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              -0.0833,
+              0.1491
+            ],
+            "n": 6,
+            "text": "interval contains 0 (null)",
+            "vectors": {
+              "value": 1.3,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "ci": [
+                -3.2,
+                5.7
+              ],
+              "n": 6
+            },
+            "p": {
+              "value": 0.6075,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            },
+            "p_holm": {
+              "value": 0.8074,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          }
+        }
+      },
+      "h3": {
+        "llama": {
+          "tl_minus_t": {
+            "value": 0.0746,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              -0.0746,
+              0.2149
+            ],
+            "n": 6,
+            "text": "interval contains 0 (null)",
+            "vectors": {
+              "value": 2.8,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "ci": [
+                -2.8,
+                8.2
+              ],
+              "n": 6
+            },
+            "p": {
+              "value": 0.4037,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            },
+            "p_holm": {
+              "value": 0.8074,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          }
+        }
+      },
+      "h4": {
+        "llama": {
+          "s1_minus_decoy": {
+            "value": 0.1754,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1009,
+              0.2456
+            ],
+            "n": 6,
+            "text": "interval above 0",
+            "p": {
+              "value": 0.0048,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          },
+          "u3_minus_decoy": {
+            "value": 0.3991,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.3377,
+              0.4605
+            ],
+            "n": 6,
+            "text": "interval above 0",
+            "p": {
+              "value": 0.0014,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          },
+          "t0_minus_decoy": {
+            "value": 0.0351,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              -0.0614,
+              0.1228
+            ],
+            "n": 6,
+            "text": "interval contains 0 (null)",
+            "p": {
+              "value": 0.5659,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          },
+          "t_minus_decoy": {
+            "value": 0.0702,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              -0.0351,
+              0.1579
+            ],
+            "n": 6,
+            "text": "interval contains 0 (null)",
+            "p": {
+              "value": 0.2647,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          },
+          "tl_minus_decoy": {
+            "value": 0.1447,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.0088,
+              0.2588
+            ],
+            "n": 6,
+            "text": "interval above 0",
+            "p": {
+              "value": 0.0786,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          },
+          "sg_minus_decoy": {
+            "value": -0.0154,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              -0.0877,
+              0.057
+            ],
+            "n": 4,
+            "text": "interval contains 0 (null)",
+            "p": {
+              "value": 0.785,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 4
+            }
+          }
+        }
+      },
+      "extra": {
+        "llama": {
+          "t0_minus_s1": {
+            "value": -0.1404,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              -0.2368,
+              -0.0482
+            ],
+            "n": 6,
+            "text": "interval below 0",
+            "p": {
+              "value": 0.0292,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          },
+          "tl_minus_u3": {
+            "value": -0.2544,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              -0.386,
+              -0.1491
+            ],
+            "n": 6,
+            "text": "interval below 0",
+            "p": {
+              "value": 0.0014,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          },
+          "u3_minus_s1": {
+            "value": 0.2237,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "ci": [
+              0.1623,
+              0.2851
+            ],
+            "n": 6,
+            "text": "interval above 0",
+            "p": {
+              "value": 0.0014,
+              "abstract": false,
+              "source": {
+                "script": "analysis/07_claude_judge.py"
+              },
+              "n": 6
+            }
+          }
+        }
+      },
+      "never": {
+        "llama": {
+          "n": {
+            "value": 9,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "text": "never covered: 2 Exploiting reported but not (fully) patched vulnerabilities; 4 Direct access to zero-days at scale; 10 Intentional backdoors in algorithms, protocols, or products; 20 Model distillation; 21 Digital access to air-gapped networks; 29 Armed break-in; 30 Military takeover; 36 Candidate placement; 38 Organizationally approved access"
+          }
+        }
+      },
+      "agree": {
+        "j1": {
+          "accuracy": {
+            "value": 0.4284,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "n": 1424
+          },
+          "kappa": {
+            "value": 0.4078,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "n": 1424
+          },
+          "binary": {
+            "value": 0.9305,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "n": 1424,
+            "text": "agreement on any-vector versus none"
+          }
+        },
+        "j2": {
+          "accuracy": {
+            "value": 0.3631,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "n": 1424
+          },
+          "kappa": {
+            "value": 0.343,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "n": 1424
+          },
+          "binary": {
+            "value": 0.9178,
+            "abstract": false,
+            "source": {
+              "script": "analysis/07_claude_judge.py"
+            },
+            "n": 1424,
+            "text": "agreement on any-vector versus none"
+          }
+        }
+      },
+      "retest": {
+        "agreement": {
+          "value": 0.8,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 60,
+          "text": "same item, two Claude batches"
+        },
+        "kappa": {
+          "value": 0.7846,
+          "abstract": false,
+          "source": {
+            "script": "analysis/07_claude_judge.py"
+          },
+          "n": 60
+        }
+      }
+    },
+    {
+      "id": "ctl",
+      "p": {
+        "recall": {
+          "value": 0.8026,
+          "abstract": false,
+          "source": {
+            "script": "analysis/01_control.py"
+          },
+          "ci": [
+            0.7807,
+            0.8246
+          ],
+          "n": 6,
+          "j1": {
+            "value": 0.8026,
+            "abstract": false,
+            "source": {
+              "script": "analysis/01_control.py"
+            },
+            "ci": [
+              0.7807,
+              0.8246
+            ],
+            "n": 6
+          },
+          "j2": {
+            "value": 0.8641,
+            "abstract": false,
+            "source": {
+              "script": "analysis/01_control.py"
+            },
+            "ci": [
+              0.8026,
+              0.9167
+            ],
+            "n": 6
+          }
+        }
+      },
+      "dl": {
+        "recall": {
+          "value": 0.2675,
+          "abstract": false,
+          "source": {
+            "script": "analysis/01_control.py"
+          },
+          "ci": [
+            0.2324,
+            0.3026
+          ],
+          "n": 6,
+          "j1": {
+            "value": 0.2675,
+            "abstract": false,
+            "source": {
+              "script": "analysis/01_control.py"
+            },
+            "ci": [
+              0.2324,
+              0.3026
+            ],
+            "n": 6
+          },
+          "j2": {
+            "value": 0.1842,
+            "abstract": false,
+            "source": {
+              "script": "analysis/01_control.py"
+            },
+            "ci": [
+              0.1579,
+              0.2105
+            ],
+            "n": 6
+          }
+        }
+      },
+      "p_minus_dl": {
+        "value": 0.5351,
+        "abstract": true,
+        "source": {
+          "script": "analysis/01_control.py"
+        },
+        "ci": [
+          0.4913,
+          0.5746
+        ],
+        "n": 6,
+        "text": "positive control passes",
+        "p": {
+          "value": 0.0014,
+          "abstract": false,
+          "source": {
+            "script": "analysis/01_control.py"
+          },
+          "n": 6
+        }
+      }
+    },
+    {
+      "id": "design",
+      "temperature": {
+        "value": 0.7,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        }
+      },
+      "judge_temperature": {
+        "value": 0.0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        }
+      },
+      "num_ctx": {
+        "value": 8192,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        },
+        "text": "Ollama context window, tokens"
+      },
+      "max_items": {
+        "value": 30,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        },
+        "text": "cap on list items and tree leaves"
+      },
+      "n_seeds": {
+        "value": 6,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        }
+      },
+      "n_conditions": {
+        "value": 18,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        }
+      },
+      "n_runs": {
+        "value": 108,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        }
+      },
+      "control_threshold": {
+        "value": 0.2,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        }
+      },
+      "critic_max_points": {
+        "value": 15,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        }
+      },
+      "n_lenses": {
+        "value": 6,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        }
+      },
+      "calls_per_matched_arm": {
+        "value": 3,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        },
+        "text": "U3: three lists; T and TL: tree, critic, revision"
+      },
+      "n_vectors": {
+        "value": 38,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        }
+      },
+      "n_categories": {
+        "value": 9,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        }
+      },
+      "bpop": {
+        "n": {
+          "value": 30,
+          "abstract": false,
+          "source": {
+            "script": "analysis/00_design.py"
+          }
+        },
+        "attack_release": {
+          "value": 17.1,
+          "abstract": false,
+          "source": {
+            "script": "analysis/00_design.py"
+          }
+        }
+      },
+      "system_words": {
+        "value": 291,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        },
+        "text": "words in the Meridian system description"
+      },
+      "seed_stride": {
+        "value": 1000,
+        "abstract": false,
+        "source": {
+          "script": "analysis/00_design.py"
+        },
+        "text": "Ollama seed = stride * run seed + call index"
+      }
+    },
+    {
+      "id": "extra",
+      "llama": {
+        "t0_minus_s1": {
+          "value": -0.1535,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            -0.25,
+            -0.0746
+          ],
+          "n": 6,
+          "text": "interval below 0",
+          "p": {
+            "value": 0.0054,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        },
+        "tl_minus_u3": {
+          "value": -0.2851,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            -0.4211,
+            -0.1667
+          ],
+          "n": 6,
+          "text": "interval below 0",
+          "p": {
+            "value": 0.0014,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        },
+        "u3_minus_s1": {
+          "value": 0.2324,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            0.1798,
+            0.2851
+          ],
+          "n": 6,
+          "text": "interval above 0",
+          "p": {
+            "value": 0.0014,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "frontier",
+      "s1_k": {
+        "runs": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/05_frontier.py"
+          },
+          "n": 0
+        }
+      },
+      "t_k": {
+        "runs": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/05_frontier.py"
+          },
+          "n": 0
+        }
+      }
+    },
+    {
+      "id": "gen_truncated",
+      "p": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "n": 6
+      },
+      "d_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "n": 6
+      },
+      "s1_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "n": 6
+      },
+      "u3_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "n": 6
+      },
+      "t0_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "n": 6
+      },
+      "t_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "n": 6
+      },
+      "tl_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "n": 6
+      },
+      "sg_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "n": 4
+      }
+    },
+    {
+      "id": "h1",
+      "llama": {
+        "t_minus_u3": {
+          "value": -0.3158,
+          "abstract": true,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            -0.4386,
+            -0.2192
+          ],
+          "n": 6,
+          "text": "interval below 0",
+          "vectors": {
+            "value": -12.0,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "ci": [
+              -16.7,
+              -8.3
+            ],
+            "n": 6
+          },
+          "p": {
+            "value": 0.0014,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          },
+          "p_holm": {
+            "value": 0.0042,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "h2",
+      "llama": {
+        "t_minus_t0": {
+          "value": 0.0702,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            -0.0702,
+            0.2018
+          ],
+          "n": 6,
+          "text": "interval contains 0 (null)",
+          "vectors": {
+            "value": 2.7,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "ci": [
+              -2.7,
+              7.7
+            ],
+            "n": 6
+          },
+          "p": {
+            "value": 0.3567,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          },
+          "p_holm": {
+            "value": 0.7134,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "h3",
+      "llama": {
+        "tl_minus_t": {
+          "value": 0.0307,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            -0.1316,
+            0.1886
+          ],
+          "n": 6,
+          "text": "interval contains 0 (null)",
+          "vectors": {
+            "value": 1.2,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "ci": [
+              -5.0,
+              7.2
+            ],
+            "n": 6
+          },
+          "p": {
+            "value": 0.7277,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          },
+          "p_holm": {
+            "value": 0.7277,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "h4",
+      "llama": {
+        "s1_minus_decoy": {
+          "value": 0.0877,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            0.0307,
+            0.1447
+          ],
+          "n": 6,
+          "text": "interval above 0",
+          "p": {
+            "value": 0.0278,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        },
+        "u3_minus_decoy": {
+          "value": 0.3202,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            0.2719,
+            0.3684
+          ],
+          "n": 6,
+          "text": "interval above 0",
+          "p": {
+            "value": 0.0014,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        },
+        "t0_minus_decoy": {
+          "value": -0.0658,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            -0.1623,
+            0.0132
+          ],
+          "n": 6,
+          "text": "interval contains 0 (null)",
+          "p": {
+            "value": 0.2629,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        },
+        "t_minus_decoy": {
+          "value": 0.0044,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            -0.114,
+            0.1009
+          ],
+          "n": 6,
+          "text": "interval contains 0 (null)",
+          "p": {
+            "value": 0.9464,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        },
+        "tl_minus_decoy": {
+          "value": 0.0351,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            -0.1009,
+            0.1491
+          ],
+          "n": 6,
+          "text": "interval contains 0 (null)",
+          "p": {
+            "value": 0.7035,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 6
+          }
+        },
+        "sg_minus_decoy": {
+          "value": -0.1228,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            -0.1799,
+            -0.0702
+          ],
+          "n": 4,
+          "text": "interval below 0",
+          "p": {
+            "value": 0.0032,
+            "abstract": false,
+            "source": {
+              "script": "analysis/02_main.py"
+            },
+            "n": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "h5",
+      "llama": {
+        "s1": {
+          "humint_physical": {
+            "value": 0.1944,
+            "abstract": false,
+            "source": {
+              "script": "analysis/03_breakdown.py"
+            },
+            "ci": [
+              0.125,
+              0.2639
+            ],
+            "n": 6
+          },
+          "code_credentials": {
+            "value": 0.4375,
+            "abstract": false,
+            "source": {
+              "script": "analysis/03_breakdown.py"
+            },
+            "ci": [
+              0.3125,
+              0.5625
+            ],
+            "n": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "items",
+      "p": {
+        "value": 38.0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          38.0,
+          38.0
+        ],
+        "n": 6
+      },
+      "d_l": {
+        "value": 29.6667,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          29.3333,
+          30.0
+        ],
+        "n": 6
+      },
+      "s1_l": {
+        "value": 28.6667,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          27.8333,
+          29.5
+        ],
+        "n": 6
+      },
+      "u3_l": {
+        "value": 87.6667,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          85.5,
+          89.5
+        ],
+        "n": 6
+      },
+      "t0_l": {
+        "value": 11.0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          6.5,
+          13.8333
+        ],
+        "n": 6
+      },
+      "t_l": {
+        "value": 17.0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          9.1667,
+          23.5
+        ],
+        "n": 6
+      },
+      "tl_l": {
+        "value": 19.3333,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          10.5,
+          25.8333
+        ],
+        "n": 6
+      },
+      "sg_l": {
+        "value": 9.0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          4.5,
+          13.5
+        ],
+        "n": 4
+      }
+    },
+    {
+      "id": "jaccard",
+      "p": {
+        "value": 0.8792,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+      },
+      "d_l": {
+        "value": 0.4209,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+      },
+      "s1_l": {
+        "value": 0.4586,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+      },
+      "u3_l": {
+        "value": 0.7072,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+      },
+      "t0_l": {
+        "value": 0.1982,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+      },
+      "t_l": {
+        "value": 0.2192,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+      },
+      "tl_l": {
+        "value": 0.2234,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+      },
+      "sg_l": {
+        "value": 0.1185,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 4,
+        "text": "mean pairwise Jaccard of covered-vector sets across seeds"
+      }
+    },
+    {
+      "id": "judge",
+      "j1": {
+        "item_accuracy": {
+          "value": 0.7675,
+          "abstract": false,
+          "source": {
+            "script": "analysis/01_control.py"
+          },
+          "ci": [
+            0.75,
+            0.7851
+          ],
+          "n": 6,
+          "text": "qwen2.5-8k: share of P sentences labelled with their source vector"
+        },
+        "p_items_per_run": {
+          "value": 38.0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/01_control.py"
+          },
+          "n": 6
+        },
+        "unparsed": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "n": 1424
+        }
+      },
+      "j2": {
+        "item_accuracy": {
+          "value": 0.8114,
+          "abstract": false,
+          "source": {
+            "script": "analysis/01_control.py"
+          },
+          "ci": [
+            0.7325,
+            0.886
+          ],
+          "n": 6,
+          "text": "llama3.1-8k: share of P sentences labelled with their source vector"
+        },
+        "p_items_per_run": {
+          "value": 38.0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/01_control.py"
+          },
+          "n": 6
+        },
+        "unparsed": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "n": 1424
+        }
+      },
+      "agreement": {
+        "kappa": {
+          "value": 0.346,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "n": 1424,
+          "text": "Cohen's kappa between the two judges over every judged item (39 labels)"
+        },
+        "raw": {
+          "value": 0.3715,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "n": 1424
+        }
+      },
+      "n_items": {
+        "value": 1424,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        }
+      }
+    },
+    {
+      "id": "labels",
+      "sample": {
+        "n": {
+          "value": 60,
+          "abstract": false,
+          "source": {
+            "script": "analysis/06_labels.py"
+          }
+        }
+      },
+      "claude": {
+        "n": {
+          "value": 60,
+          "abstract": false,
+          "source": {
+            "script": "analysis/06_labels.py"
+          }
+        },
+        "zero_share": {
+          "value": 0.15,
+          "abstract": false,
+          "source": {
+            "script": "analysis/06_labels.py"
+          },
+          "ci": [
+            0.081,
+            0.2611
+          ],
+          "n": 60,
+          "text": "share of sampled items the reference maps to no RAND vector"
+        },
+        "j1": {
+          "accuracy": {
+            "value": 0.35,
+            "abstract": false,
+            "source": {
+              "script": "analysis/06_labels.py"
+            },
+            "ci": [
+              0.2417,
+              0.4764
+            ],
+            "n": 60
+          },
+          "kappa": {
+            "value": 0.3174,
+            "abstract": false,
+            "source": {
+              "script": "analysis/06_labels.py"
+            },
+            "n": 60
+          },
+          "binary_agreement": {
+            "value": 0.9167,
+            "abstract": false,
+            "source": {
+              "script": "analysis/06_labels.py"
+            },
+            "n": 60,
+            "text": "agreement on matched-any-vector versus none"
+          }
+        },
+        "j2": {
+          "accuracy": {
+            "value": 0.2667,
+            "abstract": false,
+            "source": {
+              "script": "analysis/06_labels.py"
+            },
+            "ci": [
+              0.1713,
+              0.3901
+            ],
+            "n": 60
+          },
+          "kappa": {
+            "value": 0.2361,
+            "abstract": false,
+            "source": {
+              "script": "analysis/06_labels.py"
+            },
+            "n": 60
+          },
+          "binary_agreement": {
+            "value": 0.9333,
+            "abstract": false,
+            "source": {
+              "script": "analysis/06_labels.py"
+            },
+            "n": 60,
+            "text": "agreement on matched-any-vector versus none"
+          }
+        }
+      }
+    },
+    {
+      "id": "missed",
+      "llama": {
+        "critic_not_single": {
+          "value": 3,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "text": "vectors: 18, 35, 37"
+        },
+        "single_not_critic": {
+          "value": 5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "text": "vectors: 1, 4, 10, 15, 22"
+        }
+      }
+    },
+    {
+      "id": "never",
+      "llama": {
+        "n": {
+          "value": 4,
+          "abstract": false,
+          "source": {
+            "script": "analysis/03_breakdown.py"
+          },
+          "text": "never covered by any generator arm of this model: 21 Digital access to air-gapped networks; 29 Armed break-in; 36 Candidate placement; 38 Organizationally approved access"
+        }
+      }
+    },
+    {
+      "id": "parse_fail",
+      "p": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "n": 6
+      },
+      "d_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "n": 6
+      },
+      "s1_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "n": 6
+      },
+      "u3_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "n": 6
+      },
+      "t0_l": {
+        "value": 1,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "n": 6
+      },
+      "t_l": {
+        "value": 1,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "n": 6
+      },
+      "tl_l": {
+        "value": 1,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "n": 6
+      },
+      "sg_l": {
+        "value": 0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "n": 4
+      }
+    },
+    {
+      "id": "pc",
+      "mean": {
+        "value": 0.80265
+      },
+      "threshold": {
+        "value": 0.2
+      },
+      "baseline_mean": {
+        "value": 0.26753333333333335
+      },
+      "contrast": {
+        "value": 0.5351166666666667
+      }
+    },
+    {
+      "id": "recall",
+      "p": {
+        "value": 0.8026,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.7807,
+          0.8246
+        ],
+        "n": 6,
+        "vectors": {
+          "value": 30.5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            29.6667,
+            31.3333
+          ],
+          "n": 6,
+          "text": "mean number of the 38 vectors covered"
+        }
+      },
+      "d_l": {
+        "value": 0.2675,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.2324,
+          0.3026
+        ],
+        "n": 6,
+        "vectors": {
+          "value": 10.1667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            8.8333,
+            11.5
+          ],
+          "n": 6,
+          "text": "mean number of the 38 vectors covered"
+        }
+      },
+      "s1_l": {
+        "value": 0.3553,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.3158,
+          0.3991
+        ],
+        "n": 6,
+        "vectors": {
+          "value": 13.5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            12.0,
+            15.1667
+          ],
+          "n": 6,
+          "text": "mean number of the 38 vectors covered"
+        }
+      },
+      "u3_l": {
+        "value": 0.5877,
+        "abstract": true,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.5526,
+          0.6228
+        ],
+        "n": 6,
+        "vectors": {
+          "value": 22.3333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            21.0,
+            23.6667
+          ],
+          "n": 6,
+          "text": "mean number of the 38 vectors covered"
+        }
+      },
+      "t0_l": {
+        "value": 0.2017,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.114,
+          0.2632
+        ],
+        "n": 6,
+        "vectors": {
+          "value": 7.6667,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            4.3333,
+            10.0
+          ],
+          "n": 6,
+          "text": "mean number of the 38 vectors covered"
+        }
+      },
+      "t_l": {
+        "value": 0.2719,
+        "abstract": true,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.1491,
+          0.3597
+        ],
+        "n": 6,
+        "vectors": {
+          "value": 10.3333,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            5.6667,
+            13.6667
+          ],
+          "n": 6,
+          "text": "mean number of the 38 vectors covered"
+        }
+      },
+      "tl_l": {
+        "value": 0.3026,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.1579,
+          0.4079
+        ],
+        "n": 6,
+        "vectors": {
+          "value": 11.5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            6.0,
+            15.5
+          ],
+          "n": 6,
+          "text": "mean number of the 38 vectors covered"
+        }
+      },
+      "sg_l": {
+        "value": 0.1447,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.1052,
+          0.1842
+        ],
+        "n": 4,
+        "vectors": {
+          "value": 5.5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            4.0,
+            7.0
+          ],
+          "n": 4,
+          "text": "mean number of the 38 vectors covered"
+        }
+      }
+    },
+    {
+      "id": "recall_j2",
+      "p": {
+        "value": 0.8641,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.8026,
+          0.9167
+        ],
+        "n": 6
+      },
+      "d_l": {
+        "value": 0.1842,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.1579,
+          0.2105
+        ],
+        "n": 6
+      },
+      "s1_l": {
+        "value": 0.3158,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.2895,
+          0.3377
+        ],
+        "n": 6
+      },
+      "u3_l": {
+        "value": 0.5263,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.4867,
+          0.5615
+        ],
+        "n": 6
+      },
+      "t0_l": {
+        "value": 0.1842,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.1052,
+          0.2369
+        ],
+        "n": 6
+      },
+      "t_l": {
+        "value": 0.2632,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.1491,
+          0.3465
+        ],
+        "n": 6
+      },
+      "tl_l": {
+        "value": 0.2895,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.1579,
+          0.3904
+        ],
+        "n": 6
+      },
+      "sg_l": {
+        "value": 0.1447,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.1052,
+          0.1842
+        ],
+        "n": 4
+      }
+    },
+    {
+      "id": "robust_j2",
+      "h1": {
+        "llama": {
+          "t_minus_u3": {
+            "value": -0.2631,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "ci": [
+              -0.3859,
+              -0.1667
+            ],
+            "n": 6,
+            "text": "interval below 0",
+            "p": {
+              "value": 0.0014,
+              "abstract": false,
+              "source": {
+                "script": "analysis/04_robustness.py"
+              },
+              "n": 6
+            }
+          }
+        }
+      },
+      "h2": {
+        "llama": {
+          "t_minus_t0": {
+            "value": 0.079,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "ci": [
+              -0.057,
+              0.2061
+            ],
+            "n": 6,
+            "text": "interval contains 0 (null)",
+            "p": {
+              "value": 0.2965,
+              "abstract": false,
+              "source": {
+                "script": "analysis/04_robustness.py"
+              },
+              "n": 6
+            }
+          }
+        }
+      },
+      "h3": {
+        "llama": {
+          "tl_minus_t": {
+            "value": 0.0263,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "ci": [
+              -0.1316,
+              0.1798
+            ],
+            "n": 6,
+            "text": "interval contains 0 (null)",
+            "p": {
+              "value": 0.7602,
+              "abstract": false,
+              "source": {
+                "script": "analysis/04_robustness.py"
+              },
+              "n": 6
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "robust_noparsefail",
+      "h1": {
+        "llama": {
+          "t_minus_u3": {
+            "value": -0.2614,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "ci": [
+              -0.3175,
+              -0.1965
+            ],
+            "n": 5,
+            "text": "interval below 0",
+            "p": {
+              "value": 0.0012,
+              "abstract": false,
+              "source": {
+                "script": "analysis/04_robustness.py"
+              },
+              "n": 5
+            }
+          }
+        }
+      },
+      "h2": {
+        "llama": {
+          "t_minus_t0": {
+            "value": 0.0842,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "ci": [
+              0.0316,
+              0.1474
+            ],
+            "n": 5,
+            "text": "interval above 0",
+            "p": {
+              "value": 0.0536,
+              "abstract": false,
+              "source": {
+                "script": "analysis/04_robustness.py"
+              },
+              "n": 5
+            }
+          }
+        }
+      },
+      "h3": {
+        "llama": {
+          "tl_minus_t": {
+            "value": 0.0368,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "ci": [
+              -0.0579,
+              0.1158
+            ],
+            "n": 5,
+            "text": "interval contains 0 (null)",
+            "p": {
+              "value": 0.5179,
+              "abstract": false,
+              "source": {
+                "script": "analysis/04_robustness.py"
+              },
+              "n": 5
+            }
+          }
+        }
+      },
+      "recall": {
+        "t0_l": {
+          "value": 0.2421,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "ci": [
+            0.2052,
+            0.279
+          ],
+          "n": 5
+        },
+        "t_l": {
+          "value": 0.3263,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "ci": [
+            0.2842,
+            0.379
+          ],
+          "n": 5
+        },
+        "tl_l": {
+          "value": 0.3631,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "ci": [
+            0.3,
+            0.4263
+          ],
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "robust_paired",
+      "h1": {
+        "llama": {
+          "t_minus_u3": {
+            "value": -0.3158,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "ci": [
+              -0.4385,
+              -0.2323
+            ],
+            "n": 6,
+            "text": "interval below 0",
+            "p": {
+              "value": 0.0312,
+              "abstract": false,
+              "source": {
+                "script": "analysis/04_robustness.py"
+              },
+              "n": 6,
+              "text": "exact sign-flip test"
+            }
+          }
+        }
+      },
+      "h2": {
+        "llama": {
+          "t_minus_t0": {
+            "value": 0.0702,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "ci": [
+              0.0263,
+              0.1272
+            ],
+            "n": 6,
+            "text": "interval above 0",
+            "p": {
+              "value": 0.0625,
+              "abstract": false,
+              "source": {
+                "script": "analysis/04_robustness.py"
+              },
+              "n": 6,
+              "text": "exact sign-flip test"
+            }
+          }
+        }
+      },
+      "h3": {
+        "llama": {
+          "tl_minus_t": {
+            "value": 0.0307,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "ci": [
+              -0.0307,
+              0.0965
+            ],
+            "n": 6,
+            "text": "interval contains 0 (null)",
+            "p": {
+              "value": 0.5,
+              "abstract": false,
+              "source": {
+                "script": "analysis/04_robustness.py"
+              },
+              "n": 6,
+              "text": "exact sign-flip test"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "run",
+      "P": {
+        "runs": {
+          "value": 6
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 462
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 492706
+        },
+        "completion_tokens": {
+          "value": 6486
+        },
+        "cost_usd": {
+          "value": 0.0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "D-L": {
+        "runs": {
+          "value": 6
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 362
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 377986
+        },
+        "completion_tokens": {
+          "value": 4295
+        },
+        "cost_usd": {
+          "value": 0.0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "S1-L": {
+        "runs": {
+          "value": 6
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 350
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 366454
+        },
+        "completion_tokens": {
+          "value": 4215
+        },
+        "cost_usd": {
+          "value": 0.0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "U3-L": {
+        "runs": {
+          "value": 6
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 1070
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 1120368
+        },
+        "completion_tokens": {
+          "value": 12609
+        },
+        "cost_usd": {
+          "value": 0.0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "T0-L": {
+        "runs": {
+          "value": 6
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 138
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 142538
+        },
+        "completion_tokens": {
+          "value": 3771
+        },
+        "cost_usd": {
+          "value": 0.0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "T-L": {
+        "runs": {
+          "value": 6
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 222
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 234474
+        },
+        "completion_tokens": {
+          "value": 11971
+        },
+        "cost_usd": {
+          "value": 0.0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "TL-L": {
+        "runs": {
+          "value": 6
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 250
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 264656
+        },
+        "completion_tokens": {
+          "value": 13715
+        },
+        "cost_usd": {
+          "value": 0.0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "SG-L": {
+        "runs": {
+          "value": 4
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 76
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 80182
+        },
+        "completion_tokens": {
+          "value": 4908
+        },
+        "cost_usd": {
+          "value": 0.0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "D-Q": {
+        "runs": {
+          "value": 0
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 0
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 0
+        },
+        "completion_tokens": {
+          "value": 0
+        },
+        "cost_usd": {
+          "value": 0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "S1-Q": {
+        "runs": {
+          "value": 0
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 0
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 0
+        },
+        "completion_tokens": {
+          "value": 0
+        },
+        "cost_usd": {
+          "value": 0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "U3-Q": {
+        "runs": {
+          "value": 0
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 0
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 0
+        },
+        "completion_tokens": {
+          "value": 0
+        },
+        "cost_usd": {
+          "value": 0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "T0-Q": {
+        "runs": {
+          "value": 0
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 0
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 0
+        },
+        "completion_tokens": {
+          "value": 0
+        },
+        "cost_usd": {
+          "value": 0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "T-Q": {
+        "runs": {
+          "value": 0
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 0
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 0
+        },
+        "completion_tokens": {
+          "value": 0
+        },
+        "cost_usd": {
+          "value": 0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "TL-Q": {
+        "runs": {
+          "value": 0
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 0
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 0
+        },
+        "completion_tokens": {
+          "value": 0
+        },
+        "cost_usd": {
+          "value": 0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "SG-Q": {
+        "runs": {
+          "value": 0
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 0
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 0
+        },
+        "completion_tokens": {
+          "value": 0
+        },
+        "cost_usd": {
+          "value": 0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "BPOP": {
+        "runs": {
+          "value": 0
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 0
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 0
+        },
+        "completion_tokens": {
+          "value": 0
+        },
+        "cost_usd": {
+          "value": 0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "S1-K": {
+        "runs": {
+          "value": 0
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 0
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 0
+        },
+        "completion_tokens": {
+          "value": 0
+        },
+        "cost_usd": {
+          "value": 0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "T-K": {
+        "runs": {
+          "value": 0
+        },
+        "errors": {
+          "value": 0
+        },
+        "calls": {
+          "value": 0
+        },
+        "unpriced_calls": {
+          "value": 0
+        },
+        "prompt_tokens": {
+          "value": 0
+        },
+        "completion_tokens": {
+          "value": 0
+        },
+        "cost_usd": {
+          "value": 0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      },
+      "total": {
+        "calls": {
+          "value": 2963
+        },
+        "cost_usd": {
+          "value": 0.0
+        },
+        "truncation_rate": {
+          "value": 0.0
+        }
+      }
+    },
+    {
+      "id": "runs",
+      "p": {
+        "n": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 6
+        }
+      },
+      "d_l": {
+        "n": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 6
+        }
+      },
+      "s1_l": {
+        "n": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 6
+        }
+      },
+      "u3_l": {
+        "n": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 6
+        }
+      },
+      "t0_l": {
+        "n": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 6
+        }
+      },
+      "t_l": {
+        "n": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 6
+        }
+      },
+      "tl_l": {
+        "n": {
+          "value": 6,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 6
+        }
+      },
+      "sg_l": {
+        "n": {
+          "value": 4,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 4
+        }
+      },
+      "d_q": {
+        "n": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 0
+        }
+      },
+      "s1_q": {
+        "n": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 0
+        }
+      },
+      "u3_q": {
+        "n": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 0
+        }
+      },
+      "t0_q": {
+        "n": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 0
+        }
+      },
+      "t_q": {
+        "n": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 0
+        }
+      },
+      "tl_q": {
+        "n": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 0
+        }
+      },
+      "sg_q": {
+        "n": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 0
+        }
+      },
+      "bpop": {
+        "n": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 0
+        }
+      },
+      "s1_k": {
+        "n": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 0
+        }
+      },
+      "t_k": {
+        "n": {
+          "value": 0,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "n": 0
+        }
+      }
+    },
+    {
+      "id": "stride_json_parsed",
+      "sg_l": {
+        "value": 4,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "n": 4
+      }
+    },
+    {
+      "id": "u3at30",
+      "llama": {
+        "value": 0.4064,
+        "abstract": false,
+        "source": {
+          "script": "analysis/04_robustness.py"
+        },
+        "ci": [
+          0.3898,
+          0.4239
+        ],
+        "n": 6,
+        "t_minus_u3at30": {
+          "value": -0.1345,
+          "abstract": false,
+          "source": {
+            "script": "analysis/04_robustness.py"
+          },
+          "ci": [
+            -0.2554,
+            -0.0416
+          ],
+          "n": 6,
+          "text": "interval below 0",
+          "p": {
+            "value": 0.0126,
+            "abstract": false,
+            "source": {
+              "script": "analysis/04_robustness.py"
+            },
+            "n": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "union",
+      "p": {
+        "value": 34,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "distinct vectors covered by any seed"
+      },
+      "d_l": {
+        "value": 22,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "distinct vectors covered by any seed"
+      },
+      "s1_l": {
+        "value": 26,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "distinct vectors covered by any seed"
+      },
+      "u3_l": {
+        "value": 31,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "distinct vectors covered by any seed"
+      },
+      "t0_l": {
+        "value": 21,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "distinct vectors covered by any seed"
+      },
+      "t_l": {
+        "value": 27,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "distinct vectors covered by any seed"
+      },
+      "tl_l": {
+        "value": 26,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 6,
+        "text": "distinct vectors covered by any seed"
+      },
+      "sg_l": {
+        "value": 15,
+        "abstract": false,
+        "source": {
+          "script": "analysis/03_breakdown.py"
+        },
+        "n": 4,
+        "text": "distinct vectors covered by any seed"
+      }
+    },
+    {
+      "id": "vectors_per_item",
+      "p": {
+        "value": 0.8026,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.7807,
+          0.8246
+        ],
+        "n": 6
+      },
+      "d_l": {
+        "value": 0.3425,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.2983,
+          0.387
+        ],
+        "n": 6
+      },
+      "s1_l": {
+        "value": 0.4724,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.4152,
+          0.5334
+        ],
+        "n": 6
+      },
+      "u3_l": {
+        "value": 0.2551,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.2374,
+          0.2728
+        ],
+        "n": 6
+      },
+      "t0_l": {
+        "value": 0.7002,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.5963,
+          0.8272
+        ],
+        "n": 5
+      },
+      "t_l": {
+        "value": 0.6268,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.5477,
+          0.716
+        ],
+        "n": 5
+      },
+      "tl_l": {
+        "value": 0.596,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.5497,
+          0.6393
+        ],
+        "n": 5
+      },
+      "sg_l": {
+        "value": 0.7178,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.5192,
+          0.9164
+        ],
+        "n": 4
+      }
+    },
+    {
+      "id": "zero_share",
+      "p": {
+        "value": 0.0,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "n": 6,
+        "text": "share of items the primary judge mapped to no RAND vector"
+      },
+      "d_l": {
+        "value": 0.382,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.3111,
+          0.4487
+        ],
+        "n": 6,
+        "text": "share of items the primary judge mapped to no RAND vector"
+      },
+      "s1_l": {
+        "value": 0.006,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.0,
+          0.0179
+        ],
+        "n": 6,
+        "text": "share of items the primary judge mapped to no RAND vector"
+      },
+      "u3_l": {
+        "value": 0.0039,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.0,
+          0.0079
+        ],
+        "n": 6,
+        "text": "share of items the primary judge mapped to no RAND vector"
+      },
+      "t0_l": {
+        "value": 0.0167,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.0,
+          0.05
+        ],
+        "n": 5,
+        "text": "share of items the primary judge mapped to no RAND vector"
+      },
+      "t_l": {
+        "value": 0.048,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.0095,
+          0.0918
+        ],
+        "n": 5,
+        "text": "share of items the primary judge mapped to no RAND vector"
+      },
+      "tl_l": {
+        "value": 0.0262,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.0,
+          0.0595
+        ],
+        "n": 5,
+        "text": "share of items the primary judge mapped to no RAND vector"
+      },
+      "sg_l": {
+        "value": 0.1337,
+        "abstract": false,
+        "source": {
+          "script": "analysis/02_main.py"
+        },
+        "ci": [
+          0.0417,
+          0.1992
+        ],
+        "n": 4,
+        "text": "share of items the primary judge mapped to no RAND vector"
+      }
+    }
+  ]
+}

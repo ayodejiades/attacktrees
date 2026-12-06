@@ -1,0 +1,194 @@
+{
+  "schema": "rops.runreport/1",
+  "conditions": {
+    "P": {
+      "runs": 6,
+      "errors": 0,
+      "calls": 462,
+      "unpriced_calls": 0,
+      "prompt_tokens": 492706,
+      "completion_tokens": 6486,
+      "cost_usd": 0.0,
+      "truncation_rate": 0.0
+    },
+    "D-L": {
+      "runs": 6,
+      "errors": 0,
+      "calls": 362,
+      "unpriced_calls": 0,
+      "prompt_tokens": 377986,
+      "completion_tokens": 4295,
+      "cost_usd": 0.0,
+      "truncation_rate": 0.0
+    },
+    "S1-L": {
+      "runs": 6,
+      "errors": 0,
+      "calls": 350,
+      "unpriced_calls": 0,
+      "prompt_tokens": 366454,
+      "completion_tokens": 4215,
+      "cost_usd": 0.0,
+      "truncation_rate": 0.0
+    },
+    "U3-L": {
+      "runs": 6,
+      "errors": 0,
+      "calls": 1070,
+      "unpriced_calls": 0,
+      "prompt_tokens": 1120368,
+      "completion_tokens": 12609,
+      "cost_usd": 0.0,
+      "truncation_rate": 0.0
+    },
+    "T0-L": {
+      "runs": 6,
+      "errors": 0,
+      "calls": 138,
+      "unpriced_calls": 0,
+      "prompt_tokens": 142538,
+      "completion_tokens": 3771,
+      "cost_usd": 0.0,
+      "truncation_rate": 0.0
+    },
+    "T-L": {
+      "runs": 6,
+      "errors": 0,
+      "calls": 222,
+      "unpriced_calls": 0,
+      "prompt_tokens": 234474,
+      "completion_tokens": 11971,
+      "cost_usd": 0.0,
+      "truncation_rate": 0.0
+    },
+    "TL-L": {
+      "runs": 6,
+      "errors": 0,
+      "calls": 250,
+      "unpriced_calls": 0,
+      "prompt_tokens": 264656,
+      "completion_tokens": 13715,
+      "cost_usd": 0.0,
+      "truncation_rate": 0.0
+    },
+    "SG-L": {
+      "runs": 4,
+      "errors": 0,
+      "calls": 76,
+      "unpriced_calls": 0,
+      "prompt_tokens": 80182,
+      "completion_tokens": 4908,
+      "cost_usd": 0.0,
+      "truncation_rate": 0.0
+    },
+    "D-Q": {
+      "runs": 0,
+      "errors": 0,
+      "calls": 0,
+      "unpriced_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0,
+      "truncation_rate": 0.0
+    },
+    "S1-Q": {
+      "runs": 0,
+      "errors": 0,
+      "calls": 0,
+      "unpriced_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0,
+      "truncation_rate": 0.0
+    },
+    "U3-Q": {
+      "runs": 0,
+      "errors": 0,
+      "calls": 0,
+      "unpriced_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0,
+      "truncation_rate": 0.0
+    },
+    "T0-Q": {
+      "runs": 0,
+      "errors": 0,
+      "calls": 0,
+      "unpriced_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0,
+      "truncation_rate": 0.0
+    },
+    "T-Q": {
+      "runs": 0,
+      "errors": 0,
+      "calls": 0,
+      "unpriced_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0,
+      "truncation_rate": 0.0
+    },
+    "TL-Q": {
+      "runs": 0,
+      "errors": 0,
+      "calls": 0,
+      "unpriced_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0,
+      "truncation_rate": 0.0
+    },
+    "SG-Q": {
+      "runs": 0,
+      "errors": 0,
+      "calls": 0,
+      "unpriced_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0,
+      "truncation_rate": 0.0
+    },
+    "BPOP": {
+      "runs": 0,
+      "errors": 0,
+      "calls": 0,
+      "unpriced_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0,
+      "truncation_rate": 0.0
+    },
+    "S1-K": {
+      "runs": 0,
+      "errors": 0,
+      "calls": 0,
+      "unpriced_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0,
+      "truncation_rate": 0.0
+    },
+    "T-K": {
+      "runs": 0,
+      "errors": 0,
+      "calls": 0,
+      "unpriced_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0,
+      "truncation_rate": 0.0
+    }
+  },
+  "pilot": {
+    "calls": 273,
+    "cost_usd": 0.0
+  },
+  "total": {
+    "calls": 2963,
+    "cost_usd": 0.0,
+    "truncation_rate": 0.0
+  }
+}

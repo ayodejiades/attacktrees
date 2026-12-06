@@ -1,0 +1,143 @@
+[
+  {
+    "id": "design.temperature",
+    "value": 0.7,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.judge_temperature",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.num_ctx",
+    "value": 8192,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    },
+    "text": "Ollama context window, tokens"
+  },
+  {
+    "id": "design.max_items",
+    "value": 30,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    },
+    "text": "cap on list items and tree leaves"
+  },
+  {
+    "id": "design.n_seeds",
+    "value": 6,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.n_conditions",
+    "value": 18,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.n_runs",
+    "value": 108,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.control_threshold",
+    "value": 0.2,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.critic_max_points",
+    "value": 15,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.n_lenses",
+    "value": 6,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.calls_per_matched_arm",
+    "value": 3,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    },
+    "text": "U3: three lists; T and TL: tree, critic, revision"
+  },
+  {
+    "id": "design.n_vectors",
+    "value": 38,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.n_categories",
+    "value": 9,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.bpop.n",
+    "value": 30,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.bpop.attack_release",
+    "value": 17.1,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    }
+  },
+  {
+    "id": "design.system_words",
+    "value": 291,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    },
+    "text": "words in the Meridian system description"
+  },
+  {
+    "id": "design.seed_stride",
+    "value": 1000,
+    "abstract": false,
+    "source": {
+      "script": "analysis/00_design.py"
+    },
+    "text": "Ollama seed = stride * run seed + call index"
+  }
+]

@@ -596,79 +596,79 @@
   },
   {
     "id": "runs.sg_l.n",
-    "value": 3,
+    "value": 4,
     "abstract": false,
     "source": {
       "script": "analysis/02_main.py"
     },
-    "n": 3
+    "n": 4
   },
   {
     "id": "recall.sg_l",
-    "value": 0.1667,
+    "value": 0.1447,
     "abstract": false,
     "source": {
       "script": "analysis/02_main.py"
     },
     "ci": [
-      0.1316,
+      0.1052,
       0.1842
     ],
-    "n": 3
+    "n": 4
   },
   {
     "id": "recall.sg_l.vectors",
-    "value": 6.3333,
+    "value": 5.5,
     "abstract": false,
     "source": {
       "script": "analysis/02_main.py"
     },
     "ci": [
-      5.0,
+      4.0,
       7.0
     ],
-    "n": 3,
+    "n": 4,
     "text": "mean number of the 38 vectors covered"
   },
   {
     "id": "items.sg_l",
-    "value": 11.0,
+    "value": 9.0,
     "abstract": false,
     "source": {
       "script": "analysis/02_main.py"
     },
     "ci": [
-      6.0,
-      14.0
+      4.5,
+      13.5
     ],
-    "n": 3
+    "n": 4
   },
   {
     "id": "zero_share.sg_l",
-    "value": 0.1783,
+    "value": 0.1337,
     "abstract": false,
     "source": {
       "script": "analysis/02_main.py"
     },
     "ci": [
-      0.1538,
-      0.2143
+      0.0417,
+      0.1992
     ],
-    "n": 3,
+    "n": 4,
     "text": "share of items the primary judge mapped to no RAND vector"
   },
   {
     "id": "vectors_per_item.sg_l",
-    "value": 0.624,
+    "value": 0.7178,
     "abstract": false,
     "source": {
       "script": "analysis/02_main.py"
     },
     "ci": [
-      0.5,
-      0.8335
+      0.5192,
+      0.9164
     ],
-    "n": 3
+    "n": 4
   },
   {
     "id": "gen_truncated.sg_l",
@@ -677,16 +677,16 @@
     "source": {
       "script": "analysis/02_main.py"
     },
-    "n": 3
+    "n": 4
   },
   {
     "id": "stride_json_parsed.sg_l",
-    "value": 3,
+    "value": 4,
     "abstract": false,
     "source": {
       "script": "analysis/02_main.py"
     },
-    "n": 3
+    "n": 4
   },
   {
     "id": "runs.d_q.n",
@@ -1030,26 +1030,26 @@
   },
   {
     "id": "h4.llama.sg_minus_decoy",
-    "value": -0.1009,
+    "value": -0.1228,
     "abstract": false,
     "source": {
       "script": "analysis/02_main.py"
     },
     "ci": [
-      -0.1491,
-      -0.057
+      -0.1799,
+      -0.0702
     ],
-    "n": 3,
+    "n": 4,
     "text": "interval below 0"
   },
   {
     "id": "h4.llama.sg_minus_decoy.p",
-    "value": 0.0218,
+    "value": 0.0032,
     "abstract": false,
     "source": {
       "script": "analysis/02_main.py"
     },
-    "n": 3
+    "n": 4
   },
   {
     "id": "extra.llama.t0_minus_s1",
