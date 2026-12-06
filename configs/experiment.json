@@ -4,30 +4,218 @@
     "python3",
     "harness/run_one.py"
   ],
-  "provider": "fake",
+  "provider": "ollama",
+  "models": {
+    "llama3.1-8k": {
+      "provider": "ollama",
+      "base": "llama3.1:8b",
+      "role": "primary generator; training cut-off Dec 2023, before the RAND report (May 2024)"
+    },
+    "qwen2.5-8k": {
+      "provider": "ollama",
+      "base": "qwen2.5:7b",
+      "role": "secondary generator; primary judge"
+    },
+    "claude-opus-5-5": {
+      "provider": "claude-cli",
+      "base": "claude-opus-5-5",
+      "role": "ceiling generator (contamination-exposed)"
+    }
+  },
+  "judges": [
+    "qwen2.5-8k",
+    "llama3.1-8k"
+  ],
+  "temperature": 0.7,
+  "num_ctx": 8192,
+  "max_items": 30,
   "seeds": [
     0,
     1,
     2,
-    3
+    3,
+    4,
+    5
   ],
   "positive_control": {
-    "condition": "C1",
-    "metric": "metric",
-    "threshold": 0.5,
-    "direction": ">="
+    "condition": "P",
+    "metric": "recall",
+    "threshold": 0.2,
+    "direction": ">=",
+    "baseline": "D-L"
   },
   "conditions": [
     {
-      "id": "C1",
-      "phase": "pilot",
-      "max_tokens": 64
+      "id": "P",
+      "arm": "P",
+      "model": "llama3.1-8k",
+      "role": "positive control",
+      "what": "one concrete sentence per RAND vector, judged blind",
+      "phase": "main",
+      "max_tokens": 2400
     },
     {
-      "id": "C2",
+      "id": "D-L",
+      "arm": "D",
+      "model": "llama3.1-8k",
+      "role": "decoy (positive-control baseline)",
+      "what": "single pass for an unrelated bakery website, scored against RAND",
       "phase": "main",
-      "max_tokens": 64
+      "max_tokens": 1600
+    },
+    {
+      "id": "S1-L",
+      "arm": "S1",
+      "model": "llama3.1-8k",
+      "role": "baseline: single pass",
+      "what": "one numbered list, at most 30",
+      "phase": "main",
+      "max_tokens": 1600
+    },
+    {
+      "id": "U3-L",
+      "arm": "U3",
+      "model": "llama3.1-8k",
+      "role": "compute-matched baseline",
+      "what": "union of 3 independent single passes",
+      "phase": "main",
+      "max_tokens": 1600
+    },
+    {
+      "id": "T0-L",
+      "arm": "T0",
+      "model": "llama3.1-8k",
+      "role": "ablation: tree format, no critic",
+      "what": "attack tree, one call, at most 30 leaves",
+      "phase": "main",
+      "max_tokens": 2000
+    },
+    {
+      "id": "T-L",
+      "arm": "T",
+      "model": "llama3.1-8k",
+      "role": "generator + critic (the arm under study)",
+      "what": "tree, free critique, revision",
+      "phase": "main",
+      "max_tokens": 2000,
+      "critic_max_tokens": 700
+    },
+    {
+      "id": "TL-L",
+      "arm": "TL",
+      "model": "llama3.1-8k",
+      "role": "intervention: lens-guided critic",
+      "what": "tree, critique with six generic lenses, revision",
+      "phase": "main",
+      "max_tokens": 2000,
+      "critic_max_tokens": 700
+    },
+    {
+      "id": "SG-L",
+      "arm": "SG",
+      "model": "llama3.1-8k",
+      "role": "off-the-shelf tool baseline",
+      "what": "STRIDE-GPT threat-model prompt, vendored unchanged",
+      "phase": "main",
+      "max_tokens": 2000
+    },
+    {
+      "id": "D-Q",
+      "arm": "D",
+      "model": "qwen2.5-8k",
+      "role": "decoy",
+      "what": "single pass for an unrelated bakery website, scored against RAND",
+      "phase": "main",
+      "max_tokens": 1600
+    },
+    {
+      "id": "S1-Q",
+      "arm": "S1",
+      "model": "qwen2.5-8k",
+      "role": "baseline: single pass",
+      "what": "one numbered list, at most 30",
+      "phase": "main",
+      "max_tokens": 1600
+    },
+    {
+      "id": "U3-Q",
+      "arm": "U3",
+      "model": "qwen2.5-8k",
+      "role": "compute-matched baseline",
+      "what": "union of 3 independent single passes",
+      "phase": "main",
+      "max_tokens": 1600
+    },
+    {
+      "id": "T0-Q",
+      "arm": "T0",
+      "model": "qwen2.5-8k",
+      "role": "ablation: tree format, no critic",
+      "what": "attack tree, one call, at most 30 leaves",
+      "phase": "main",
+      "max_tokens": 2000
+    },
+    {
+      "id": "T-Q",
+      "arm": "T",
+      "model": "qwen2.5-8k",
+      "role": "generator + critic (the arm under study)",
+      "what": "tree, free critique, revision",
+      "phase": "main",
+      "max_tokens": 2000,
+      "critic_max_tokens": 700
+    },
+    {
+      "id": "TL-Q",
+      "arm": "TL",
+      "model": "qwen2.5-8k",
+      "role": "intervention: lens-guided critic",
+      "what": "tree, critique with six generic lenses, revision",
+      "phase": "main",
+      "max_tokens": 2000,
+      "critic_max_tokens": 700
+    },
+    {
+      "id": "SG-Q",
+      "arm": "SG",
+      "model": "qwen2.5-8k",
+      "role": "off-the-shelf tool baseline",
+      "what": "STRIDE-GPT threat-model prompt, vendored unchanged",
+      "phase": "main",
+      "max_tokens": 2000
+    },
+    {
+      "id": "BPOP",
+      "arm": "BPOP",
+      "model": null,
+      "role": "non-LLM baseline",
+      "what": "30 most used ATT&CK techniques, judged like any list",
+      "phase": "main",
+      "max_tokens": 0
+    },
+    {
+      "id": "S1-K",
+      "arm": "S1",
+      "model": "claude-opus-5-5",
+      "role": "frontier ceiling (contamination-exposed)",
+      "what": "single pass",
+      "phase": "main",
+      "max_tokens": 1600
+    },
+    {
+      "id": "T-K",
+      "arm": "T",
+      "model": "claude-opus-5-5",
+      "role": "frontier ceiling (contamination-exposed)",
+      "what": "tree, free critique, revision",
+      "phase": "main",
+      "max_tokens": 2000,
+      "critic_max_tokens": 700
     }
   ],
-  "judge": null
+  "judge": {
+    "primary": "qwen2.5-8k",
+    "secondary": "llama3.1-8k",
+    "temperature": 0.0
+  }
 }
