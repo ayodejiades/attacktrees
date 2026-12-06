@@ -28,7 +28,7 @@ What is new this weekend. Everything in this project was designed and run on 6 a
 
 ## 3. Methods
 
-Reference system and answer key. The Meridian description (about 330 words, in the repository) covers the hall, hardware vendors, the software stack, networks, identity and key management, the cloud services, staff, contractors, investors and the public API. It names no attack. The answer key is RAND's Table 5.1: 38 vectors in nine categories, from exploiting unpatched software to military takeover. For the judge we wrote a one-line gloss of each vector in our own words.
+Reference system and answer key. The Meridian description (291 words, in the repository) covers the hall, hardware vendors, the software stack, networks, identity and key management, the cloud services, staff, contractors, investors and the public API. It names no attack. The answer key is RAND's Table 5.1: 38 vectors in nine categories, from exploiting unpatched software to military takeover. For the judge we wrote a one-line gloss of each vector in our own words.
 
 Generators and arms. The local generators are llama3.1:8b (primary; Meta, 2024) and qwen2.5:7b (Qwen Team, 2024), run in Ollama with an 8,192-token context, temperature 0.7 and a fixed sampling seed per call. Lists and trees are capped at 30 items. S1 asks for a numbered list of attack vectors. U3 runs S1 three times with different seeds and merges the lists. T0 asks for an attack tree as an indented outline whose leaves are concrete vectors. T adds a critic call (a reviewer lists up to 15 missing branches or bad leaves) and a revision call that rewrites the tree. TL is T with the critic also given six generic lenses: people; physical; technical; supply chain; the AI model and its interfaces; the organisation. The lenses are not RAND's categories and name no vector. SG is the STRIDE GPT threat-model prompt, built by the vendored tool's own function with no edits. BPOP is the 30 parent ATT&CK techniques used by the most groups in release 17.1. The decoys D-L and D-Q run the S1 prompt on a fictional bakery website and score the result against the RAND list. S1-K and T-K run S1 and T on Claude Opus 5.5 through the Claude Code command line, as a ceiling; that model may have read the RAND report.
 
@@ -52,9 +52,9 @@ The positive control passed. Lists written from the RAND vectors themselves reac
 
 At three calls each, the attack tree with a critic and a revision reached 0.27 [0.15, 0.36] of the vectors and three merged single passes reached 0.59 [0.55, 0.62]. The difference is -0.32 [-0.44, -0.22] in recall and -12.0 in vectors (Holm-adjusted p = 0.0042), in the direction we preregistered. Even one single pass (0.36 [0.32, 0.40]) is above the tree with a critic. Figure 1 shows every arm.
 
-FIG1
+![Figure 1. Recall of RAND's 38 model-weight attack vectors by generation setup (mean over seeds, 95% bootstrap interval; primary judge qwen2.5:7b). U3 and T/TL each use three generator calls. Horizontal lines: the positive control P, the bakery-website decoy, and the 30 most used ATT&CK techniques.](../../figures/fig1_recall_by_arm.png)
 
-The gap is not only a matter of list length. The tree arms produce fewer items than the lists (17.0 items for the critic tree against 87.7 for the merged passes), so we scored random 30-item subsets of each merged list: these still reached 0.41 [0.39, 0.42], and the critic tree stays below them by -0.13 [-0.26, -0.04]. With the second judge the difference is -0.26 [-0.39, -0.17]. In one seed of each tree arm llama3.1 wrote its tree without the "LEAF:" markers our preregistered parser reads, so that run scored zero; dropping those runs leaves a difference of -0.26 [-0.32, -0.20].
+The trees lose by being short, not by being vague. Per item they are the more efficient format: the critic tree reaches 0.63 distinct vectors per item against 0.47 for a single list, but it has 17.0 items against 28.7 for a single list and 87.7 for the merged passes. The gap is not only a matter of length, though: we scored random 30-item subsets of each merged list: these still reached 0.41 [0.39, 0.42], and the critic tree stays below them by -0.13 [-0.26, -0.04]. With the second judge the difference is -0.26 [-0.39, -0.17]. In one seed of each tree arm llama3.1 wrote its tree without the "LEAF:" markers our preregistered parser reads, so that run scored zero; dropping those runs leaves a difference of -0.26 [-0.32, -0.20].
 
 ### 4.3 Neither the critic nor the lenses clearly help (H2, H3)
 
@@ -68,7 +68,7 @@ A single pass beats the bakery decoy by 0.09 [0.03, 0.14] and the merged passes 
 
 Single passes cover human intelligence and physical access less than unauthorised code and credentials, as preregistered: 0.19 [0.12, 0.26] of the first group's vectors against 0.44 [0.31, 0.56] of the second's. Human intelligence is the weakest category everywhere: no single pass reached any of its five vectors, and the merged passes reached 0.03 [0.00, 0.10] of them. The critic trees are the only llama3.1 arms that reached three vectors at all (prompt-triggered code execution, extortion and organisational leverage), while the lists reached five vectors the trees never did. No llama3.1 arm ever reached digital access to air-gapped networks, armed break-in, candidate placement or organisationally approved access. Figure 2 shows recall by category.
 
-FIG2
+![Figure 2. Recall within each of RAND's nine attack categories for every llama3.1 arm, pooled over seeds (number of vectors per category in brackets).](../../figures/fig2_category_heatmap.png)
 
 QWEN_RESULTS
 

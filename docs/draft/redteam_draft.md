@@ -44,7 +44,7 @@ Response: Recall is given as a share of 38 and also as a count of vectors (for e
 
 ### A11: Does Methods describe exactly what ran, with settings identical to configs/?
 Status: fixed
-Response: Methods gives temperature 0.7, the 8,192-token context, the 30-item cap, the critic's 15-point limit, the judges at temperature 0, six seeds, and the threshold 0.20, all as in configs/experiment.json; numbers in the paper are checked against cfg.* claims by rops-claims verify.
+Response: Methods gives temperature 0.7, the 8,192-token context, the 30-item cap, the critic's 15-point limit, the judges at temperature 0, six seeds, and the threshold 0.20, all as in configs/experiment.json; every such number is also a cfg.* or design.* claim (analysis/00_design.py, read from the config, data and prompts), so rops-claims verify checks it.
 
 ### A12: Is any section a second paper that should be cut?
 Status: RESULTS
@@ -53,3 +53,23 @@ Response: RESULTS.
 ### A13: Which three paragraphs read most like generated text, and did a human rewrite each one in their own words?
 Status: RESULTS (owner)
 Response: RESULTS.
+
+### N1: The tree arms share their first call with each other, and S1 is the first list of U3; are the contrasts independent?
+Status: limited
+Response: No. Each call's seed is 1000 times the run seed plus the call index, so T and TL revise exactly the tree T0 reports for that seed (checked: identical first-call text in all six llama3.1 seeds), and U3 contains S1's list. Every contrast is analysed unpaired, which ignores this positive correlation and so gives intervals no narrower than a paired test would. Methods states it.
+
+### N2: The decoy reaches about a quarter of the RAND vectors; is recall measuring threat modelling of Meridian or generic security vocabulary?
+Status: limited
+Response: Partly the second. A bakery-website threat list reaches 0.27 of the vectors, so recall has a high floor of generic attacks (phishing, stolen credentials, unpatched software). The paper reads every arm against the decoy (H4) and reports which categories only Meridian-specific lists reach (Figure 2 and the never-covered list). The main contrast is between two arms with the same floor, so the floor does not explain it.
+
+### N3: Each item gets one label, so a list item that names two RAND vectors counts once; does that penalise long, compound list items or terse tree leaves?
+Status: limited
+Response: The single-label rule is preregistered and applies to every arm alike. Tree leaves are one sentence each by prompt, and list items are one line each, so neither format is systematically compound. The vectors-per-item claims (vectors_per_item.*) show the tree arms reach more distinct vectors per item than the merged lists, so the tree's loss comes from producing fewer items, which the U3@30 length-matched check addresses directly.
+
+### N4: STRIDE GPT was written for application threat models, not for a weight-theft goal; is SG a fair baseline?
+Status: limited
+Response: SG is the tool used exactly as shipped (its own prompt builder, application type "Cloud application", unedited), which is what a security lead would get by running it. It is reported as a tool baseline, not as a contrast in H1 to H3, and the paper says that its prompt does not target theft of weights.
+
+### N5: The Claude re-judge (D2) was added after seeing low agreement on the D1 sample; is that a forking path?
+Status: limited
+Response: Yes, it was added after seeing data, which is why it is a recorded deviation, labelled exploratory, and never replaces the preregistered primary judge. It is reported whether or not it agrees with the primary result, and it labels every item of every arm, including the decoy and P, with the same prompt and in shuffled batches that mix arms.
