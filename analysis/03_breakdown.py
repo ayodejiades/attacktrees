@@ -53,6 +53,8 @@ def main():
             if runs(f"S1-{sfx}") else set()
         critic = set().union(*covered(f"T-{sfx}").values(), *covered(f"TL-{sfx}").values()) \
             if runs(f"T-{sfx}") else set()
+        if not (runs(f"S1-{sfx}") and runs(f"T-{sfx}")):
+            continue  # this model's arms have not run yet
         only_critic = sorted(critic - single)
         only_single = sorted(single - critic)
         claims.append(claim(f"missed.{model}.critic_not_single", len(only_critic),

@@ -42,7 +42,39 @@ Preregistration and deviations. The design, hypotheses and decision rule were fr
 
 ## 4. Results
 
-RESULTS_AFTER_RESULTS
+Recall is the share of RAND's 38 vectors that an arm's list reaches, as labelled by the primary judge; we also give it as a count of vectors. Intervals are 95% bootstrap intervals over six seeds.
+
+### 4.1 The instrument works
+
+The positive control passed. Lists written from the RAND vectors themselves reached 0.80 [0.78, 0.82] of them (30.5 vectors), against 0.27 [0.23, 0.30] for the llama3.1 decoy, a difference of 0.54 [0.49, 0.57], well past the preregistered 0.20. On those sentences, whose right answer is known, the primary judge chose the source vector for 77% [75, 79] of items and the second judge for 81% [73, 89]. The decoy's 0.27 is the floor every arm should be read against: a threat list for a bakery website reaches 10.2 vectors on average, because phishing, stolen passwords and unpatched software are threats to any organisation.
+
+### 4.2 The critic loop loses to independent passes at equal calls (H1)
+
+At three calls each, the attack tree with a critic and a revision reached 0.27 [0.15, 0.36] of the vectors and three merged single passes reached 0.59 [0.55, 0.62]. The difference is -0.32 [-0.44, -0.22] in recall and -12.0 in vectors (Holm-adjusted p = 0.0042), in the direction we preregistered. Even one single pass (0.36 [0.32, 0.40]) is above the tree with a critic. Figure 1 shows every arm.
+
+FIG1
+
+The gap is not only a matter of list length. The tree arms produce fewer items than the lists (17.0 items for the critic tree against 87.7 for the merged passes), so we scored random 30-item subsets of each merged list: these still reached 0.41 [0.39, 0.42], and the critic tree stays below them by -0.13 [-0.26, -0.04]. With the second judge the difference is -0.26 [-0.39, -0.17]. In one seed of each tree arm llama3.1 wrote its tree without the "LEAF:" markers our preregistered parser reads, so that run scored zero; dropping those runs leaves a difference of -0.26 [-0.32, -0.20].
+
+### 4.3 Neither the critic nor the lenses clearly help (H2, H3)
+
+Against the tree it revises, the critic added 2.7 vectors (0.07 [-0.07, 0.20], Holm-adjusted p = 0.71). Giving the critic six generic lenses added 1.2 more (0.03 [-0.13, 0.19], Holm-adjusted p = 0.73). Both intervals contain zero. Without the three parse-failure runs the critic's gain is 0.08 [0.03, 0.15], but its permutation p is 0.054 on five seeds, so we do not count it as a positive result. Writing a tree at all costs coverage: the tree without a critic reached 0.20 [0.11, 0.26], below a single list by -0.15 [-0.25, -0.07].
+
+### 4.4 Most tree arms do not beat the decoy (H4)
+
+A single pass beats the bakery decoy by 0.09 [0.03, 0.14] and the merged passes by 0.32 [0.27, 0.37]. The three tree arms do not: the critic tree is 0.00 [-0.11, 0.10] above it. SGBPOP_RESULTS
+
+### 4.5 Where the arms miss (H5)
+
+Single passes cover human intelligence and physical access less than unauthorised code and credentials, as preregistered: 0.19 [0.12, 0.26] of the first group's vectors against 0.44 [0.31, 0.56] of the second's. Human intelligence is the weakest category everywhere: no single pass reached any of its five vectors, and the merged passes reached 0.03 [0.00, 0.10] of them. The critic trees are the only llama3.1 arms that reached three vectors at all (prompt-triggered code execution, extortion and organisational leverage), while the lists reached five vectors the trees never did. No llama3.1 arm ever reached digital access to air-gapped networks, armed break-in, candidate placement or organisationally approved access. Figure 2 shows recall by category.
+
+FIG2
+
+QWEN_RESULTS
+
+FRONTIER_RESULTS
+
+CJ_RESULTS
 
 ## 5. Discussion
 
